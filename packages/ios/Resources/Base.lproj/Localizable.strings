@@ -1972,6 +1972,10 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "creatable.marketing_lead_source.field.name_title" = "Название источника";
 /* creatable -> marketing_lead_source -> field -> name_placeholder */
 "creatable.marketing_lead_source.field.name_placeholder" = "Введите название источника";
+/* creatable -> marketing_lead_source -> field -> link_title */
+"creatable.marketing_lead_source.field.link_title" = "Booking link";
+/* creatable -> marketing_lead_source -> field -> link_hint */
+"creatable.marketing_lead_source.field.link_hint" = "Without a link, staff pick the source manually when booking: a phone call, the front desk, word of mouth";
 /* creatable -> marketing_lead_source -> field -> destination_url_title */
 "creatable.marketing_lead_source.field.destination_url_title" = "URL назначения";
 /* creatable -> marketing_lead_source -> field -> destination_url_placeholder */
@@ -3219,6 +3223,14 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.booking.discount.level_title" = "Apply to";
 /* screen -> booking -> discount -> empty_available */
 "screen.booking.discount.empty_available" = "No discounts available to apply manually";
+/* screen -> booking -> source -> select_title */
+"screen.booking.source.select_title" = "Select source";
+/* screen -> booking -> source -> empty_available */
+"screen.booking.source.empty_available" = "No active sources";
+/* screen -> booking -> source -> remove_action */
+"screen.booking.source.remove_action" = "Not specified";
+/* screen -> booking -> source -> fallback_hint */
+"screen.booking.source.fallback_hint" = "If not specified, the booking is credited to the source the client first came from";
 /* screen -> booking -> discount -> paid_warning */
 "screen.booking.discount.paid_warning" = "The booking is already paid. Removing the discount does not change the recorded payments — the difference is settled in the finance journal.";
 /* screen -> booking -> services -> bundle_label */

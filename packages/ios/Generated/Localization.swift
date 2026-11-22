@@ -427,6 +427,8 @@ public enum Loc {
         public static let eventTrackingTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.event_tracking_title", fallback: "Трекинг событий")
         public static let eventsApiAccessTokenTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.events_api_access_token_title", fallback: "Токен доступа Events API")
         public static let iconTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.icon_title", fallback: "Иконка")
+        public static let linkHint = Loc.tr("Localizable", "creatable.marketing_lead_source.field.link_hint", fallback: "Without a link, staff pick the source manually when booking: a phone call, the front desk, word of mouth")
+        public static let linkTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.link_title", fallback: "Booking link")
         public static let metaPixelIdTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.meta_pixel_id_title", fallback: "Meta Pixel ID")
         public static let namePlaceholder = Loc.tr("Localizable", "creatable.marketing_lead_source.field.name_placeholder", fallback: "Введите название источника")
         public static let nameTitle = Loc.tr("Localizable", "creatable.marketing_lead_source.field.name_title", fallback: "Название источника")
@@ -1272,6 +1274,12 @@ public enum Loc {
         public static let changeExecutor = Loc.tr("Localizable", "screen.booking.services.change_executor", fallback: "Change professional")
         public static let changeTime = Loc.tr("Localizable", "screen.booking.services.change_time", fallback: "Change time")
         public static let reorderAction = Loc.tr("Localizable", "screen.booking.services.reorder_action", fallback: "Change order")
+      }
+      public enum Source {
+        public static let emptyAvailable = Loc.tr("Localizable", "screen.booking.source.empty_available", fallback: "No active sources")
+        public static let fallbackHint = Loc.tr("Localizable", "screen.booking.source.fallback_hint", fallback: "If not specified, the booking is credited to the source the client first came from")
+        public static let removeAction = Loc.tr("Localizable", "screen.booking.source.remove_action", fallback: "Not specified")
+        public static let selectTitle = Loc.tr("Localizable", "screen.booking.source.select_title", fallback: "Select source")
       }
     }
     public enum BookingAppearance {

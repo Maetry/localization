@@ -1972,6 +1972,10 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "creatable.marketing_lead_source.field.name_title" = "Название источника";
 /* creatable -> marketing_lead_source -> field -> name_placeholder */
 "creatable.marketing_lead_source.field.name_placeholder" = "Введите название источника";
+/* creatable -> marketing_lead_source -> field -> link_title */
+"creatable.marketing_lead_source.field.link_title" = "Ссылка для записи";
+/* creatable -> marketing_lead_source -> field -> link_hint */
+"creatable.marketing_lead_source.field.link_hint" = "Без ссылки источник выбирают вручную при записи: звонок, администратор, сарафан";
 /* creatable -> marketing_lead_source -> field -> destination_url_title */
 "creatable.marketing_lead_source.field.destination_url_title" = "URL назначения";
 /* creatable -> marketing_lead_source -> field -> destination_url_placeholder */
@@ -3219,6 +3223,14 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.booking.discount.level_title" = "Применить к";
 /* screen -> booking -> discount -> empty_available */
 "screen.booking.discount.empty_available" = "Нет скидок, доступных для применения вручную";
+/* screen -> booking -> source -> select_title */
+"screen.booking.source.select_title" = "Выберите источник";
+/* screen -> booking -> source -> empty_available */
+"screen.booking.source.empty_available" = "Нет активных источников";
+/* screen -> booking -> source -> remove_action */
+"screen.booking.source.remove_action" = "Не указывать";
+/* screen -> booking -> source -> fallback_hint */
+"screen.booking.source.fallback_hint" = "Если не указать, запись засчитается источнику, откуда клиент пришёл впервые";
 /* screen -> booking -> discount -> paid_warning */
 "screen.booking.discount.paid_warning" = "Запись уже оплачена. Снятие скидки не изменит проведённые платежи — разница компенсируется в финансовом журнале.";
 /* screen -> booking -> services -> bundle_label */
