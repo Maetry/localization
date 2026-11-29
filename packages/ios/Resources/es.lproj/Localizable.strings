@@ -4069,3 +4069,19 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.settings.sales_catalog.create_membership" = "Crear abono";
 "screen.products.create_category" = "Crear categoría";
 "screen.products.create_product" = "Crear producto";
+
+"screen.balance.instant_available" = "Disponible para transferencias instantáneas";
+"screen.balance.square_dashboard_description" = "Consulta el saldo y administra las transferencias en el Panel de Datos Square.";
+"screen.balance.manage_payouts" = "Gestionar transferencias";
+
+"screen.reconciliation.title" = "Conciliación de efectivo y transferencias";
+"screen.reconciliation.period" = "Período";
+"screen.reconciliation.from" = "Desde";
+"screen.reconciliation.to" = "Hasta";
+"screen.reconciliation.currency" = "Moneda";
+"screen.reconciliation.opening" = "Saldo inicial";
+"screen.reconciliation.closing" = "Saldo real al cierre";
+"screen.reconciliation.expected" = "Saldo esperado al cierre";
+"screen.reconciliation.difference" = "Diferencia (real − esperado)";
+"screen.reconciliation.invalid_period" = "El final debe ser posterior al inicio.";
+"screen.reconciliation.scope" = "Se incluyen únicamente las operaciones registradas como efectivo o transferencias externas.";

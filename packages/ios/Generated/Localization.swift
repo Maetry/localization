@@ -1246,8 +1246,11 @@ public enum Loc {
     public enum Booking {
       public static let addStaffNote = Loc.tr("Localizable", "screen.booking.add_staff_note", fallback: "Добавить заметку")
       public static let addToWalletReminder = Loc.tr("Localizable", "screen.booking.add_to_wallet_reminder", fallback: "Добавьте в Apple Wallet, чтобы не забыть о записи")
+      public static let instantAvailable = Loc.tr("Localizable", "screen.balance.instant_available", fallback: "Available for instant payout")
+      public static let managePayouts = Loc.tr("Localizable", "screen.balance.manage_payouts", fallback: "Manage payouts")
       public static let clientNoteTitle = Loc.tr("Localizable", "screen.booking.client_note_title", fallback: "Пометка от клиента")
       public static let confirmAction = Loc.tr("Localizable", "screen.booking.confirm_action", fallback: "Подтвердить")
+      public static let squareDashboardDescription = Loc.tr("Localizable", "screen.balance.square_dashboard_description", fallback: "View balance and manage transfers in Square Dashboard.")
       public static let contactSalon = Loc.tr("Localizable", "screen.booking.contact_salon", fallback: "Связаться с салоном")
       public static let dangerZoneDescription = Loc.tr("Localizable", "screen.booking.danger_zone_description", fallback: "Отменить запись и уведомить мастера")
       public static let dangerZoneTitle = Loc.tr("Localizable", "screen.booking.danger_zone_title", fallback: "Отмена записи")
@@ -2461,6 +2464,19 @@ public enum Loc {
       public static let unpaidPeriod = Loc.tr("Localizable", "screen.salary.unpaid_period", fallback: "Unpaid period")
       public static func unpaidPeriodExplanation(_ p1: Any) -> String {
         return Loc.tr("Localizable", "screen.salary.unpaid_period_explanation", String(describing: p1), fallback: "The amount to pay is calculated for %@. These dates are not yet covered by recorded payouts.")
+    public enum Reconciliation {
+      public static let closing = Loc.tr("Localizable", "screen.reconciliation.closing", fallback: "Actual closing balance")
+      public static let currency = Loc.tr("Localizable", "screen.reconciliation.currency", fallback: "Currency")
+      public static let difference = Loc.tr("Localizable", "screen.reconciliation.difference", fallback: "Difference (actual − expected)")
+      public static let expected = Loc.tr("Localizable", "screen.reconciliation.expected", fallback: "Expected closing balance")
+      public static let from = Loc.tr("Localizable", "screen.reconciliation.from", fallback: "From")
+      public static let invalidPeriod = Loc.tr("Localizable", "screen.reconciliation.invalid_period", fallback: "The end must be after the start.")
+      public static let opening = Loc.tr("Localizable", "screen.reconciliation.opening", fallback: "Opening balance")
+      public static let period = Loc.tr("Localizable", "screen.reconciliation.period", fallback: "Period")
+      public static let scope = Loc.tr("Localizable", "screen.reconciliation.scope", fallback: "Only operations recorded as cash or external transfers are included.")
+      public static let title = Loc.tr("Localizable", "screen.reconciliation.title", fallback: "Cash and transfer reconciliation")
+      public static let to = Loc.tr("Localizable", "screen.reconciliation.to", fallback: "To")
+    }
       }
       public static let unpaidPeriods = Loc.tr("Localizable", "screen.salary.unpaid_periods", fallback: "Unpaid periods")
       public static let wageTitle = Loc.tr("Localizable", "screen.salary.wage_title", fallback: "Fixed payment")

@@ -4088,3 +4088,19 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.sales_catalog.create_membership" = "Создать абонемент";
 "screen.products.create_category" = "Создать категорию";
 "screen.products.create_product" = "Создать товар";
+
+"screen.balance.instant_available" = "Доступно для моментальной выплаты";
+"screen.balance.square_dashboard_description" = "Остаток и настройки переводов доступны в кабинете Square.";
+"screen.balance.manage_payouts" = "Управлять выплатами";
+
+"screen.reconciliation.title" = "Сверка наличных и переводов";
+"screen.reconciliation.period" = "Период";
+"screen.reconciliation.from" = "Начало";
+"screen.reconciliation.to" = "Конец";
+"screen.reconciliation.currency" = "Валюта";
+"screen.reconciliation.opening" = "Остаток при открытии";
+"screen.reconciliation.closing" = "Фактический остаток при закрытии";
+"screen.reconciliation.expected" = "Ожидаемый остаток при закрытии";
+"screen.reconciliation.difference" = "Разница (факт − ожидание)";
+"screen.reconciliation.invalid_period" = "Конец периода должен быть позже начала.";
+"screen.reconciliation.scope" = "Учитываются операции, записанные как наличные или внешние переводы.";

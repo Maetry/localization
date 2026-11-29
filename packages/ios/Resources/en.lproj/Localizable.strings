@@ -4370,3 +4370,19 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.sales_catalog.create_membership" = "Create membership";
 "screen.products.create_category" = "Create category";
 "screen.products.create_product" = "Create product";
+
+"screen.balance.instant_available" = "Available for instant payout";
+"screen.balance.square_dashboard_description" = "View balance and manage transfers in Square Dashboard.";
+"screen.balance.manage_payouts" = "Manage payouts";
+
+"screen.reconciliation.title" = "Cash and transfer reconciliation";
+"screen.reconciliation.period" = "Period";
+"screen.reconciliation.from" = "From";
+"screen.reconciliation.to" = "To";
+"screen.reconciliation.currency" = "Currency";
+"screen.reconciliation.opening" = "Opening balance";
+"screen.reconciliation.closing" = "Actual closing balance";
+"screen.reconciliation.expected" = "Expected closing balance";
+"screen.reconciliation.difference" = "Difference (actual − expected)";
+"screen.reconciliation.invalid_period" = "The end must be after the start.";
+"screen.reconciliation.scope" = "Only operations recorded as cash or external transfers are included.";
