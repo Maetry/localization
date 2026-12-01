@@ -999,6 +999,7 @@ public enum Loc {
     public static let instagram = Loc.tr("Localizable", "reusable.instagram", fallback: "Instagram")
     public static let invitationLink = Loc.tr("Localizable", "reusable.invitation_link", fallback: "Send invitation link")
     public static let join = Loc.tr("Localizable", "reusable.join", fallback: "Join")
+    public static let loading = Loc.tr("Localizable", "reusable.loading", fallback: "Loading…")
     public static let makeAppointment = Loc.tr("Localizable", "reusable.make_appointment", fallback: "Book")
     public static let manual = Loc.tr("Localizable", "reusable.manual", fallback: "Manually")
     public static let minutes = Loc.tr("Localizable", "reusable.minutes", fallback: "min")
@@ -1182,6 +1183,9 @@ public enum Loc {
           public static let buttonTitle = Loc.tr("Localizable", "screen.assignment.quick_action.approve.button_title", fallback: "Confirm")
           public static let confirmMessage = Loc.tr("Localizable", "screen.assignment.quick_action.approve.confirm_message", fallback: "The booking status will be updated immediately.")
           public static let confirmTitle = Loc.tr("Localizable", "screen.assignment.quick_action.approve.confirm_title", fallback: "Confirm booking?")
+          public static let onBehalfButton = Loc.tr("Localizable", "screen.assignment.quick_action.approve.on_behalf_button", fallback: "Confirm for client")
+          public static let onBehalfMessage = Loc.tr("Localizable", "screen.assignment.quick_action.approve.on_behalf_message", fallback: "This booking is awaiting the client’s confirmation. Continue only if the client has agreed to the booking as shown. The history will record that you confirmed it.")
+          public static let onBehalfTitle = Loc.tr("Localizable", "screen.assignment.quick_action.approve.on_behalf_title", fallback: "Confirm on behalf of the client?")
           public static let title = Loc.tr("Localizable", "screen.assignment.quick_action.approve.title", fallback: "Confirm")
         }
         public enum Complete {
@@ -1204,7 +1208,7 @@ public enum Loc {
         }
         public enum Reopen {
           public static let buttonTitle = Loc.tr("Localizable", "screen.assignment.quick_action.reopen.button_title", fallback: "Reopen")
-          public static let confirmMessage = Loc.tr("Localizable", "screen.assignment.quick_action.reopen.confirm_message", fallback: "The visit will be moved back to the Scheduled status. If it was completed, the payment will be reset.")
+          public static let confirmMessage = Loc.tr("Localizable", "screen.assignment.quick_action.reopen.confirm_message", fallback: "The visit will be moved back to the Scheduled status.")
           public static let confirmTitle = Loc.tr("Localizable", "screen.assignment.quick_action.reopen.confirm_title", fallback: "Reopen visit?")
           public static let title = Loc.tr("Localizable", "screen.assignment.quick_action.reopen.title", fallback: "Reopen")
         }
@@ -1222,10 +1226,14 @@ public enum Loc {
         }
       }
       public enum Status {
+        public static let awaitingDeposit = Loc.tr("Localizable", "screen.assignment.status.awaiting_deposit", fallback: "Awaiting deposit payment")
+        public static let bookingExpiryCountdown = Loc.tr("Localizable", "screen.assignment.status.booking_expiry_countdown", fallback: "Time until booking expires")
         public static let cancelled = Loc.tr("Localizable", "screen.assignment.status.cancelled", fallback: "Cancelled")
         public static let closed = Loc.tr("Localizable", "screen.assignment.status.closed", fallback: "Closed")
         public static let completed = Loc.tr("Localizable", "screen.assignment.status.completed", fallback: "Completed")
         public static let confirmed = Loc.tr("Localizable", "screen.assignment.status.confirmed", fallback: "Confirmed")
+        public static let depositPaidSlotUnavailable = Loc.tr("Localizable", "screen.assignment.status.deposit_paid_slot_unavailable", fallback: "Deposit paid, time slot unavailable")
+        public static let depositPaymentExpired = Loc.tr("Localizable", "screen.assignment.status.deposit_payment_expired", fallback: "Deposit payment expired")
         public static let expired = Loc.tr("Localizable", "screen.assignment.status.expired", fallback: "Expired")
         public static let inProgress = Loc.tr("Localizable", "screen.assignment.status.in_progress", fallback: "In progress")
         public static let noShow = Loc.tr("Localizable", "screen.assignment.status.no_show", fallback: "No-show")
@@ -1238,19 +1246,19 @@ public enum Loc {
     public enum Balance {
       public static let available = Loc.tr("Localizable", "screen.balance.available", fallback: "Available for payout")
       public static let cashDescription = Loc.tr("Localizable", "screen.balance.cash_description", fallback: "Cash on hand will appear here when cash balance tracking is available.")
+      public static let instantAvailable = Loc.tr("Localizable", "screen.balance.instant_available", fallback: "Available for instant payout")
+      public static let managePayouts = Loc.tr("Localizable", "screen.balance.manage_payouts", fallback: "Manage payouts")
       public static let pending = Loc.tr("Localizable", "screen.balance.pending", fallback: "Pending")
       public static let setupDescription = Loc.tr("Localizable", "screen.balance.setup_description", fallback: "Provider balances and payouts are not connected yet. You can manage payment providers in settings.")
+      public static let squareDashboardDescription = Loc.tr("Localizable", "screen.balance.square_dashboard_description", fallback: "View balance and manage transfers in Square Dashboard.")
       public static let title = Loc.tr("Localizable", "screen.balance.title", fallback: "Balance")
       public static let unavailable = Loc.tr("Localizable", "screen.balance.unavailable", fallback: "Data not available yet")
     }
     public enum Booking {
       public static let addStaffNote = Loc.tr("Localizable", "screen.booking.add_staff_note", fallback: "Добавить заметку")
       public static let addToWalletReminder = Loc.tr("Localizable", "screen.booking.add_to_wallet_reminder", fallback: "Добавьте в Apple Wallet, чтобы не забыть о записи")
-      public static let instantAvailable = Loc.tr("Localizable", "screen.balance.instant_available", fallback: "Available for instant payout")
-      public static let managePayouts = Loc.tr("Localizable", "screen.balance.manage_payouts", fallback: "Manage payouts")
       public static let clientNoteTitle = Loc.tr("Localizable", "screen.booking.client_note_title", fallback: "Пометка от клиента")
       public static let confirmAction = Loc.tr("Localizable", "screen.booking.confirm_action", fallback: "Подтвердить")
-      public static let squareDashboardDescription = Loc.tr("Localizable", "screen.balance.square_dashboard_description", fallback: "View balance and manage transfers in Square Dashboard.")
       public static let contactSalon = Loc.tr("Localizable", "screen.booking.contact_salon", fallback: "Связаться с салоном")
       public static let dangerZoneDescription = Loc.tr("Localizable", "screen.booking.danger_zone_description", fallback: "Отменить запись и уведомить мастера")
       public static let dangerZoneTitle = Loc.tr("Localizable", "screen.booking.danger_zone_title", fallback: "Отмена записи")
@@ -1305,6 +1313,7 @@ public enum Loc {
     public enum BookingRequests {
       public static let actionRequired = Loc.tr("Localizable", "screen.booking_requests.action_required", fallback: "Action required")
       public static let awaitingClient = Loc.tr("Localizable", "screen.booking_requests.awaiting_client", fallback: "Waiting for client")
+      public static let awaitingPayment = Loc.tr("Localizable", "screen.booking_requests.awaiting_payment", fallback: "Awaiting payment")
       public static let dateUndefined = Loc.tr("Localizable", "screen.booking_requests.date_undefined", fallback: "Date not selected")
       public static let emptyDescription = Loc.tr("Localizable", "screen.booking_requests.empty_description", fallback: "Requests awaiting agreement appear here, including those without a time.")
       public static let emptyTitle = Loc.tr("Localizable", "screen.booking_requests.empty_title", fallback: "No booking requests")
@@ -1325,9 +1334,12 @@ public enum Loc {
       public static let archiveBundleTitle = Loc.tr("Localizable", "screen.catalog_management.archive_bundle_title", fallback: "Stop offering bundle")
       public static let complexPlaceholder = Loc.tr("Localizable", "screen.catalog_management.complex_placeholder", fallback: "To create a complex, combine several procedures")
       public static let complexs = Loc.tr("Localizable", "screen.catalog_management.complexs", fallback: "Bundles")
+      public static let createBundle = Loc.tr("Localizable", "screen.catalog_management.create_bundle", fallback: "Create bundle")
+      public static let createProcedure = Loc.tr("Localizable", "screen.catalog_management.create_procedure", fallback: "Create procedure")
       public static let executorBooking = Loc.tr("Localizable", "screen.catalog_management.executor_booking", fallback: "Book")
       public static let executorEdit = Loc.tr("Localizable", "screen.catalog_management.executor_edit", fallback: "Edit")
       public static let manualBookingOnly = Loc.tr("Localizable", "screen.catalog_management.manual_booking_only", fallback: "Not available for online booking")
+      public static let offeredServices = Loc.tr("Localizable", "screen.catalog_management.offered_services", fallback: "Services offered")
       public static let procedureAddExecutor = Loc.tr("Localizable", "screen.catalog_management.procedure_add_executor", fallback: "Add specialist")
       public static let procedureInfo = Loc.tr("Localizable", "screen.catalog_management.procedure_info", fallback: "Information")
       public static let procedurePlaceholder = Loc.tr("Localizable", "screen.catalog_management.procedure_placeholder", fallback: "To start working with the salon, create a procedure")
@@ -1336,6 +1348,8 @@ public enum Loc {
       public static let search = Loc.tr("Localizable", "screen.catalog_management.search", fallback: "Search")
       public static let serviceSearch = Loc.tr("Localizable", "screen.catalog_management.service_search", fallback: "Search for service")
       public static let title = Loc.tr("Localizable", "screen.catalog_management.title", fallback: "Services")
+      public static let workplaceCatalog = Loc.tr("Localizable", "screen.catalog_management.workplace_catalog", fallback: "Catalog")
+      public static let workplaceCatalogSubtitle = Loc.tr("Localizable", "screen.catalog_management.workplace_catalog_subtitle", fallback: "What you offer clients")
     }
     public enum Client {
       public static let automaticNotificationsEnabled = Loc.tr("Localizable", "screen.client.automatic_notifications_enabled", fallback: "Send automatic messages")
@@ -1643,6 +1657,7 @@ public enum Loc {
       public static let acquiringFee = Loc.tr("Localizable", "screen.finance.acquiring_fee", fallback: "Acquiring fee")
       public static let addOperation = Loc.tr("Localizable", "screen.finance.add_operation", fallback: "Add operation")
       public static let amountLabel = Loc.tr("Localizable", "screen.finance.amount_label", fallback: "Amount")
+      public static let categoryCreationHint = Loc.tr("Localizable", "screen.finance.category_creation_hint", fallback: "You can add new categories from the category menu.")
       public static let categoryLabel = Loc.tr("Localizable", "screen.finance.category_label", fallback: "Category")
       public static let categoryNamePlaceholder = Loc.tr("Localizable", "screen.finance.category_name_placeholder", fallback: "Category name")
       public static let createdByLabel = Loc.tr("Localizable", "screen.finance.created_by_label", fallback: "Created by")
@@ -1660,6 +1675,7 @@ public enum Loc {
       public static let operationsEmpty = Loc.tr("Localizable", "screen.finance.operations_empty", fallback: "No operations yet")
       public static let receiptButton = Loc.tr("Localizable", "screen.finance.receipt_button", fallback: "Receipt")
       public static let receiptUnavailable = Loc.tr("Localizable", "screen.finance.receipt_unavailable", fallback: "Couldn't open the receipt. Try again later.")
+      public static let recordExpense = Loc.tr("Localizable", "screen.finance.record_expense", fallback: "Record expense")
       public static let refundAmountLabel = Loc.tr("Localizable", "screen.finance.refund_amount_label", fallback: "Refund amount")
       public static let refundButton = Loc.tr("Localizable", "screen.finance.refund_button", fallback: "Refund")
       public static let refundConfirmMessage = Loc.tr("Localizable", "screen.finance.refund_confirm_message", fallback: "This will create a compensating refund operation.")
@@ -1710,6 +1726,36 @@ public enum Loc {
       public static let scheduleSetup = Loc.tr("Localizable", "screen.knowledge_base.schedule_setup", fallback: "Service creation")
       public static let title = Loc.tr("Localizable", "screen.knowledge_base.title", fallback: "Knowledge base")
       public static let workplaceSetup = Loc.tr("Localizable", "screen.knowledge_base.workplace_setup", fallback: "Workplace setup")
+    }
+    public enum Landing {
+      public static let appleMaps = Loc.tr("Localizable", "screen.landing.apple_maps", fallback: "Apple Maps")
+      public static let businessWebsite = Loc.tr("Localizable", "screen.landing.business_website", fallback: "Business website")
+      public static let facebook = Loc.tr("Localizable", "screen.landing.facebook", fallback: "Facebook")
+      public static let googleMaps = Loc.tr("Localizable", "screen.landing.google_maps", fallback: "Google Maps")
+      public static let maps = Loc.tr("Localizable", "screen.landing.maps", fallback: "Maps")
+      public static let previewSubtitle = Loc.tr("Localizable", "screen.landing.preview_subtitle", fallback: "Try managing where clients can find your business. Changes are temporary.")
+      public static let previewTitle = Loc.tr("Localizable", "screen.landing.preview_title", fallback: "Demo mode")
+      public static let publish = Loc.tr("Localizable", "screen.landing.publish", fallback: "Publish")
+      public static let published = Loc.tr("Localizable", "screen.landing.published", fallback: "Published")
+      public static let social = Loc.tr("Localizable", "screen.landing.social", fallback: "Social media")
+      public static let status = Loc.tr("Localizable", "screen.landing.status", fallback: "Status")
+      public static let title = Loc.tr("Localizable", "screen.landing.title", fallback: "Landing")
+      public static let unpublish = Loc.tr("Localizable", "screen.landing.unpublish", fallback: "Unpublish")
+      public static let unpublished = Loc.tr("Localizable", "screen.landing.unpublished", fallback: "Unpublished")
+      public static let website = Loc.tr("Localizable", "screen.landing.website", fallback: "Website")
+      public enum Post {
+        public static let caption = Loc.tr("Localizable", "screen.landing.post.caption", fallback: "Add a caption")
+        public static let choosePhoto = Loc.tr("Localizable", "screen.landing.post.choose_photo", fallback: "Choose photo")
+        public static let create = Loc.tr("Localizable", "screen.landing.post.create", fallback: "Create post")
+        public static let demoHint = Loc.tr("Localizable", "screen.landing.post.demo_hint", fallback: "This post is only published in the demo.")
+        public static let destinations = Loc.tr("Localizable", "screen.landing.post.destinations", fallback: "Publish to")
+        public static let latest = Loc.tr("Localizable", "screen.landing.post.latest", fallback: "Latest demo post")
+        public static let noDestinations = Loc.tr("Localizable", "screen.landing.post.no_destinations", fallback: "Activate a placement in Landing to publish a post.")
+        public static let photo = Loc.tr("Localizable", "screen.landing.post.photo", fallback: "Photo")
+        public static let photoLoadFailed = Loc.tr("Localizable", "screen.landing.post.photo_load_failed", fallback: "The photo couldn’t be loaded. Try choosing it again.")
+        public static let publish = Loc.tr("Localizable", "screen.landing.post.publish", fallback: "Publish")
+        public static let replacePhoto = Loc.tr("Localizable", "screen.landing.post.replace_photo", fallback: "Replace photo")
+      }
     }
     public enum Mailings {
       public static let create = Loc.tr("Localizable", "screen.mailings.create", fallback: "Create mailing")
@@ -1810,6 +1856,37 @@ public enum Loc {
       public static let searchButton = Loc.tr("Localizable", "screen.map.search_button", fallback: "Search in this region")
       public static let searchButtonWarning = Loc.tr("Localizable", "screen.map.search_button_warning", fallback: "Need to zoom in to search")
     }
+    public enum Mascot {
+      public static let actions = Loc.tr("Localizable", "screen.mascot.actions", fallback: "Suggested actions")
+      public static let attention = Loc.tr("Localizable", "screen.mascot.attention", fallback: "Needs attention")
+      public static let backdrop = Loc.tr("Localizable", "screen.mascot.backdrop", fallback: "Backdrop")
+      public static let backdropColor = Loc.tr("Localizable", "screen.mascot.backdropColor", fallback: "Background color")
+      public static let backdropGrid = Loc.tr("Localizable", "screen.mascot.backdropGrid", fallback: "Checkerboard")
+      public static let backdropText = Loc.tr("Localizable", "screen.mascot.backdropText", fallback: "Background text")
+      public static let bookings = Loc.tr("Localizable", "screen.mascot.bookings", fallback: "Booking requests")
+      public static let calm = Loc.tr("Localizable", "screen.mascot.calm", fallback: "Calm")
+      public static let celebrating = Loc.tr("Localizable", "screen.mascot.celebrating", fallback: "Celebrating")
+      public static let confused = Loc.tr("Localizable", "screen.mascot.confused", fallback: "Confused")
+      public static let done = Loc.tr("Localizable", "screen.mascot.done", fallback: "Done")
+      public static let expression = Loc.tr("Localizable", "screen.mascot.expression", fallback: "Expression")
+      public static let failed = Loc.tr("Localizable", "screen.mascot.failed", fallback: "Something went wrong")
+      public static let listening = Loc.tr("Localizable", "screen.mascot.listening", fallback: "Listening")
+      public static let preview = Loc.tr("Localizable", "screen.mascot.preview", fallback: "Button and 3D model")
+      public static let resetRotation = Loc.tr("Localizable", "screen.mascot.resetRotation", fallback: "Reset rotation")
+      public static let rotateHint = Loc.tr("Localizable", "screen.mascot.rotateHint", fallback: "Drag the model to rotate it.")
+      public static let searching = Loc.tr("Localizable", "screen.mascot.searching", fallback: "Searching")
+      public static let setup = Loc.tr("Localizable", "screen.mascot.setup", fallback: "Finish workspace setup")
+      public static let sleepy = Loc.tr("Localizable", "screen.mascot.sleepy", fallback: "Sleepy")
+      public static let surprised = Loc.tr("Localizable", "screen.mascot.surprised", fallback: "Surprised")
+      public static let tasks = Loc.tr("Localizable", "screen.mascot.tasks", fallback: "Tasks pending")
+      public static let thinking = Loc.tr("Localizable", "screen.mascot.thinking", fallback: "Thinking")
+      public static let title = Loc.tr("Localizable", "screen.mascot.title", fallback: "Mascot")
+      public static let transparency = Loc.tr("Localizable", "screen.mascot.transparency", fallback: "Transparency")
+      public static let tryTask = Loc.tr("Localizable", "screen.mascot.tryTask", fallback: "Try a background task")
+      public static let urgent = Loc.tr("Localizable", "screen.mascot.urgent", fallback: "Urgent task")
+      public static let waiting = Loc.tr("Localizable", "screen.mascot.waiting", fallback: "Waiting")
+      public static let working = Loc.tr("Localizable", "screen.mascot.working", fallback: "In progress")
+    }
     public enum Mirror {
       public static let cameraAccessMessage = Loc.tr("Localizable", "screen.mirror.camera_access_message", fallback: "Allow access to the front camera so the mirror can work.")
       public static let cameraAccessTitle = Loc.tr("Localizable", "screen.mirror.camera_access_title", fallback: "No camera access")
@@ -1866,6 +1943,7 @@ public enum Loc {
       public static let allWorkplaces = Loc.tr("Localizable", "screen.notice.all_workplaces", fallback: "All workplaces")
       public static let disabled = Loc.tr("Localizable", "screen.notice.disabled", fallback: "Disabled")
       public static let filteredEmpty = Loc.tr("Localizable", "screen.notice.filtered_empty", fallback: "No notifications for the selected workplaces")
+      public static let muteSimilar = Loc.tr("Localizable", "screen.notice.mute_similar", fallback: "Stop receiving similar notifications")
       public static let placeholder = Loc.tr("Localizable", "screen.notice.placeholder", fallback: "You haven't received any notifications yet")
       public static let readAll = Loc.tr("Localizable", "screen.notice.read_all", fallback: "Read all")
       public static func selectedWorkplaces(_ p1: Int) -> String {
@@ -1891,10 +1969,16 @@ public enum Loc {
       public static let bookingRequestedEvent = Loc.tr("Localizable", "screen.notification_workflow.booking_requested_event", fallback: "Booking requested")
       public static let eventEnabledTitle = Loc.tr("Localizable", "screen.notification_workflow.event_enabled_title", fallback: "Send notification")
       public static let includeConfirmationLinkTitle = Loc.tr("Localizable", "screen.notification_workflow.include_confirmation_link_title", fallback: "Include confirmation link")
+      public static let leaveWithoutSaving = Loc.tr("Localizable", "screen.notification_workflow.leave_without_saving", fallback: "Leave")
       public static let messagePackageTitle = Loc.tr("Localizable", "screen.notification_workflow.message_package_title", fallback: "Message package")
       public static let messagePackageValue = Loc.tr("Localizable", "screen.notification_workflow.message_package_value", fallback: "Buy")
+      public static func rebookingInviteDelay(_ p1: Any) -> String {
+        return Loc.tr("Localizable", "screen.notification_workflow.rebooking_invite_delay", String(describing: p1), fallback: "After %@")
+      }
+      public static let rebookingInviteTitle = Loc.tr("Localizable", "screen.notification_workflow.rebooking_invite_title", fallback: "Invite to book again")
       public static let remindersSectionTitle = Loc.tr("Localizable", "screen.notification_workflow.reminders_section_title", fallback: "Reminders")
       public static let title = Loc.tr("Localizable", "screen.notification_workflow.title", fallback: "Client notifications")
+      public static let unsavedChanges = Loc.tr("Localizable", "screen.notification_workflow.unsaved_changes", fallback: "You have unsaved changes")
       public static let visitReminderEvent = Loc.tr("Localizable", "screen.notification_workflow.visit_reminder_event", fallback: "Visit reminder")
       public enum CreateMessage {
         public static let eventTitle = Loc.tr("Localizable", "screen.notification_workflow.create_message.event_title", fallback: "Event")
@@ -1913,6 +1997,7 @@ public enum Loc {
         public static let acceptPart = Loc.tr("Localizable", "screen.payments.terminal_checkout.accept_part", fallback: "Принять часть")
         public static let acceptWithTapToPay = Loc.tr("Localizable", "screen.payments.terminal_checkout.accept_with_tap_to_pay", fallback: "Accept with Tap to Pay")
         public static let amountDue = Loc.tr("Localizable", "screen.payments.terminal_checkout.amount_due", fallback: "Amount due")
+        public static let balanceRefreshFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.balance_refresh_failed", fallback: "Could not refresh the balance")
         public static let breakdownTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.breakdown_title", fallback: "Payment details")
         public static let cardEntrySecurityMessage = Loc.tr("Localizable", "screen.payments.terminal_checkout.card_entry_security_message", fallback: "The next screen will show a secure card-entry form. Maetry and the specialist do not receive or store the card number or CVC.")
         public static let cardEntrySecurityTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.card_entry_security_title", fallback: "Secure card entry")
@@ -1921,7 +2006,7 @@ public enum Loc {
         public static let cashPaymentTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_payment_title", fallback: "Cash payment")
         public static let cashReceived = Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_received", fallback: "Received")
         public static let cashRecordAmount = Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_record_amount", fallback: "Record full payment")
-        public static let cashRemainder = Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_remainder", fallback: "What should we do with the remainder?")
+        public static let cashRemainder = Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_remainder", fallback: "What about the rest?")
         public static func cashShortfallMessage(_ p1: Any, _ p2: Any, _ p3: Any) -> String {
           return Loc.tr("Localizable", "screen.payments.terminal_checkout.cash_shortfall_message", String(describing: p1), String(describing: p2), String(describing: p3), fallback: "Received: %@. Amount due: %@. Mark the service as fully paid and record the full amount of %@?")
         }
@@ -1985,11 +2070,15 @@ public enum Loc {
         public static let errorUnexpected = Loc.tr("Localizable", "screen.payments.terminal_checkout.error_unexpected", fallback: "The payment could not be completed. Try again.")
         public static let errorVisitAlreadySettled = Loc.tr("Localizable", "screen.payments.terminal_checkout.error_visit_already_settled", fallback: "This visit is already paid or closed. Refresh the list — there is no need to take payment again.")
         public static let errorVisitNotFound = Loc.tr("Localizable", "screen.payments.terminal_checkout.error_visit_not_found", fallback: "This visit was not found. Refresh the list.")
+        public static let feeQuoteFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.fee_quote_failed", fallback: "Could not calculate the processing fee")
         public static let finishVisit = Loc.tr("Localizable", "screen.payments.terminal_checkout.finish_visit", fallback: "Close the visit")
         public static let manualCardEntry = Loc.tr("Localizable", "screen.payments.terminal_checkout.manual_card_entry", fallback: "Manual card entry")
         public static let membership = Loc.tr("Localizable", "screen.payments.terminal_checkout.membership", fallback: "Абонемент")
+        public static let membershipCode = Loc.tr("Localizable", "screen.payments.terminal_checkout.membership_code", fallback: "Membership code")
         public static let membershipEmpty = Loc.tr("Localizable", "screen.payments.terminal_checkout.membership_empty", fallback: "Доступные абонементы клиента появятся здесь")
         public static let methodNotSelected = Loc.tr("Localizable", "screen.payments.terminal_checkout.method_not_selected", fallback: "Not selected")
+        public static let onlinePayment = Loc.tr("Localizable", "screen.payments.terminal_checkout.online_payment", fallback: "Online payment")
+        public static let onlinePaymentSubtitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.online_payment_subtitle", fallback: "The client pays on their own phone")
         public static let openMockCheckoutAction = Loc.tr("Localizable", "screen.payments.terminal_checkout.open_mock_checkout_action", fallback: "Open mock checkout")
         public static let paymentAmount = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_amount", fallback: "Сумма платежа")
         public static let paymentApproved = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_approved", fallback: "Payment approved")
@@ -1999,8 +2088,9 @@ public enum Loc {
         public static let paymentLinkCancel = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_cancel", fallback: "Cancel link")
         public static let paymentLinkCancelConfirmMessage = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_cancel_confirm_message", fallback: "The client won't be able to pay by this link. You can then choose another payment method.")
         public static let paymentLinkCancelConfirmTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_cancel_confirm_title", fallback: "Cancel the payment link?")
-        public static let paymentLinkCancelFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_cancel_failed", fallback: "Couldn't cancel the link. Try again.")
+        public static let paymentLinkCancelFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_cancel_failed", fallback: "Could not cancel the link")
         public static let paymentLinkCheckoutStarted = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_checkout_started", fallback: "The client opened the payment page")
+        public static let paymentLinkCreationFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_creation_failed", fallback: "Could not create the payment link")
         public static let paymentLinkExpiresIn = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_expires_in", fallback: "Link expires in")
         public static let paymentLinkKeep = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_keep", fallback: "Keep link")
         public static let paymentLinkPendingMessage = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_pending_message", fallback: "The client pays by the link. This screen updates on its own when the payment goes through.")
@@ -2010,6 +2100,7 @@ public enum Loc {
         public static let paymentLinkSubtitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_subtitle", fallback: "Send the link to the client")
         public static let paymentLinkTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_link_title", fallback: "Payment link")
         public static let paymentMethod = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_method", fallback: "Payment method")
+        public static let paymentMethodsLoadFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_methods_load_failed", fallback: "Could not load payment methods")
         public static let paymentQrCodeSubtitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_qr_code_subtitle", fallback: "Client scans the QR code")
         public static let paymentQrCodeTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_qr_code_title", fallback: "Pay by QR code")
         public static let paymentTaken = Loc.tr("Localizable", "screen.payments.terminal_checkout.payment_taken", fallback: "Payment taken")
@@ -2020,10 +2111,14 @@ public enum Loc {
         public static let previewNotice = Loc.tr("Localizable", "screen.payments.terminal_checkout.preview_notice", fallback: "Приём оплаты этим способом пока недоступен")
         public static let processingFee = Loc.tr("Localizable", "screen.payments.terminal_checkout.processing_fee", fallback: "Processing fee")
         public static let processingPayment = Loc.tr("Localizable", "screen.payments.terminal_checkout.processing_payment", fallback: "Processing payment…")
+        public static let readerLookupFailed = Loc.tr("Localizable", "screen.payments.terminal_checkout.reader_lookup_failed", fallback: "Could not search for terminals")
         public static let receiptPlaceholder = Loc.tr("Localizable", "screen.payments.terminal_checkout.receipt_placeholder", fallback: "Choose where to send it")
         public static let receiptTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.receipt_title", fallback: "Receipt")
         public static let refreshBalance = Loc.tr("Localizable", "screen.payments.terminal_checkout.refresh_balance", fallback: "Обновить остаток")
+        public static let refreshingPaymentMethods = Loc.tr("Localizable", "screen.payments.terminal_checkout.refreshing_payment_methods", fallback: "Refreshing payment methods")
+        public static let retryFeeQuote = Loc.tr("Localizable", "screen.payments.terminal_checkout.retry_fee_quote", fallback: "Recalculate fee")
         public static let retryPayment = Loc.tr("Localizable", "screen.payments.terminal_checkout.retry_payment", fallback: "Retry payment")
+        public static let retryPaymentLinkCreation = Loc.tr("Localizable", "screen.payments.terminal_checkout.retry_payment_link_creation", fallback: "Create payment link")
         public static let scanCertificate = Loc.tr("Localizable", "screen.payments.terminal_checkout.scan_certificate", fallback: "Сканировать код или штрихкод")
         public static let selectMethodTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.select_method_title", fallback: "How is the client paying?")
         public static let selectPaymentMethod = Loc.tr("Localizable", "screen.payments.terminal_checkout.select_payment_method", fallback: "Select payment method")
@@ -2044,7 +2139,7 @@ public enum Loc {
         public static let splitMethodTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_method_title", fallback: "Split")
         public static let splitPartAmount = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_part_amount", fallback: "Amount for this part")
         public static let splitReceived = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_received", fallback: "Payments received")
-        public static let splitRefreshError = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_refresh_error", fallback: "Could not refresh the balance. Retry before accepting another payment.")
+        public static let splitRefreshError = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_refresh_error", fallback: "The latest amount due is unavailable.")
         public static let splitRemaining = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_remaining", fallback: "Remaining for services")
         public static let splitReturnChange = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_return_change", fallback: "Keep change as tip")
         public static let splitTipTotal = Loc.tr("Localizable", "screen.payments.terminal_checkout.split_tip_total", fallback: "Total tips")
@@ -2061,6 +2156,7 @@ public enum Loc {
         public static let tapToPayOnIphone = Loc.tr("Localizable", "screen.payments.terminal_checkout.tap_to_pay_on_iphone", fallback: "Tap to Pay on iPhone")
         public static let tapToPayTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.tap_to_pay_title", fallback: "Tap to Pay")
         public static let terminalTitle = Loc.tr("Localizable", "screen.payments.terminal_checkout.terminal_title", fallback: "Card terminal")
+        public static let terminalsNotFound = Loc.tr("Localizable", "screen.payments.terminal_checkout.terminals_not_found", fallback: "No terminals found")
         public static let tip = Loc.tr("Localizable", "screen.payments.terminal_checkout.tip", fallback: "Tip")
         public static let title = Loc.tr("Localizable", "screen.payments.terminal_checkout.title", fallback: "Collect payment")
         public static let totalToCollect = Loc.tr("Localizable", "screen.payments.terminal_checkout.total_to_collect", fallback: "Total to collect")
@@ -2143,8 +2239,11 @@ public enum Loc {
     }
     public enum PersonalNotifications {
       public static let empty = Loc.tr("Localizable", "screen.personal_notifications.empty", fallback: "No notification categories are available for your role.")
-      public static let footer = Loc.tr("Localizable", "screen.personal_notifications.footer", fallback: "Only for this workplace. Turning off a category does not remove notifications you already received.")
+      public static let footer = Loc.tr("Localizable", "screen.personal_notifications.footer", fallback: "Turning off a type hides earlier notifications of that type and stops new ones for this salon.")
+      public static let integrationFooter = Loc.tr("Localizable", "screen.personal_notifications.integration_footer", fallback: "Get notified when a salon integration connects, disconnects, or reports a problem.")
+      public static let payments = Loc.tr("Localizable", "screen.personal_notifications.payments", fallback: "Payments and receipts")
       public static let title = Loc.tr("Localizable", "screen.personal_notifications.title", fallback: "My notifications")
+      public static let visits = Loc.tr("Localizable", "screen.personal_notifications.visits", fallback: "Visits")
     }
     public enum Position {
       public static let action = Loc.tr("Localizable", "screen.position.action", fallback: "Create position")
@@ -2307,7 +2406,7 @@ public enum Loc {
       }
       public enum Support {
         public static let action = Loc.tr("Localizable", "screen.profile.support.action", fallback: "Live chat support")
-        public static let message = Loc.tr("Localizable", "screen.profile.support.message", fallback: "We're here to help! If you have any questions or issues, our support team is always ready to assist you")
+        public static let message = Loc.tr("Localizable", "screen.profile.support.message", fallback: "Please keep your ID in the message so we can find your account and help you faster.")
         public static let notInstall = Loc.tr("Localizable", "screen.profile.support.not_install", fallback: "Telegram app is not installed")
         public static let title = Loc.tr("Localizable", "screen.profile.support.title", fallback: "Have Questions? We're Here!")
         public static let unknownId = Loc.tr("Localizable", "screen.profile.support.unknown_id", fallback: "Unknown")
@@ -2364,6 +2463,19 @@ public enum Loc {
         public static let name = Loc.tr("Localizable", "screen.public.card3.name", fallback: "Beauty Tutti")
         public static let schedule = Loc.tr("Localizable", "screen.public.card3.schedule", fallback: "mon-sun 9:00 AM - 9:00 PM")
       }
+    }
+    public enum Reconciliation {
+      public static let closing = Loc.tr("Localizable", "screen.reconciliation.closing", fallback: "Actual closing balance")
+      public static let currency = Loc.tr("Localizable", "screen.reconciliation.currency", fallback: "Currency")
+      public static let difference = Loc.tr("Localizable", "screen.reconciliation.difference", fallback: "Difference (actual − expected)")
+      public static let expected = Loc.tr("Localizable", "screen.reconciliation.expected", fallback: "Expected closing balance")
+      public static let from = Loc.tr("Localizable", "screen.reconciliation.from", fallback: "From")
+      public static let invalidPeriod = Loc.tr("Localizable", "screen.reconciliation.invalid_period", fallback: "The end must be after the start.")
+      public static let opening = Loc.tr("Localizable", "screen.reconciliation.opening", fallback: "Opening balance")
+      public static let period = Loc.tr("Localizable", "screen.reconciliation.period", fallback: "Period")
+      public static let scope = Loc.tr("Localizable", "screen.reconciliation.scope", fallback: "Only operations recorded as cash or external transfers are included.")
+      public static let title = Loc.tr("Localizable", "screen.reconciliation.title", fallback: "Cash and transfer reconciliation")
+      public static let to = Loc.tr("Localizable", "screen.reconciliation.to", fallback: "To")
     }
     public enum Resources {
       public static let add = Loc.tr("Localizable", "screen.resources.add", fallback: "Add resource")
@@ -2464,19 +2576,6 @@ public enum Loc {
       public static let unpaidPeriod = Loc.tr("Localizable", "screen.salary.unpaid_period", fallback: "Unpaid period")
       public static func unpaidPeriodExplanation(_ p1: Any) -> String {
         return Loc.tr("Localizable", "screen.salary.unpaid_period_explanation", String(describing: p1), fallback: "The amount to pay is calculated for %@. These dates are not yet covered by recorded payouts.")
-    public enum Reconciliation {
-      public static let closing = Loc.tr("Localizable", "screen.reconciliation.closing", fallback: "Actual closing balance")
-      public static let currency = Loc.tr("Localizable", "screen.reconciliation.currency", fallback: "Currency")
-      public static let difference = Loc.tr("Localizable", "screen.reconciliation.difference", fallback: "Difference (actual − expected)")
-      public static let expected = Loc.tr("Localizable", "screen.reconciliation.expected", fallback: "Expected closing balance")
-      public static let from = Loc.tr("Localizable", "screen.reconciliation.from", fallback: "From")
-      public static let invalidPeriod = Loc.tr("Localizable", "screen.reconciliation.invalid_period", fallback: "The end must be after the start.")
-      public static let opening = Loc.tr("Localizable", "screen.reconciliation.opening", fallback: "Opening balance")
-      public static let period = Loc.tr("Localizable", "screen.reconciliation.period", fallback: "Period")
-      public static let scope = Loc.tr("Localizable", "screen.reconciliation.scope", fallback: "Only operations recorded as cash or external transfers are included.")
-      public static let title = Loc.tr("Localizable", "screen.reconciliation.title", fallback: "Cash and transfer reconciliation")
-      public static let to = Loc.tr("Localizable", "screen.reconciliation.to", fallback: "To")
-    }
       }
       public static let unpaidPeriods = Loc.tr("Localizable", "screen.salary.unpaid_periods", fallback: "Unpaid periods")
       public static let wageTitle = Loc.tr("Localizable", "screen.salary.wage_title", fallback: "Fixed payment")
@@ -2842,12 +2941,15 @@ public enum Loc {
         public static let description = Loc.tr("Localizable", "screen.settings.sales_catalog.description", fallback: "Описание")
         public static let eligibleServices = Loc.tr("Localizable", "screen.settings.sales_catalog.eligible_services", fallback: "Услуги по абонементу")
         public static let empty = Loc.tr("Localizable", "screen.settings.sales_catalog.empty", fallback: "В этом каталоге пока нет позиций для продажи")
+        public static let emptySale = Loc.tr("Localizable", "screen.settings.sales_catalog.empty_sale", fallback: "Add a product, membership, or gift certificate.")
         public static let fixedValue = Loc.tr("Localizable", "screen.settings.sales_catalog.fixed_value", fallback: "Фиксированный номинал")
         public static let flexibleValue = Loc.tr("Localizable", "screen.settings.sales_catalog.flexible_value", fallback: "Гибкий номинал")
         public static let maximumValue = Loc.tr("Localizable", "screen.settings.sales_catalog.maximum_value", fallback: "До")
         public static let memberships = Loc.tr("Localizable", "screen.settings.sales_catalog.memberships", fallback: "Абонементы")
         public static let minimumValue = Loc.tr("Localizable", "screen.settings.sales_catalog.minimum_value", fallback: "От")
+        public static let newSale = Loc.tr("Localizable", "screen.settings.sales_catalog.new_sale", fallback: "New sale")
         public static let proceedToPayment = Loc.tr("Localizable", "screen.settings.sales_catalog.proceed_to_payment", fallback: "К оплате")
+        public static let productCheckoutUnavailable = Loc.tr("Localizable", "screen.settings.sales_catalog.product_checkout_unavailable", fallback: "Checkout for products is unavailable. Remove the products to pay for the remaining items.")
         public static let sellCertificate = Loc.tr("Localizable", "screen.settings.sales_catalog.sell_certificate", fallback: "Продать сертификат")
         public static let sellMembership = Loc.tr("Localizable", "screen.settings.sales_catalog.sell_membership", fallback: "Оформить абонемент")
         public static let sellProducts = Loc.tr("Localizable", "screen.settings.sales_catalog.sell_products", fallback: "Продать товары")
@@ -3051,6 +3153,14 @@ public enum Loc {
         }
       }
     }
+    public enum VacancyDraft {
+      public static let create = Loc.tr("Localizable", "screen.vacancy_draft.create", fallback: "Create vacancy")
+      public static let demoHint = Loc.tr("Localizable", "screen.vacancy_draft.demo_hint", fallback: "This draft is stored in Team until you leave the section.")
+      public static let details = Loc.tr("Localizable", "screen.vacancy_draft.details", fallback: "Responsibilities and requirements")
+      public static let edit = Loc.tr("Localizable", "screen.vacancy_draft.edit", fallback: "Vacancy draft")
+      public static let position = Loc.tr("Localizable", "screen.vacancy_draft.position", fallback: "Job title (required)")
+      public static let schedule = Loc.tr("Localizable", "screen.vacancy_draft.schedule", fallback: "Work schedule")
+    }
     public enum Visit {
       public static let addToWalletReminder = Loc.tr("Localizable", "screen.visit.add_to_wallet_reminder", fallback: "Добавьте в Apple Wallet, чтобы не забыть о визите")
       public static let cancelMessage = Loc.tr("Localizable", "screen.visit.cancel_message", fallback: "Визит будет отменен и салон получит уведомление.")
@@ -3130,6 +3240,7 @@ public enum Loc {
       public static let depositAmount = Loc.tr("Localizable", "screen.workplace_editing.deposit_amount", fallback: "Deposit amount")
       public static let depositNewClientsHint = Loc.tr("Localizable", "screen.workplace_editing.deposit_new_clients_hint", fallback: "A client is considered new until they have completed and fully paid for at least one appointment.")
       public static let depositNewClientsOnly = Loc.tr("Localizable", "screen.workplace_editing.deposit_new_clients_only", fallback: "New clients only")
+      public static let depositPaymentTimeout = Loc.tr("Localizable", "screen.workplace_editing.deposit_payment_timeout", fallback: "Time to pay")
       public static let depositPercentHint = Loc.tr("Localizable", "screen.workplace_editing.deposit_percent_hint", fallback: "Enter a percentage from 1 to 99.")
       public static let depositPercentPlaceholder = Loc.tr("Localizable", "screen.workplace_editing.deposit_percent_placeholder", fallback: "Percentage")
       public static let depositPercentTitle = Loc.tr("Localizable", "screen.workplace_editing.deposit_percent_title", fallback: "Deposit percentage")
@@ -3219,7 +3330,9 @@ public enum Loc {
         public static let workingToday = Loc.tr("Localizable", "screen.workspace.filter.working_today", fallback: "Only working today")
       }
       public enum Layout {
-        public static let edit = Loc.tr("Localizable", "screen.workspace.layout.edit", fallback: "Edit placement")
+        public static let edit = Loc.tr("Localizable", "screen.workspace.layout.edit", fallback: "Edit")
+        public static let editMode = Loc.tr("Localizable", "screen.workspace.layout.edit_mode", fallback: "Editing mode")
+        public static let noChanges = Loc.tr("Localizable", "screen.workspace.layout.no_changes", fallback: "No changes yet")
         public static let timeScale = Loc.tr("Localizable", "screen.workspace.layout.time_scale", fallback: "Time scale")
         public static let title = Loc.tr("Localizable", "screen.workspace.layout.title", fallback: "Layout")
         public static let visibleDays = Loc.tr("Localizable", "screen.workspace.layout.visible_days", fallback: "Visible days")

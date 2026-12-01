@@ -63,7 +63,7 @@
 /* screen -> profile -> support -> title */
 "screen.profile.support.title" = "¿Tienes preguntas? ¡Estamos aquí!";
 /* screen -> profile -> support -> message */
-"screen.profile.support.message" = "¡Estamos aquí para ayudarte! Si tienes alguna pregunta o problema, nuestro equipo de soporte está siempre listo para asistirte";
+"screen.profile.support.message" = "Deja tu ID en el mensaje para que podamos encontrar tu cuenta y ayudarte más rápido.";
 /* screen -> profile -> support -> action */
 "screen.profile.support.action" = "Soporte por chat en vivo";
 /* screen -> profile -> support -> user_message */
@@ -1114,7 +1114,7 @@
 /* widget -> dashboard -> services -> action */
 "widget.dashboard.services.action" = "Agregar servicio";
 /* widget -> dashboard -> staff -> title */
-"widget.dashboard.staff.title" = "Personal";
+"widget.dashboard.staff.title" = "Equipo";
 /* widget -> dashboard -> staff -> action */
 "widget.dashboard.staff.action" = "Agregar miembro del personal";
 /* widget -> dashboard -> clients -> title */
@@ -1885,6 +1885,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "widget.recovery_methods.title" = "Métodos de recuperación";
 "reusable.pending" = "Pendiente";
 "reusable.primary" = "Principal";
+"reusable.loading" = "Cargando…";
 "reusable.retry" = "Retry";
 "reusable.enabled" = "Activado";
 "reusable.disabled" = "Desactivado";
@@ -2023,7 +2024,11 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.workspace.filter.confirmed" = "Confirmada";
 "screen.workspace.filter.cancelled" = "Cancelada";
 "screen.workspace.layout.title" = "Diseño";
-"screen.workspace.layout.edit" = "Editar ubicación";
+"screen.workspace.layout.edit" = "Editar";
+/* screen -> workspace -> layout -> edit_mode */
+"screen.workspace.layout.edit_mode" = "Modo de edición";
+/* screen -> workspace -> layout -> no_changes */
+"screen.workspace.layout.no_changes" = "Aún no hay cambios";
 "screen.workspace.layout.visible_specialists" = "Especialistas visibles";
 "screen.workspace.layout.visible_days" = "Días visibles";
 "screen.workspace.layout.visible_days_one" = "1 día";
@@ -2159,6 +2164,12 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.assignment.quick_action.approve.confirm_message" = "El estado de la cita se actualizará de inmediato.";
 /* screen -> assignment -> quick_action -> approve -> button_title */
 "screen.assignment.quick_action.approve.button_title" = "Confirmar";
+
+"screen.assignment.quick_action.approve.on_behalf_title" = "¿Confirmar la cita en nombre del cliente?";
+
+"screen.assignment.quick_action.approve.on_behalf_message" = "La cita está pendiente de confirmación por parte del cliente. Continúa solo si el cliente ha aceptado la cita tal como se muestra. En el historial constará que tú la confirmaste.";
+
+"screen.assignment.quick_action.approve.on_behalf_button" = "Confirmar por el cliente";
 /* screen -> assignment -> quick_action -> reject -> title */
 "screen.assignment.quick_action.reject.title" = "Rechazar";
 /* screen -> assignment -> quick_action -> reject -> confirm_title */
@@ -2180,7 +2191,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 /* screen -> assignment -> quick_action -> reopen -> confirm_title */
 "screen.assignment.quick_action.reopen.confirm_title" = "¿Reabrir la cita?";
 /* screen -> assignment -> quick_action -> reopen -> confirm_message */
-"screen.assignment.quick_action.reopen.confirm_message" = "La cita volverá al estado Programada. Si estaba completada, el pago se restablecerá.";
+"screen.assignment.quick_action.reopen.confirm_message" = "La cita volverá al estado Programada.";
 /* screen -> assignment -> quick_action -> reopen -> button_title */
 "screen.assignment.quick_action.reopen.button_title" = "Reabrir";
 /* screen -> assignment -> quick_action -> start -> title */
@@ -2735,7 +2746,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_title" = "¿Cancelar el enlace de pago?";
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_message" = "El cliente ya no podrá pagar con este enlace. Después podrás elegir otro método de pago.";
 "screen.payments.terminal_checkout.payment_link_keep" = "Mantener enlace";
-"screen.payments.terminal_checkout.payment_link_cancel_failed" = "No se pudo cancelar el enlace. Inténtalo de nuevo.";
+"screen.payments.terminal_checkout.payment_link_cancel_failed" = "No se pudo cancelar el enlace";
 "screen.payments.terminal_checkout.total_to_collect" = "Total a cobrar";
 "screen.payments.tip_selection.continue_to_payment" = "Continuar al pago";
 "screen.payments.tip_selection.custom_subtitle" = "introduce tu propio importe";
@@ -2960,6 +2971,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.notification_workflow.booking_confirmation_description" = "Se envía cuando se crea una reserva.";
 "screen.notification_workflow.booking_changed_description" = "Se envía cuando cambian los detalles de la reserva.";
 "screen.notification_workflow.booking_cancelled_description" = "Se envía cuando se cancela una reserva.";
+"screen.notification_workflow.rebooking_invite_title" = "Invitar a reservar de nuevo";
+"screen.notification_workflow.rebooking_invite_delay" = "Después de %@";
 "screen.notification_workflow.appointment_completed_description" = "Se envía después de marcar la visita como completada.";
 "screen.notification_workflow.add_event_title" = "Añadir evento";
 "screen.notification_workflow.create_message.title" = "Crear mensaje";
@@ -2971,6 +2984,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.finance.operations_empty" = "Aún no hay operaciones";
 "screen.finance.add_operation" = "Añadir operación";
 "screen.finance.income" = "Ingreso";
+"screen.finance.record_expense" = "Registrar gasto";
+
 "screen.finance.expense" = "Gasto";
 "screen.finance.kind.appointment_payment" = "Pago de la cita";
 "screen.finance.kind.deposit" = "Depósito";
@@ -2991,6 +3006,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.finance.amount_label" = "Importe";
 "screen.finance.note_label" = "Nota";
 "screen.finance.note_placeholder" = "Nota opcional";
+"screen.finance.category_creation_hint" = "Puedes crear nuevas categorías desde el menú de categorías.";
+
 "screen.finance.category_label" = "Categoría";
 "screen.finance.select_category" = "Seleccionar categoría";
 "screen.finance.direction_label" = "Dirección";
@@ -3665,7 +3682,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.personal_notifications.title" = "Mis notificaciones";
 
-"screen.personal_notifications.footer" = "Solo para este establecimiento. Desactivar una categoría no elimina las notificaciones recibidas.";
+"screen.personal_notifications.footer" = "Al desactivar un tipo, se ocultan sus notificaciones anteriores y dejan de llegar las nuevas de este salón.";
 
 "screen.personal_notifications.empty" = "No hay categorías de notificación disponibles para tu rol.";
 
@@ -3797,6 +3814,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.booking_requests.awaiting_client" = "Esperando al cliente";
 
+"screen.booking_requests.awaiting_payment" = "Pendiente de pago";
+
 "screen.booking_requests.date_undefined" = "Fecha sin definir";
 
 "screen.resources.title" = "Recursos";
@@ -3887,7 +3906,14 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.payments.terminal_checkout.split_amount_error" = "Introduce un importe mayor que cero y no superior al saldo pendiente.";
 
-"screen.payments.terminal_checkout.split_refresh_error" = "No se pudo actualizar el saldo. Reintenta antes de cobrar otra parte.";
+"screen.payments.terminal_checkout.split_refresh_error" = "El importe pendiente actualizado no está disponible.";
+"screen.payments.terminal_checkout.balance_refresh_failed" = "No se pudo actualizar el saldo";
+"screen.payments.terminal_checkout.fee_quote_failed" = "No se pudo calcular la comisión";
+"screen.payments.terminal_checkout.retry_fee_quote" = "Recalcular comisión";
+"screen.payments.terminal_checkout.payment_link_creation_failed" = "No se pudo crear el enlace de pago";
+"screen.payments.terminal_checkout.retry_payment_link_creation" = "Crear enlace de pago";
+"screen.payments.terminal_checkout.payment_methods_load_failed" = "No se pudieron cargar los métodos de pago";
+"screen.payments.terminal_checkout.reader_lookup_failed" = "No se pudieron buscar terminales";
 
 "screen.payments.terminal_checkout.split_complete" = "Pagado por completo";
 
@@ -3895,7 +3921,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.payments.terminal_checkout.split_finish" = "Finalizar cobro";
 
-"screen.payments.terminal_checkout.cash_remainder" = "¿Qué hacemos con el sobrante?";
+"screen.payments.terminal_checkout.cash_remainder" = "¿Y el sobrante?";
 
 "screen.payments.terminal_checkout.cash_shortfall_title" = "Se recibió menos del importe a pagar";
 
@@ -4069,6 +4095,108 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.settings.sales_catalog.create_membership" = "Crear abono";
 "screen.products.create_category" = "Crear categoría";
 "screen.products.create_product" = "Crear producto";
+
+"screen.settings.sales_catalog.new_sale" = "Nueva venta";
+"screen.settings.sales_catalog.empty_sale" = "Añade un producto, una membresía o un certificado de regalo.";
+"screen.settings.sales_catalog.product_checkout_unavailable" = "El pago de productos no está disponible. Retira los productos para pagar los demás artículos.";
+
+"screen.payments.terminal_checkout.membership_code" = "Código de la membresía";
+
+"screen.payments.terminal_checkout.terminals_not_found" = "No se encontraron terminales";
+
+"screen.payments.terminal_checkout.refreshing_payment_methods" = "Actualizando métodos de pago";
+
+"screen.catalog_management.workplace_catalog" = "Catálogo";
+"screen.catalog_management.offered_services" = "Servicios ofrecidos";
+
+"screen.catalog_management.create_procedure" = "Crear procedimiento";
+"screen.catalog_management.create_bundle" = "Crear paquete";
+
+"screen.payments.terminal_checkout.online_payment_subtitle" = "El cliente paga desde su teléfono";
+"screen.payments.terminal_checkout.online_payment" = "Pago en línea";
+
+"screen.catalog_management.workplace_catalog_subtitle" = "Lo que ofreces a tus clientes";
+"screen.personal_notifications.visits" = "Visitas";
+"screen.personal_notifications.payments" = "Pagos y recibos";
+"screen.personal_notifications.integration_footer" = "Recibe avisos cuando una integración del salón se conecta, se desconecta o presenta un problema.";
+"screen.notice.mute_similar" = "Dejar de recibir notificaciones similares";
+"screen.notification_workflow.unsaved_changes" = "Tienes cambios sin guardar";
+"screen.notification_workflow.leave_without_saving" = "Salir";
+
+"screen.workplace_editing.deposit_payment_timeout" = "Tiempo para pagar";
+
+"screen.assignment.status.awaiting_deposit" = "En espera del pago del depósito";
+"screen.assignment.status.booking_expiry_countdown" = "Tiempo hasta que caduque la reserva";
+
+"screen.assignment.status.deposit_payment_expired" = "El plazo para pagar el depósito venció";
+
+"screen.assignment.status.deposit_paid_slot_unavailable" = "Depósito pagado, horario no disponible";
+
+"screen.landing.title" = "Landing";
+"screen.landing.preview_title" = "Modo de demostración";
+"screen.landing.preview_subtitle" = "Prueba a gestionar dónde pueden encontrar tu negocio los clientes. Los cambios son temporales.";
+"screen.landing.website" = "Sitio web";
+"screen.landing.maps" = "Mapas";
+"screen.landing.social" = "Redes sociales";
+"screen.landing.business_website" = "Sitio web del negocio";
+"screen.landing.google_maps" = "Google Maps";
+"screen.landing.apple_maps" = "Apple Maps";
+"screen.landing.facebook" = "Facebook";
+"screen.landing.status" = "Estado";
+"screen.landing.published" = "Publicado";
+"screen.landing.unpublished" = "Sin publicar";
+"screen.landing.publish" = "Publicar";
+"screen.landing.unpublish" = "Retirar publicación";
+
+"screen.landing.post.create" = "Crear publicación";
+"screen.landing.post.photo" = "Foto";
+"screen.landing.post.choose_photo" = "Elegir foto";
+"screen.landing.post.replace_photo" = "Cambiar foto";
+"screen.landing.post.photo_load_failed" = "No se pudo cargar la foto. Intenta seleccionarla otra vez.";
+"screen.landing.post.caption" = "Añadir un texto";
+"screen.landing.post.destinations" = "Publicar en";
+"screen.landing.post.demo_hint" = "Esta publicación solo aparecerá en la demostración.";
+"screen.landing.post.no_destinations" = "Activa un canal en Landing para publicar.";
+"screen.landing.post.publish" = "Publicar";
+"screen.landing.post.latest" = "Última publicación de demostración";
+
+"screen.vacancy_draft.create" = "Crear vacante";
+"screen.vacancy_draft.edit" = "Borrador de vacante";
+"screen.vacancy_draft.position" = "Puesto (obligatorio)";
+"screen.vacancy_draft.schedule" = "Horario de trabajo";
+"screen.vacancy_draft.details" = "Responsabilidades y requisitos";
+"screen.vacancy_draft.demo_hint" = "El borrador se conserva hasta que salgas de la sección Equipo.";
+
+/* Mascot prototype */
+"screen.mascot.title" = "Mascota";
+"screen.mascot.expression" = "Expresión";
+"screen.mascot.calm" = "En calma";
+"screen.mascot.attention" = "Requiere atención";
+"screen.mascot.working" = "En curso";
+"screen.mascot.done" = "Listo";
+"screen.mascot.bookings" = "Solicitudes de reserva";
+"screen.mascot.setup" = "Completar la configuración del espacio de trabajo";
+"screen.mascot.tryTask" = "Probar una tarea en segundo plano";
+"screen.mascot.actions" = "Acciones sugeridas";
+"screen.mascot.preview" = "Botón y modelo 3D";
+"screen.mascot.rotateHint" = "Arrastra el modelo para girarlo.";
+"screen.mascot.transparency" = "Transparencia";
+"screen.mascot.resetRotation" = "Restablecer giro";
+"screen.mascot.backdrop" = "Fondo";
+"screen.mascot.backdropColor" = "Color de fondo";
+"screen.mascot.backdropText" = "Texto de fondo";
+"screen.mascot.backdropGrid" = "Patrón de cuadros";
+"screen.mascot.tasks" = "Tareas pendientes";
+"screen.mascot.urgent" = "Tarea urgente";
+"screen.mascot.thinking" = "Pensando";
+"screen.mascot.searching" = "Buscando";
+"screen.mascot.listening" = "Escuchando";
+"screen.mascot.waiting" = "Esperando";
+"screen.mascot.confused" = "Confundido";
+"screen.mascot.surprised" = "Sorprendido";
+"screen.mascot.sleepy" = "Somnoliento";
+"screen.mascot.celebrating" = "Celebrando";
+"screen.mascot.failed" = "Algo salió mal";
 
 "screen.balance.instant_available" = "Disponible para transferencias instantáneas";
 "screen.balance.square_dashboard_description" = "Consulta el saldo y administra las transferencias en el Panel de Datos Square.";

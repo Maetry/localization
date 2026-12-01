@@ -63,7 +63,7 @@
 /* screen -> profile -> support -> title */
 "screen.profile.support.title" = "Возникли вопросы? Мы рядом!";
 /* screen -> profile -> support -> message */
-"screen.profile.support.message" = "Мы здесь, чтобы помочь тебе! Если у тебя возникли вопросы или проблемы, наша команда технической поддержки всегда готова прийти на помощь";
+"screen.profile.support.message" = "Оставьте свой ID в сообщении, чтобы мы могли найти ваш аккаунт и быстрее помочь.";
 /* screen -> profile -> support -> action */
 "screen.profile.support.action" = "Чат с поддержкой";
 /* screen -> profile -> support -> user_message */
@@ -1062,7 +1062,7 @@
 /* widget -> dashboard -> services -> action */
 "widget.dashboard.services.action" = "Добавить услугу";
 /* widget -> dashboard -> staff -> title */
-"widget.dashboard.staff.title" = "Сотрудники";
+"widget.dashboard.staff.title" = "Команда";
 /* widget -> dashboard -> staff -> action */
 "widget.dashboard.staff.action" = "Добавить сотрудника";
 /* widget -> dashboard -> clients -> title */
@@ -2290,7 +2290,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_title" = "Отменить ссылку на оплату?";
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_message" = "Клиент больше не сможет оплатить по этой ссылке. После этого можно выбрать другой способ оплаты.";
 "screen.payments.terminal_checkout.payment_link_keep" = "Оставить ссылку";
-"screen.payments.terminal_checkout.payment_link_cancel_failed" = "Не удалось отменить ссылку. Попробуйте ещё раз.";
+"screen.payments.terminal_checkout.payment_link_cancel_failed" = "Не удалось отменить ссылку";
 "screen.payments.terminal_checkout.total_to_collect" = "Итого к оплате";
 "screen.payments.terminal_checkout.cash_received" = "Получено";
 "screen.payments.terminal_checkout.change_due" = "Сдача клиенту";
@@ -2320,6 +2320,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "app_intent.open_mirror.description" = "Открывает экран зеркала";
 "app_intent.open_mirror.title" = "Открыть зеркало";
+"reusable.loading" = "Загрузка…";
 "reusable.retry" = "Повторить";
 "reusable.enabled" = "Включено";
 "reusable.disabled" = "Отключено";
@@ -2466,7 +2467,11 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.workspace.filter.confirmed" = "Подтверждена";
 "screen.workspace.filter.cancelled" = "Отменена";
 "screen.workspace.layout.title" = "Расположение";
-"screen.workspace.layout.edit" = "Редактировать расположение";
+"screen.workspace.layout.edit" = "Изменить";
+/* screen -> workspace -> layout -> edit_mode */
+"screen.workspace.layout.edit_mode" = "Режим редактирования";
+/* screen -> workspace -> layout -> no_changes */
+"screen.workspace.layout.no_changes" = "Пока нет изменений";
 "screen.workspace.layout.visible_specialists" = "Видимые специалисты";
 "screen.workspace.layout.visible_days" = "Видимые дни";
 "screen.workspace.layout.visible_days_one" = "1 день";
@@ -2584,6 +2589,12 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.assignment.quick_action.approve.confirm_message" = "Статус записи обновится сразу.";
 /* screen -> assignment -> quick_action -> approve -> button_title */
 "screen.assignment.quick_action.approve.button_title" = "Подтвердить";
+
+"screen.assignment.quick_action.approve.on_behalf_title" = "Подтвердить запись за клиента?";
+
+"screen.assignment.quick_action.approve.on_behalf_message" = "Запись ожидает подтверждения от клиента. Продолжайте, только если клиент уже согласился на запись на указанных условиях. В истории будет указано, что запись подтвердили вы.";
+
+"screen.assignment.quick_action.approve.on_behalf_button" = "Подтвердить за клиента";
 /* screen -> assignment -> quick_action -> reject -> title */
 "screen.assignment.quick_action.reject.title" = "Отклонить";
 /* screen -> assignment -> quick_action -> reject -> confirm_title */
@@ -2605,7 +2616,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 /* screen -> assignment -> quick_action -> reopen -> confirm_title */
 "screen.assignment.quick_action.reopen.confirm_title" = "Вернуть в запланировано?";
 /* screen -> assignment -> quick_action -> reopen -> confirm_message */
-"screen.assignment.quick_action.reopen.confirm_message" = "Запись вернётся в статус «Запланировано». Если она была завершена, оплата будет сброшена.";
+"screen.assignment.quick_action.reopen.confirm_message" = "Запись вернётся в статус «Запланировано».";
 /* screen -> assignment -> quick_action -> reopen -> button_title */
 "screen.assignment.quick_action.reopen.button_title" = "Вернуть";
 /* screen -> assignment -> quick_action -> start -> title */
@@ -2971,6 +2982,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.notification_workflow.booking_confirmation_description" = "Отправляется, когда создаётся запись.";
 "screen.notification_workflow.booking_changed_description" = "Отправляется, когда меняются детали записи.";
 "screen.notification_workflow.booking_cancelled_description" = "Отправляется, когда запись отменяют.";
+"screen.notification_workflow.rebooking_invite_title" = "Предложить записаться снова";
+"screen.notification_workflow.rebooking_invite_delay" = "Через %@";
 "screen.notification_workflow.appointment_completed_description" = "Отправляется после того, как визит отмечен завершённым.";
 "screen.notification_workflow.add_event_title" = "Добавить событие";
 "screen.notification_workflow.create_message.title" = "Создание отправки сообщения";
@@ -2982,6 +2995,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.finance.operations_empty" = "Пока нет операций";
 "screen.finance.add_operation" = "Добавить операцию";
 "screen.finance.income" = "Доход";
+"screen.finance.record_expense" = "Записать расход";
+
 "screen.finance.expense" = "Расход";
 "screen.finance.kind.appointment_payment" = "Оплата визита";
 "screen.finance.kind.deposit" = "Депозит";
@@ -3002,6 +3017,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.finance.amount_label" = "Сумма";
 "screen.finance.note_label" = "Заметка";
 "screen.finance.note_placeholder" = "Необязательная заметка";
+"screen.finance.category_creation_hint" = "Новые категории можно создать в меню выбора категории.";
+
 "screen.finance.category_label" = "Категория";
 "screen.finance.select_category" = "Выберите категорию";
 "screen.finance.direction_label" = "Направление";
@@ -3676,7 +3693,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.personal_notifications.title" = "Мои уведомления";
 
-"screen.personal_notifications.footer" = "Только для этого салона. Отключение категории не удаляет уже полученные уведомления.";
+"screen.personal_notifications.footer" = "Если выключить тип уведомлений, прежние уведомления этого типа скроются из ленты, а новые для этого салона перестанут приходить.";
 
 "screen.personal_notifications.empty" = "Для вашей роли пока нет доступных категорий уведомлений.";
 
@@ -3816,6 +3833,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.booking_requests.awaiting_client" = "Ожидаем клиента";
 
+"screen.booking_requests.awaiting_payment" = "Ожидаем оплату";
+
 "screen.booking_requests.date_undefined" = "Дата не определена";
 
 "screen.resources.title" = "Ресурсы";
@@ -3906,7 +3925,14 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.payments.terminal_checkout.split_amount_error" = "Введите сумму больше нуля и не больше остатка.";
 
-"screen.payments.terminal_checkout.split_refresh_error" = "Не удалось обновить остаток. Повторите перед следующей оплатой.";
+"screen.payments.terminal_checkout.split_refresh_error" = "Актуальная сумма к оплате недоступна.";
+"screen.payments.terminal_checkout.balance_refresh_failed" = "Не удалось обновить остаток";
+"screen.payments.terminal_checkout.fee_quote_failed" = "Не удалось рассчитать комиссию";
+"screen.payments.terminal_checkout.retry_fee_quote" = "Пересчитать комиссию";
+"screen.payments.terminal_checkout.payment_link_creation_failed" = "Не удалось создать ссылку на оплату";
+"screen.payments.terminal_checkout.retry_payment_link_creation" = "Создать ссылку на оплату";
+"screen.payments.terminal_checkout.payment_methods_load_failed" = "Не удалось загрузить способы оплаты";
+"screen.payments.terminal_checkout.reader_lookup_failed" = "Не удалось найти терминалы";
 
 "screen.payments.terminal_checkout.split_complete" = "Полностью оплачено";
 
@@ -3914,7 +3940,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.payments.terminal_checkout.split_finish" = "Завершить расчёт";
 
-"screen.payments.terminal_checkout.cash_remainder" = "Что сделать с остатком?";
+"screen.payments.terminal_checkout.cash_remainder" = "Что с остатком?";
 
 "screen.payments.terminal_checkout.cash_shortfall_title" = "Получено меньше суммы к оплате";
 
@@ -4088,6 +4114,108 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.sales_catalog.create_membership" = "Создать абонемент";
 "screen.products.create_category" = "Создать категорию";
 "screen.products.create_product" = "Создать товар";
+
+"screen.settings.sales_catalog.new_sale" = "Новая продажа";
+"screen.settings.sales_catalog.empty_sale" = "Добавьте товар, абонемент или подарочный сертификат.";
+"screen.settings.sales_catalog.product_checkout_unavailable" = "Оплата товаров пока недоступна. Уберите товары, чтобы оплатить остальные позиции.";
+
+"screen.payments.terminal_checkout.membership_code" = "Код абонемента";
+
+"screen.payments.terminal_checkout.terminals_not_found" = "Терминалы не найдены";
+
+"screen.payments.terminal_checkout.refreshing_payment_methods" = "Обновляем способы оплаты";
+
+"screen.catalog_management.workplace_catalog" = "Каталог";
+"screen.catalog_management.offered_services" = "Оказываемые услуги";
+
+"screen.catalog_management.create_procedure" = "Создать процедуру";
+"screen.catalog_management.create_bundle" = "Создать набор";
+
+"screen.payments.terminal_checkout.online_payment_subtitle" = "Клиент оплачивает на своём телефоне";
+"screen.payments.terminal_checkout.online_payment" = "Онлайн-оплата";
+
+"screen.catalog_management.workplace_catalog_subtitle" = "Что вы предлагаете клиентам";
+"screen.personal_notifications.visits" = "Визиты";
+"screen.personal_notifications.payments" = "Оплаты и чеки";
+"screen.personal_notifications.integration_footer" = "Уведомления о подключении, отключении или сбое интеграции салона.";
+"screen.notice.mute_similar" = "Не присылать похожие уведомления";
+"screen.notification_workflow.unsaved_changes" = "У вас есть несохранённые изменения";
+"screen.notification_workflow.leave_without_saving" = "Выйти";
+
+"screen.workplace_editing.deposit_payment_timeout" = "Время на оплату";
+
+"screen.assignment.status.awaiting_deposit" = "Ожидаем оплату депозита";
+"screen.assignment.status.booking_expiry_countdown" = "До истечения срока записи";
+
+"screen.assignment.status.deposit_payment_expired" = "Срок оплаты депозита истёк";
+
+"screen.assignment.status.deposit_paid_slot_unavailable" = "Депозит оплачен, время недоступно";
+
+"screen.landing.title" = "Landing";
+"screen.landing.preview_title" = "Демонстрационный режим";
+"screen.landing.preview_subtitle" = "Попробуйте управлять площадками, на которых клиенты могут найти ваш бизнес. Изменения временные.";
+"screen.landing.website" = "Сайт";
+"screen.landing.maps" = "Карты";
+"screen.landing.social" = "Соцсети";
+"screen.landing.business_website" = "Сайт бизнеса";
+"screen.landing.google_maps" = "Google Maps";
+"screen.landing.apple_maps" = "Apple Maps";
+"screen.landing.facebook" = "Facebook";
+"screen.landing.status" = "Статус";
+"screen.landing.published" = "Опубликовано";
+"screen.landing.unpublished" = "Не опубликовано";
+"screen.landing.publish" = "Опубликовать";
+"screen.landing.unpublish" = "Снять с публикации";
+
+"screen.landing.post.create" = "Создать публикацию";
+"screen.landing.post.photo" = "Фото";
+"screen.landing.post.choose_photo" = "Выбрать фото";
+"screen.landing.post.replace_photo" = "Заменить фото";
+"screen.landing.post.photo_load_failed" = "Не удалось загрузить фото. Попробуйте выбрать его ещё раз.";
+"screen.landing.post.caption" = "Добавить подпись";
+"screen.landing.post.destinations" = "Куда опубликовать";
+"screen.landing.post.demo_hint" = "Публикация появится только в деморежиме.";
+"screen.landing.post.no_destinations" = "Активируйте площадку в Landing, чтобы опубликовать пост.";
+"screen.landing.post.publish" = "Опубликовать";
+"screen.landing.post.latest" = "Последняя демопубликация";
+
+"screen.vacancy_draft.create" = "Создать вакансию";
+"screen.vacancy_draft.edit" = "Черновик вакансии";
+"screen.vacancy_draft.position" = "Должность (обязательно)";
+"screen.vacancy_draft.schedule" = "График работы";
+"screen.vacancy_draft.details" = "Обязанности и требования";
+"screen.vacancy_draft.demo_hint" = "Черновик хранится до выхода из раздела «Команда».";
+
+/* Mascot prototype */
+"screen.mascot.title" = "Маскот";
+"screen.mascot.expression" = "Выражение";
+"screen.mascot.calm" = "Спокойствие";
+"screen.mascot.attention" = "Нужно внимание";
+"screen.mascot.working" = "В процессе";
+"screen.mascot.done" = "Готово";
+"screen.mascot.bookings" = "Запросы на запись";
+"screen.mascot.setup" = "Завершить настройку рабочего пространства";
+"screen.mascot.tryTask" = "Попробовать фоновую задачу";
+"screen.mascot.actions" = "Предлагаемые действия";
+"screen.mascot.preview" = "Кнопка и 3D-модель";
+"screen.mascot.rotateHint" = "Проведите пальцем по модели, чтобы повернуть её.";
+"screen.mascot.transparency" = "Прозрачность";
+"screen.mascot.resetRotation" = "Сбросить поворот";
+"screen.mascot.backdrop" = "Подложка";
+"screen.mascot.backdropColor" = "Цвет фона";
+"screen.mascot.backdropText" = "Текст на фоне";
+"screen.mascot.backdropGrid" = "Шахматный узор";
+"screen.mascot.tasks" = "Есть задачи";
+"screen.mascot.urgent" = "Срочная задача";
+"screen.mascot.thinking" = "Раздумывает";
+"screen.mascot.searching" = "Ищет";
+"screen.mascot.listening" = "Слушает";
+"screen.mascot.waiting" = "Ждёт";
+"screen.mascot.confused" = "В замешательстве";
+"screen.mascot.surprised" = "Удивлён";
+"screen.mascot.sleepy" = "Сонный";
+"screen.mascot.celebrating" = "Празднует";
+"screen.mascot.failed" = "Что-то пошло не так";
 
 "screen.balance.instant_available" = "Доступно для моментальной выплаты";
 "screen.balance.square_dashboard_description" = "Остаток и настройки переводов доступны в кабинете Square.";

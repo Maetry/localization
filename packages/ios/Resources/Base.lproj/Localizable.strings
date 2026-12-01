@@ -63,7 +63,7 @@
 /* screen -> profile -> support -> title */
 "screen.profile.support.title" = "Have Questions? We're Here!";
 /* screen -> profile -> support -> message */
-"screen.profile.support.message" = "We're here to help! If you have any questions or issues, our support team is always ready to assist you";
+"screen.profile.support.message" = "Please keep your ID in the message so we can find your account and help you faster.";
 /* screen -> profile -> support -> action */
 "screen.profile.support.action" = "Live chat support";
 /* screen -> profile -> support -> user_message */
@@ -2211,7 +2211,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_title" = "Cancel the payment link?";
 "screen.payments.terminal_checkout.payment_link_cancel_confirm_message" = "The client won't be able to pay by this link. You can then choose another payment method.";
 "screen.payments.terminal_checkout.payment_link_keep" = "Keep link";
-"screen.payments.terminal_checkout.payment_link_cancel_failed" = "Couldn't cancel the link. Try again.";
+"screen.payments.terminal_checkout.payment_link_cancel_failed" = "Could not cancel the link";
 "screen.payments.terminal_checkout.total_to_collect" = "Total to collect";
 "screen.payments.terminal_checkout.cash_received" = "Received";
 "screen.payments.terminal_checkout.change_due" = "Change due";
@@ -2323,6 +2323,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "widget.recovery_methods.title" = "Recovery Methods";
 "reusable.pending" = "Pending";
 "reusable.primary" = "Primary";
+"reusable.loading" = "Loading…";
 "reusable.retry" = "Retry";
 "reusable.enabled" = "Enabled";
 "reusable.disabled" = "Disabled";
@@ -2461,7 +2462,11 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.workspace.filter.confirmed" = "Confirmed";
 "screen.workspace.filter.cancelled" = "Cancelled";
 "screen.workspace.layout.title" = "Layout";
-"screen.workspace.layout.edit" = "Edit placement";
+"screen.workspace.layout.edit" = "Edit";
+/* screen -> workspace -> layout -> edit_mode */
+"screen.workspace.layout.edit_mode" = "Editing mode";
+/* screen -> workspace -> layout -> no_changes */
+"screen.workspace.layout.no_changes" = "No changes yet";
 "screen.workspace.layout.visible_specialists" = "Visible specialists";
 "screen.workspace.layout.visible_days" = "Visible days";
 "screen.workspace.layout.visible_days_one" = "1 day";
@@ -2584,6 +2589,12 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.assignment.quick_action.approve.confirm_message" = "The booking status will be updated immediately.";
 /* screen -> assignment -> quick_action -> approve -> button_title */
 "screen.assignment.quick_action.approve.button_title" = "Confirm";
+
+"screen.assignment.quick_action.approve.on_behalf_title" = "Confirm on behalf of the client?";
+
+"screen.assignment.quick_action.approve.on_behalf_message" = "This booking is awaiting the client’s confirmation. Continue only if the client has agreed to the booking as shown. The history will record that you confirmed it.";
+
+"screen.assignment.quick_action.approve.on_behalf_button" = "Confirm for client";
 /* screen -> assignment -> quick_action -> reject -> title */
 "screen.assignment.quick_action.reject.title" = "Decline";
 /* screen -> assignment -> quick_action -> reject -> confirm_title */
@@ -2605,7 +2616,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 /* screen -> assignment -> quick_action -> reopen -> confirm_title */
 "screen.assignment.quick_action.reopen.confirm_title" = "Reopen visit?";
 /* screen -> assignment -> quick_action -> reopen -> confirm_message */
-"screen.assignment.quick_action.reopen.confirm_message" = "The visit will be moved back to the Scheduled status. If it was completed, the payment will be reset.";
+"screen.assignment.quick_action.reopen.confirm_message" = "The visit will be moved back to the Scheduled status.";
 /* screen -> assignment -> quick_action -> reopen -> button_title */
 "screen.assignment.quick_action.reopen.button_title" = "Reopen";
 /* screen -> assignment -> quick_action -> start -> title */
@@ -2971,6 +2982,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.notification_workflow.booking_confirmation_description" = "Sent when a booking is created.";
 "screen.notification_workflow.booking_changed_description" = "Sent when the booking details change.";
 "screen.notification_workflow.booking_cancelled_description" = "Sent when a booking is cancelled.";
+"screen.notification_workflow.rebooking_invite_title" = "Invite to book again";
+"screen.notification_workflow.rebooking_invite_delay" = "After %@";
 "screen.notification_workflow.appointment_completed_description" = "Sent after the visit is marked as completed.";
 "screen.notification_workflow.add_event_title" = "Add event";
 "screen.notification_workflow.create_message.title" = "Create message";
@@ -2982,6 +2995,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.finance.operations_empty" = "No operations yet";
 "screen.finance.add_operation" = "Add operation";
 "screen.finance.income" = "Income";
+"screen.finance.record_expense" = "Record expense";
+
 "screen.finance.expense" = "Expense";
 "screen.finance.kind.appointment_payment" = "Appointment payment";
 "screen.finance.kind.deposit" = "Deposit";
@@ -3002,6 +3017,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.finance.amount_label" = "Amount";
 "screen.finance.note_label" = "Note";
 "screen.finance.note_placeholder" = "Optional note";
+"screen.finance.category_creation_hint" = "You can add new categories from the category menu.";
+
 "screen.finance.category_label" = "Category";
 "screen.finance.select_category" = "Select category";
 "screen.finance.direction_label" = "Direction";
@@ -3676,7 +3693,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.personal_notifications.title" = "My notifications";
 
-"screen.personal_notifications.footer" = "Only for this workplace. Turning off a category does not remove notifications you already received.";
+"screen.personal_notifications.footer" = "Turning off a type hides earlier notifications of that type and stops new ones for this salon.";
 
 "screen.personal_notifications.empty" = "No notification categories are available for your role.";
 
@@ -3816,6 +3833,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.booking_requests.awaiting_client" = "Waiting for client";
 
+"screen.booking_requests.awaiting_payment" = "Awaiting payment";
+
 "screen.booking_requests.date_undefined" = "Date not selected";
 
 "screen.resources.title" = "Resources";
@@ -3906,7 +3925,14 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.payments.terminal_checkout.split_amount_error" = "Enter an amount greater than zero and within the remaining balance.";
 
-"screen.payments.terminal_checkout.split_refresh_error" = "Could not refresh the balance. Retry before accepting another payment.";
+"screen.payments.terminal_checkout.split_refresh_error" = "The latest amount due is unavailable.";
+"screen.payments.terminal_checkout.balance_refresh_failed" = "Could not refresh the balance";
+"screen.payments.terminal_checkout.fee_quote_failed" = "Could not calculate the processing fee";
+"screen.payments.terminal_checkout.retry_fee_quote" = "Recalculate fee";
+"screen.payments.terminal_checkout.payment_link_creation_failed" = "Could not create the payment link";
+"screen.payments.terminal_checkout.retry_payment_link_creation" = "Create payment link";
+"screen.payments.terminal_checkout.payment_methods_load_failed" = "Could not load payment methods";
+"screen.payments.terminal_checkout.reader_lookup_failed" = "Could not search for terminals";
 
 "screen.payments.terminal_checkout.split_complete" = "Fully paid";
 
@@ -3914,7 +3940,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.payments.terminal_checkout.split_finish" = "Finish checkout";
 
-"screen.payments.terminal_checkout.cash_remainder" = "What should we do with the remainder?";
+"screen.payments.terminal_checkout.cash_remainder" = "What about the rest?";
 
 "screen.payments.terminal_checkout.cash_shortfall_title" = "Received less than the amount due";
 
@@ -4088,6 +4114,108 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.sales_catalog.create_membership" = "Создать абонемент";
 "screen.products.create_category" = "Создать категорию";
 "screen.products.create_product" = "Создать товар";
+
+"screen.settings.sales_catalog.new_sale" = "New sale";
+"screen.settings.sales_catalog.empty_sale" = "Add a product, membership, or gift certificate.";
+"screen.settings.sales_catalog.product_checkout_unavailable" = "Checkout for products is unavailable. Remove the products to pay for the remaining items.";
+
+"screen.payments.terminal_checkout.membership_code" = "Membership code";
+
+"screen.payments.terminal_checkout.terminals_not_found" = "No terminals found";
+
+"screen.payments.terminal_checkout.refreshing_payment_methods" = "Refreshing payment methods";
+
+"screen.catalog_management.workplace_catalog" = "Catalog";
+"screen.catalog_management.offered_services" = "Services offered";
+
+"screen.catalog_management.create_procedure" = "Create procedure";
+"screen.catalog_management.create_bundle" = "Create bundle";
+
+"screen.payments.terminal_checkout.online_payment_subtitle" = "The client pays on their own phone";
+"screen.payments.terminal_checkout.online_payment" = "Online payment";
+
+"screen.catalog_management.workplace_catalog_subtitle" = "What you offer clients";
+"screen.personal_notifications.visits" = "Visits";
+"screen.personal_notifications.payments" = "Payments and receipts";
+"screen.personal_notifications.integration_footer" = "Get notified when a salon integration connects, disconnects, or reports a problem.";
+"screen.notice.mute_similar" = "Stop receiving similar notifications";
+"screen.notification_workflow.unsaved_changes" = "You have unsaved changes";
+"screen.notification_workflow.leave_without_saving" = "Leave";
+
+"screen.workplace_editing.deposit_payment_timeout" = "Time to pay";
+
+"screen.assignment.status.awaiting_deposit" = "Awaiting deposit payment";
+"screen.assignment.status.booking_expiry_countdown" = "Time until booking expires";
+
+"screen.assignment.status.deposit_payment_expired" = "Deposit payment expired";
+
+"screen.assignment.status.deposit_paid_slot_unavailable" = "Deposit paid, time slot unavailable";
+
+"screen.landing.title" = "Landing";
+"screen.landing.preview_title" = "Demo mode";
+"screen.landing.preview_subtitle" = "Try managing where clients can find your business. Changes are temporary.";
+"screen.landing.website" = "Website";
+"screen.landing.maps" = "Maps";
+"screen.landing.social" = "Social media";
+"screen.landing.business_website" = "Business website";
+"screen.landing.google_maps" = "Google Maps";
+"screen.landing.apple_maps" = "Apple Maps";
+"screen.landing.facebook" = "Facebook";
+"screen.landing.status" = "Status";
+"screen.landing.published" = "Published";
+"screen.landing.unpublished" = "Unpublished";
+"screen.landing.publish" = "Publish";
+"screen.landing.unpublish" = "Unpublish";
+
+"screen.landing.post.create" = "Create post";
+"screen.landing.post.photo" = "Photo";
+"screen.landing.post.choose_photo" = "Choose photo";
+"screen.landing.post.replace_photo" = "Replace photo";
+"screen.landing.post.photo_load_failed" = "The photo couldn’t be loaded. Try choosing it again.";
+"screen.landing.post.caption" = "Add a caption";
+"screen.landing.post.destinations" = "Publish to";
+"screen.landing.post.demo_hint" = "This post is only published in the demo.";
+"screen.landing.post.no_destinations" = "Activate a placement in Landing to publish a post.";
+"screen.landing.post.publish" = "Publish";
+"screen.landing.post.latest" = "Latest demo post";
+
+"screen.vacancy_draft.create" = "Create vacancy";
+"screen.vacancy_draft.edit" = "Vacancy draft";
+"screen.vacancy_draft.position" = "Job title (required)";
+"screen.vacancy_draft.schedule" = "Work schedule";
+"screen.vacancy_draft.details" = "Responsibilities and requirements";
+"screen.vacancy_draft.demo_hint" = "This draft is stored in Team until you leave the section.";
+
+/* Mascot prototype */
+"screen.mascot.title" = "Mascot";
+"screen.mascot.expression" = "Expression";
+"screen.mascot.calm" = "Calm";
+"screen.mascot.attention" = "Needs attention";
+"screen.mascot.working" = "In progress";
+"screen.mascot.done" = "Done";
+"screen.mascot.bookings" = "Booking requests";
+"screen.mascot.setup" = "Finish workspace setup";
+"screen.mascot.tryTask" = "Try a background task";
+"screen.mascot.actions" = "Suggested actions";
+"screen.mascot.preview" = "Button and 3D model";
+"screen.mascot.rotateHint" = "Drag the model to rotate it.";
+"screen.mascot.transparency" = "Transparency";
+"screen.mascot.resetRotation" = "Reset rotation";
+"screen.mascot.backdrop" = "Backdrop";
+"screen.mascot.backdropColor" = "Background color";
+"screen.mascot.backdropText" = "Background text";
+"screen.mascot.backdropGrid" = "Checkerboard";
+"screen.mascot.tasks" = "Tasks pending";
+"screen.mascot.urgent" = "Urgent task";
+"screen.mascot.thinking" = "Thinking";
+"screen.mascot.searching" = "Searching";
+"screen.mascot.listening" = "Listening";
+"screen.mascot.waiting" = "Waiting";
+"screen.mascot.confused" = "Confused";
+"screen.mascot.surprised" = "Surprised";
+"screen.mascot.sleepy" = "Sleepy";
+"screen.mascot.celebrating" = "Celebrating";
+"screen.mascot.failed" = "Something went wrong";
 
 "screen.balance.instant_available" = "Available for instant payout";
 "screen.balance.square_dashboard_description" = "View balance and manage transfers in Square Dashboard.";
