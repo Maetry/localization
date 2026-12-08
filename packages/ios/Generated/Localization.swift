@@ -1244,15 +1244,34 @@ public enum Loc {
       }
     }
     public enum Balance {
+      public static let allPayouts = Loc.tr("Localizable", "screen.balance.all_payouts", fallback: "All payouts")
       public static let available = Loc.tr("Localizable", "screen.balance.available", fallback: "Available for payout")
       public static let cashDescription = Loc.tr("Localizable", "screen.balance.cash_description", fallback: "Cash on hand will appear here when cash balance tracking is available.")
+      public static let inTransit = Loc.tr("Localizable", "screen.balance.in_transit", fallback: "In transit to bank")
       public static let instantAvailable = Loc.tr("Localizable", "screen.balance.instant_available", fallback: "Available for instant payout")
       public static let managePayouts = Loc.tr("Localizable", "screen.balance.manage_payouts", fallback: "Manage payouts")
+      public static let noPayouts = Loc.tr("Localizable", "screen.balance.no_payouts", fallback: "No payouts yet")
+      public static let payoutAccount = Loc.tr("Localizable", "screen.balance.payout_account", fallback: "Payout account")
+      public static let payoutsPaused = Loc.tr("Localizable", "screen.balance.payouts_paused", fallback: "Payouts paused by Stripe")
+      public static let payoutsPausedDescription = Loc.tr("Localizable", "screen.balance.payouts_paused_description", fallback: "Stripe is holding payouts for this account. Open payout management to see what Stripe needs.")
       public static let pending = Loc.tr("Localizable", "screen.balance.pending", fallback: "Pending")
+      public static let recentPayouts = Loc.tr("Localizable", "screen.balance.recent_payouts", fallback: "Recent payouts")
       public static let setupDescription = Loc.tr("Localizable", "screen.balance.setup_description", fallback: "Provider balances and payouts are not connected yet. You can manage payment providers in settings.")
       public static let squareDashboardDescription = Loc.tr("Localizable", "screen.balance.square_dashboard_description", fallback: "View balance and manage transfers in Square Dashboard.")
       public static let title = Loc.tr("Localizable", "screen.balance.title", fallback: "Balance")
+      public static let total = Loc.tr("Localizable", "screen.balance.total", fallback: "Total balance")
       public static let unavailable = Loc.tr("Localizable", "screen.balance.unavailable", fallback: "Data not available yet")
+      public enum Payout {
+        public static let instant = Loc.tr("Localizable", "screen.balance.payout.instant", fallback: "Instant")
+        public static let standard = Loc.tr("Localizable", "screen.balance.payout.standard", fallback: "Standard")
+        public enum Status {
+          public static let canceled = Loc.tr("Localizable", "screen.balance.payout.status.canceled", fallback: "Canceled")
+          public static let failed = Loc.tr("Localizable", "screen.balance.payout.status.failed", fallback: "Failed")
+          public static let inTransit = Loc.tr("Localizable", "screen.balance.payout.status.in_transit", fallback: "In transit")
+          public static let paid = Loc.tr("Localizable", "screen.balance.payout.status.paid", fallback: "Paid")
+          public static let pending = Loc.tr("Localizable", "screen.balance.payout.status.pending", fallback: "Pending")
+        }
+      }
     }
     public enum Booking {
       public static let addStaffNote = Loc.tr("Localizable", "screen.booking.add_staff_note", fallback: "Добавить заметку")
