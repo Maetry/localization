@@ -4250,3 +4250,13 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payouts_paused_short" = "Выплаты на паузе";
 "screen.balance.updated_just_now" = "Обновлено только что";
 "screen.balance.updated_at" = "Обновлено %@";
+
+"screen.cash_shift.title" = "Кассовые смены";
+"screen.cash_shift.open" = "Начать смену";
+"screen.cash_shift.close" = "Закончить смену";
+"screen.cash_shift.opened_at" = "Открыта";
+"screen.cash_shift.closed_at" = "Закрыта";
+"screen.cash_shift.current" = "Открытая смена";
+"screen.cash_shift.history" = "История смен";
+"screen.cash_shift.empty" = "Смен пока нет";
+"screen.cash_shift.save_failed" = "Не удалось сохранить кассовую смену. Попробуйте снова.";

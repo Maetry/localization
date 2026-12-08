@@ -1346,6 +1346,17 @@ public enum Loc {
       public static let title = Loc.tr("Localizable", "screen.booking_requests.title", fallback: "Requests")
       public static let unscheduled = Loc.tr("Localizable", "screen.booking_requests.unscheduled", fallback: "Time to be agreed")
     }
+    public enum CashShift {
+      public static let close = Loc.tr("Localizable", "screen.cash_shift.close", fallback: "End shift")
+      public static let closedAt = Loc.tr("Localizable", "screen.cash_shift.closed_at", fallback: "Closed")
+      public static let current = Loc.tr("Localizable", "screen.cash_shift.current", fallback: "Open shift")
+      public static let empty = Loc.tr("Localizable", "screen.cash_shift.empty", fallback: "No shifts yet")
+      public static let history = Loc.tr("Localizable", "screen.cash_shift.history", fallback: "Shift history")
+      public static let `open` = Loc.tr("Localizable", "screen.cash_shift.open", fallback: "Start shift")
+      public static let openedAt = Loc.tr("Localizable", "screen.cash_shift.opened_at", fallback: "Opened")
+      public static let saveFailed = Loc.tr("Localizable", "screen.cash_shift.save_failed", fallback: "Could not save the cash shift. Try again.")
+      public static let title = Loc.tr("Localizable", "screen.cash_shift.title", fallback: "Cash shifts")
+    }
     public enum Catalog {
       public static let complexHeader = Loc.tr("Localizable", "screen.catalog.complex_header", fallback: "Complexes")
       public static let placeholder = Loc.tr("Localizable", "screen.catalog.placeholder", fallback: "No services available")

@@ -4231,3 +4231,13 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.balance.payouts_paused_short" = "Transferencias en pausa";
 "screen.balance.updated_just_now" = "Actualizado ahora";
 "screen.balance.updated_at" = "Actualizado %@";
+
+"screen.cash_shift.title" = "Turnos de caja";
+"screen.cash_shift.open" = "Abrir turno";
+"screen.cash_shift.close" = "Cerrar turno";
+"screen.cash_shift.opened_at" = "Apertura";
+"screen.cash_shift.closed_at" = "Cierre";
+"screen.cash_shift.current" = "Turno abierto";
+"screen.cash_shift.history" = "Historial de turnos";
+"screen.cash_shift.empty" = "Aún no hay turnos";
+"screen.cash_shift.save_failed" = "No se pudo guardar el turno. Inténtalo de nuevo.";

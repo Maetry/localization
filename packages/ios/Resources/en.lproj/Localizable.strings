@@ -4532,3 +4532,13 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payouts_paused_short" = "Payouts paused";
 "screen.balance.updated_just_now" = "Updated just now";
 "screen.balance.updated_at" = "Updated %@";
+
+"screen.cash_shift.title" = "Cash shifts";
+"screen.cash_shift.open" = "Start shift";
+"screen.cash_shift.close" = "End shift";
+"screen.cash_shift.opened_at" = "Opened";
+"screen.cash_shift.closed_at" = "Closed";
+"screen.cash_shift.current" = "Open shift";
+"screen.cash_shift.history" = "Shift history";
+"screen.cash_shift.empty" = "No shifts yet";
+"screen.cash_shift.save_failed" = "Could not save the cash shift. Try again.";
