@@ -3808,7 +3808,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.unit_economic.source.drop_off_note" = "Only missing time slots and errors are known reasons. Other journeys were simply not finished.";
 
-"screen.balance.title" = "Balance";
+"screen.balance.title" = "Money";
 "screen.balance.available" = "Available for payout";
 "screen.balance.pending" = "Pending";
 "screen.balance.unavailable" = "Data not available yet";
@@ -4237,8 +4237,6 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payout_account" = "Payout account";
 "screen.balance.payouts_paused" = "Payouts paused by Stripe";
 "screen.balance.payouts_paused_description" = "Stripe is holding payouts for this account. Open payout management to see what Stripe needs.";
-"screen.balance.recent_payouts" = "Recent payouts";
-"screen.balance.all_payouts" = "All payouts";
 "screen.balance.no_payouts" = "No payouts yet";
 "screen.balance.payout.instant" = "Instant";
 "screen.balance.payout.standard" = "Standard";
@@ -4247,3 +4245,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payout.status.paid" = "Paid";
 "screen.balance.payout.status.failed" = "Failed";
 "screen.balance.payout.status.canceled" = "Canceled";
+"screen.balance.payouts" = "Payouts";
+"screen.balance.total_short" = "Total %@";
+"screen.balance.payouts_paused_short" = "Payouts paused";
+"screen.balance.updated_just_now" = "Updated just now";
+"screen.balance.updated_at" = "Updated %@";

@@ -3808,7 +3808,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.unit_economic.source.drop_off_note" = "Известные причины — только отсутствие свободного времени и ошибки. Остальные пути просто не завершили.";
 
-"screen.balance.title" = "Баланс";
+"screen.balance.title" = "Деньги";
 "screen.balance.available" = "Доступно к выводу";
 "screen.balance.pending" = "В ожидании";
 "screen.balance.unavailable" = "Данные пока недоступны";
@@ -4237,8 +4237,6 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payout_account" = "Счёт для выплат";
 "screen.balance.payouts_paused" = "Выплаты приостановлены Stripe";
 "screen.balance.payouts_paused_description" = "Stripe удерживает выплаты по этому аккаунту. Откройте управление выплатами, чтобы узнать, что нужно Stripe.";
-"screen.balance.recent_payouts" = "Последние выплаты";
-"screen.balance.all_payouts" = "Все выплаты";
 "screen.balance.no_payouts" = "Выплат пока нет";
 "screen.balance.payout.instant" = "Моментальная";
 "screen.balance.payout.standard" = "Обычная";
@@ -4247,3 +4245,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.balance.payout.status.paid" = "Зачислена";
 "screen.balance.payout.status.failed" = "Не прошла";
 "screen.balance.payout.status.canceled" = "Отменена";
+"screen.balance.payouts" = "Выплаты";
+"screen.balance.total_short" = "Всего %@";
+"screen.balance.payouts_paused_short" = "Выплаты на паузе";
+"screen.balance.updated_just_now" = "Обновлено только что";
+"screen.balance.updated_at" = "Обновлено %@";

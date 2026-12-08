@@ -3797,7 +3797,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.unit_economic.source.drop_off_note" = "Solo se conocen como causas la falta de horarios y los errores. El resto simplemente no terminó.";
 
-"screen.balance.title" = "Saldo";
+"screen.balance.title" = "Dinero";
 "screen.balance.available" = "Disponible para transferir";
 "screen.balance.pending" = "Pendiente";
 "screen.balance.unavailable" = "Datos aún no disponibles";
@@ -4218,8 +4218,6 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.balance.payout_account" = "Cuenta para transferencias";
 "screen.balance.payouts_paused" = "Stripe ha pausado las transferencias";
 "screen.balance.payouts_paused_description" = "Stripe está reteniendo las transferencias de esta cuenta. Abre la gestión de transferencias para ver qué necesita Stripe.";
-"screen.balance.recent_payouts" = "Transferencias recientes";
-"screen.balance.all_payouts" = "Todas las transferencias";
 "screen.balance.no_payouts" = "Aún no hay transferencias";
 "screen.balance.payout.instant" = "Instantánea";
 "screen.balance.payout.standard" = "Estándar";
@@ -4228,3 +4226,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.balance.payout.status.paid" = "Pagada";
 "screen.balance.payout.status.failed" = "Fallida";
 "screen.balance.payout.status.canceled" = "Cancelada";
+"screen.balance.payouts" = "Transferencias";
+"screen.balance.total_short" = "Total %@";
+"screen.balance.payouts_paused_short" = "Transferencias en pausa";
+"screen.balance.updated_just_now" = "Actualizado ahora";
+"screen.balance.updated_at" = "Actualizado %@";
