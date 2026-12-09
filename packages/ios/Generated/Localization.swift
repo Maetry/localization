@@ -1352,6 +1352,7 @@ public enum Loc {
       public static let current = Loc.tr("Localizable", "screen.cash_shift.current", fallback: "Open shift")
       public static let empty = Loc.tr("Localizable", "screen.cash_shift.empty", fallback: "No shifts yet")
       public static let history = Loc.tr("Localizable", "screen.cash_shift.history", fallback: "Shift history")
+      public static let note = Loc.tr("Localizable", "screen.cash_shift.note", fallback: "Note")
       public static let `open` = Loc.tr("Localizable", "screen.cash_shift.open", fallback: "Start shift")
       public static let openedAt = Loc.tr("Localizable", "screen.cash_shift.opened_at", fallback: "Opened")
       public static let saveFailed = Loc.tr("Localizable", "screen.cash_shift.save_failed", fallback: "Could not save the cash shift. Try again.")

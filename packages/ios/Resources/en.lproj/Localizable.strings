@@ -4542,3 +4542,4 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.cash_shift.history" = "Shift history";
 "screen.cash_shift.empty" = "No shifts yet";
 "screen.cash_shift.save_failed" = "Could not save the cash shift. Try again.";
+"screen.cash_shift.note" = "Note";
