@@ -2,13 +2,13 @@ name: Localization Pipeline
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main, dev ]
     paths:
       - 'resources/**'
       - 'tools/**'
       - '.github/workflows/localization.yml'
   pull_request:
-    branches: [ main ]
+    branches: [ main, dev ]
     paths:
       - 'resources/**'
       - 'tools/**'
