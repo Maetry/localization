@@ -4242,3 +4242,19 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.cash_shift.empty" = "Aún no hay turnos";
 "screen.cash_shift.save_failed" = "No se pudo guardar el turno. Inténtalo de nuevo.";
 "screen.cash_shift.note" = "Nota";
+
+"screen.profile.appearance.text_size" = "Tamaño del texto";
+"screen.profile.appearance.accent_color" = "Color de acento";
+"screen.profile.appearance.system" = "Sistema";
+"screen.profile.appearance.small" = "Pequeño";
+"screen.profile.appearance.standard" = "Estándar";
+"screen.profile.appearance.large" = "Grande";
+"screen.profile.appearance.extra_large" = "Muy grande";
+"screen.profile.appearance.blue" = "Azul";
+"screen.profile.appearance.purple" = "Morado";
+"screen.profile.appearance.pink" = "Rosa";
+"screen.profile.appearance.red" = "Rojo";
+"screen.profile.appearance.orange" = "Naranja";
+"screen.profile.appearance.yellow" = "Amarillo";
+"screen.profile.appearance.green" = "Verde";
+"screen.profile.appearance.graphite" = "Grafito";

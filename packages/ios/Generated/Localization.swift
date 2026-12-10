@@ -2416,6 +2416,23 @@ public enum Loc {
       public enum AppIcon {
         public static let title = Loc.tr("Localizable", "screen.profile.app_icon.title", fallback: "App Icon")
       }
+      public enum Appearance {
+        public static let accentColor = Loc.tr("Localizable", "screen.profile.appearance.accent_color", fallback: "Accent color")
+        public static let blue = Loc.tr("Localizable", "screen.profile.appearance.blue", fallback: "Blue")
+        public static let extraLarge = Loc.tr("Localizable", "screen.profile.appearance.extra_large", fallback: "Extra large")
+        public static let graphite = Loc.tr("Localizable", "screen.profile.appearance.graphite", fallback: "Graphite")
+        public static let green = Loc.tr("Localizable", "screen.profile.appearance.green", fallback: "Green")
+        public static let large = Loc.tr("Localizable", "screen.profile.appearance.large", fallback: "Large")
+        public static let orange = Loc.tr("Localizable", "screen.profile.appearance.orange", fallback: "Orange")
+        public static let pink = Loc.tr("Localizable", "screen.profile.appearance.pink", fallback: "Pink")
+        public static let purple = Loc.tr("Localizable", "screen.profile.appearance.purple", fallback: "Purple")
+        public static let red = Loc.tr("Localizable", "screen.profile.appearance.red", fallback: "Red")
+        public static let small = Loc.tr("Localizable", "screen.profile.appearance.small", fallback: "Small")
+        public static let standard = Loc.tr("Localizable", "screen.profile.appearance.standard", fallback: "Standard")
+        public static let system = Loc.tr("Localizable", "screen.profile.appearance.system", fallback: "System")
+        public static let textSize = Loc.tr("Localizable", "screen.profile.appearance.text_size", fallback: "Text size")
+        public static let yellow = Loc.tr("Localizable", "screen.profile.appearance.yellow", fallback: "Yellow")
+      }
       public enum DangerZone {
         public static let deleteHint = Loc.tr("Localizable", "screen.profile.danger_zone.delete_hint", fallback: "This action cannot be undone")
         public static let deleteMessageAlert = Loc.tr("Localizable", "screen.profile.danger_zone.delete_message_alert", fallback: "To confirm, enter your nickname in the field below")
