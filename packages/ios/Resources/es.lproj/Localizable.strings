@@ -157,7 +157,7 @@
 /* screen -> profile -> danger_zone -> delete_title */
 "screen.profile.danger_zone.delete_title" = "Eliminar usuario";
 /* screen -> profile -> danger_zone -> delete_hint */
-"screen.profile.danger_zone.delete_hint" = "Esta acción no se puede deshacer";
+"screen.profile.danger_zone.delete_hint" = "Puedes eliminar tu cuenta de forma permanente.";
 /* screen -> profile -> danger_zone -> delete_title_alert */
 "screen.profile.danger_zone.delete_title_alert" = "Esta acción no se puede deshacer. ¿Estás seguro de que deseas eliminar?";
 /* screen -> profile -> danger_zone -> delete_message_alert */
@@ -1915,10 +1915,10 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.feedback_composer.description_section_title" = "¿Qué pasó?";
 "screen.feedback_composer.description_placeholder" = "Describe el problema y lo que esperabas que ocurriera.";
 "screen.feedback_composer.privacy_hint" = "Incluye solo los datos personales que quieras compartir.";
-"screen.debug.tab_logger" = "Logger";
-"screen.debug.tab_database" = "BD";
-"screen.debug.tab_toggles" = "Interruptores";
-"screen.debug.tab_device_info" = "Información del dispositivo";
+"screen.debug.tab_logger" = "Pulse";
+"screen.debug.tab_database" = "Database";
+"screen.debug.tab_toggles" = "Toggles";
+"screen.debug.tab_device_info" = "Info";
 "screen.debug.server_url_section_title" = "URL del servidor";
 "screen.debug.server_url_picker_title" = "Base";
 "screen.debug.feature_flags_section_title" = "Flags de funciones";
@@ -3755,9 +3755,10 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.side_menu.pinned" = "Fijados";
 "screen.side_menu.hidden" = "Ocultos";
-"screen.side_menu.pin" = "Fijar";
-"screen.side_menu.unpin" = "Desfijar";
-"screen.side_menu.hide" = "Ocultar";
+"screen.side_menu.pin" = "Fijar en la barra de pestañas";
+"screen.side_menu.unpin" = "Desfijar de la barra de pestañas";
+"screen.side_menu.replace_tab" = "Reemplazar una pestaña";
+"screen.side_menu.hide" = "Ocultar del menú lateral";
 "screen.side_menu.show" = "Mostrar en el menú";
 "screen.side_menu.expanded" = "Expandido";
 "screen.side_menu.collapsed" = "Contraído";
@@ -3837,6 +3838,67 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 // Mailings
 "screen.mailings.title" = "Envíos";
+"screen.social_posting.title" = "Publicaciones";
+"screen.social_posting.accounts" = "Redes sociales";
+"screen.social_posting.connect" = "Conectar cuenta";
+"screen.social_posting.choose_provider" = "Elige una red social";
+"screen.social_posting.demo_account" = "Cuenta de demostración %d";
+"screen.social_posting.demo_notice" = "Modo de demostración. El contenido solo se guarda en esta sesión. No se envía nada a las redes sociales.";
+"screen.social_posting.empty" = "No hay publicaciones programadas";
+"screen.social_posting.create" = "Nueva publicación";
+"screen.social_posting.caption" = "Texto de la publicación";
+"screen.social_posting.photo" = "Foto";
+"screen.social_posting.photo_selected" = "Foto seleccionada";
+"screen.social_posting.targets" = "Publicar en";
+"screen.social_posting.date" = "Fecha y hora";
+"screen.social_posting.schedule" = "Programar";
+"screen.social_posting.scheduled" = "Programada";
+"screen.social_posting.photo_required" = "Elige una foto para Instagram.";
+"screen.social_posting.preview" = "Vista previa";
+"screen.social_posting.draft" = "Borrador";
+"screen.social_posting.drafts" = "Borradores";
+"screen.social_posting.published" = "Publicada";
+"screen.social_posting.published_posts" = "Publicadas";
+"screen.social_posting.choose_post" = "Selecciona una publicación";
+"screen.social_posting.parameters" = "Ajustes de publicación";
+"screen.social_posting.account" = "Cuenta";
+"screen.social_posting.status" = "Estado";
+"screen.social_posting.created" = "Creada";
+"screen.social_posting.reschedule" = "Reprogramar";
+"screen.social_posting.return_to_draft" = "Volver a borradores";
+"screen.social_posting.add_photo" = "Añadir fotos";
+"screen.social_posting.remove_photo" = "Quitar foto %d";
+"screen.social_posting.photo_number" = "Foto %d";
+"screen.social_posting.photo_position" = "Foto %d de %d";
+"screen.social_posting.photo_load_failed" = "No se pudieron cargar todas las fotos seleccionadas.";
+"screen.social_posting.previous_photo" = "Foto anterior";
+"screen.social_posting.next_photo" = "Foto siguiente";
+"screen.social_posting.carousel" = "Carrusel";
+"screen.social_posting.no_caption" = "Sin texto";
+"screen.social_posting.like" = "Me gusta";
+"screen.social_posting.comment" = "Comentar";
+"screen.social_posting.share" = "Compartir";
+"screen.social_posting.connect_notice" = "En Postiz, elige Add Channel, selecciona una red social e inicia sesión.";
+"screen.social_posting.demo_availability" = "Hemos abierto más citas esta semana. Elige un horario en nuestro perfil.";
+"screen.social_posting.demo_schedule" = "La agenda de la próxima semana ya está disponible. ¡Nos vemos en Bloom Studio!";
+"screen.social_posting.demo_draft" = "Ideas para manicuras de invierno de Bloom Studio.";
+"screen.social_posting.demo_published" = "Bloom Studio ahora abre los domingos. Ya puedes reservar.";
+"screen.social_posting.media" = "Contenido multimedia";
+"screen.social_posting.media_type" = "Tipo de contenido";
+"screen.social_posting.video" = "Vídeo";
+"screen.social_posting.add_video" = "Elegir vídeo";
+"screen.social_posting.video_load_failed" = "No se pudo cargar el vídeo.";
+"screen.social_posting.scene" = "Escena";
+"screen.social_posting.available_slots" = "Horarios disponibles";
+"screen.social_posting.scene_date" = "Fecha en la escena";
+"screen.social_posting.scene_slot" = "Hora %d";
+"screen.social_posting.rendering_scene" = "Renderizando escena…";
+"screen.social_posting.render_failed" = "No se pudo renderizar la escena. Se guardó el borrador.";
+"screen.social_posting.save_draft" = "Guardar borrador";
+"screen.social_posting.publish_demo" = "Publicar en modo de demostración";
+"screen.social_posting.media_required" = "Instagram requiere una foto, un vídeo o una escena.";
+"screen.social_posting.media_changes_draft" = "Al cambiar el contenido multimedia, la publicación vuelve a borradores.";
+"screen.social_posting.replace_video" = "Reemplazar vídeo";
 "screen.mailings.create" = "Crear envío";
 "screen.mailings.detail.title" = "Envío";
 "screen.mailings.draft" = "Borrador";
@@ -4191,6 +4253,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.mascot.thinking" = "Pensando";
 "screen.mascot.searching" = "Buscando";
 "screen.mascot.listening" = "Escuchando";
+"screen.mascot.command_placeholder" = "Escribe un comando para Mae";
 "screen.mascot.waiting" = "Esperando";
 "screen.mascot.confused" = "Confundido";
 "screen.mascot.surprised" = "Sorprendido";
@@ -4201,18 +4264,11 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.balance.instant_available" = "Disponible para transferencias instantáneas";
 "screen.balance.square_dashboard_description" = "Consulta el saldo y administra las transferencias en el Panel de Datos Square.";
 "screen.balance.manage_payouts" = "Gestionar transferencias";
-
-"screen.reconciliation.title" = "Conciliación de efectivo y transferencias";
-"screen.reconciliation.period" = "Período";
-"screen.reconciliation.from" = "Desde";
-"screen.reconciliation.to" = "Hasta";
-"screen.reconciliation.currency" = "Moneda";
-"screen.reconciliation.opening" = "Saldo inicial";
-"screen.reconciliation.closing" = "Saldo real al cierre";
-"screen.reconciliation.expected" = "Saldo esperado al cierre";
-"screen.reconciliation.difference" = "Diferencia (real − esperado)";
-"screen.reconciliation.invalid_period" = "El final debe ser posterior al inicio.";
-"screen.reconciliation.scope" = "Se incluyen únicamente las operaciones registradas como efectivo o transferencias externas.";
+"screen.balance.payouts" = "Transferencias";
+"screen.balance.total_short" = "Total %@";
+"screen.balance.payouts_paused_short" = "Transferencias en pausa";
+"screen.balance.updated_just_now" = "Actualizado ahora";
+"screen.balance.updated_at" = "Actualizado %@";
 "screen.balance.total" = "Saldo total";
 "screen.balance.in_transit" = "En camino al banco";
 "screen.balance.payout_account" = "Cuenta para transferencias";
@@ -4226,11 +4282,6 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.balance.payout.status.paid" = "Pagada";
 "screen.balance.payout.status.failed" = "Fallida";
 "screen.balance.payout.status.canceled" = "Cancelada";
-"screen.balance.payouts" = "Transferencias";
-"screen.balance.total_short" = "Total %@";
-"screen.balance.payouts_paused_short" = "Transferencias en pausa";
-"screen.balance.updated_just_now" = "Actualizado ahora";
-"screen.balance.updated_at" = "Actualizado %@";
 
 "screen.cash_shift.title" = "Turnos de caja";
 "screen.cash_shift.open" = "Abrir turno";
@@ -4242,6 +4293,96 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.cash_shift.empty" = "Aún no hay turnos";
 "screen.cash_shift.save_failed" = "No se pudo guardar el turno. Inténtalo de nuevo.";
 "screen.cash_shift.note" = "Nota";
+
+"screen.reconciliation.title" = "Conciliación de efectivo y transferencias";
+"screen.reconciliation.period" = "Período";
+"screen.reconciliation.from" = "Desde";
+"screen.reconciliation.to" = "Hasta";
+"screen.reconciliation.currency" = "Moneda";
+"screen.reconciliation.opening" = "Saldo inicial";
+"screen.reconciliation.closing" = "Saldo real al cierre";
+"screen.reconciliation.expected" = "Saldo esperado al cierre";
+"screen.reconciliation.difference" = "Diferencia (real − esperado)";
+"screen.reconciliation.invalid_period" = "El final debe ser posterior al inicio.";
+"screen.reconciliation.scope" = "Se incluyen únicamente las operaciones registradas como efectivo o transferencias externas.";
+
+"screen.procedure_extras.work_examples" = "Ejemplos de trabajos";
+"screen.procedure_extras.suggestions" = "Servicios sugeridos";
+"screen.procedure_extras.options" = "Opciones";
+"screen.procedure_extras.extra_minutes" = "Minutos adicionales";
+"screen.procedure_extras.extra_price" = "Precio adicional";
+"screen.procedure_extras.catalog_unavailable" = "No se pudieron cargar los servicios";
+"screen.procedure_extras.no_services" = "No hay otros servicios";
+"screen.procedure_extras.options_hint" = "El cliente puede elegir opciones al reservar en línea y tú puedes añadirlas al crear una cita. Las opciones pueden cambiar el precio y la duración del servicio.";
+"screen.procedure_extras.suggestions_online_booking_hint" = "Estos servicios se sugerirán durante la reserva en línea.";
+
+"screen.unit_economic.source.funnel_title" = "Embudo de conversión";
+"screen.unit_economic.source.link_opens" = "Aperturas del enlace";
+"screen.unit_economic.source.requests_created" = "Solicitudes creadas";
+"screen.unit_economic.source.visits_scheduled" = "Visitas programadas";
+"screen.unit_economic.source.example_ranges" = "Rangos de conversión provisionales";
+"screen.unit_economic.source.below_range" = "Por debajo del rango";
+"screen.unit_economic.source.within_range" = "Dentro del rango";
+"screen.unit_economic.source.above_range" = "Por encima del rango";
+"screen.unit_economic.source.overall_conversion_hint" = "Proporción de procesos de reserva que terminaron en una solicitud";
+
+"screen.procedure_extras.option_type" = "Tipo de opción";
+"screen.procedure_extras.toggle_option" = "Opcional";
+"screen.procedure_extras.option_name" = "Nombre";
+"screen.procedure_extras.choice_option" = "Elegir una variante";
+"screen.procedure_extras.minimum_quantity" = "Mínimo";
+"screen.procedure_extras.maximum_quantity" = "Máximo";
+"screen.procedure_extras.per_unit" = "Por unidad";
+"screen.procedure_extras.variant_title" = "Variante %d";
+"screen.procedure_extras.add_variant" = "Añadir variante";
+"screen.procedure_extras.option_preview" = "Vista del cliente";
+
+"screen.first_workplace.experience_title" = "¿Ya usas un servicio de reservas?";
+"screen.first_workplace.starting" = "Estoy empezando";
+"screen.first_workplace.switching" = "Ya uso un servicio";
+"screen.first_workplace.platform" = "Servicio actual";
+"screen.first_workplace.other_platform" = "Otro servicio";
+"screen.first_workplace.migration_unavailable" = "La importación de datos aún no está disponible. Puedes configurar tu salón manualmente.";
+"screen.first_workplace.progress" = "Progreso de configuración";
+"screen.first_workplace.continue_action" = "Continuar";
+"screen.first_workplace.join_workspace" = "Unirme a un salón";
+"screen.first_workplace.address_title" = "¿Dónde está tu salón?";
+"screen.first_workplace.address_message" = "Busca por dirección o nombre del negocio.";
+"screen.first_workplace.address_search" = "Dirección o nombre del negocio";
+"screen.first_workplace.use_address" = "Buscar esta dirección";
+"screen.first_workplace.change_address" = "Cambiar dirección";
+"screen.first_workplace.nearby" = "Salones cercanos";
+"screen.first_workplace.team_title" = "¿Quién trabaja en tu salón?";
+"screen.first_workplace.team_message" = "Añade a los especialistas que atienden clientes. Si trabajas por tu cuenta, escribe solo tu nombre.";
+"screen.first_workplace.owner" = "Propietario";
+"screen.first_workplace.member" = "Miembro %d";
+"screen.first_workplace.specialist_name" = "Nombre del especialista";
+"screen.first_workplace.add_specialist" = "Añadir especialista";
+"screen.first_workplace.services_title" = "¿Qué servicios ofreces?";
+"screen.first_workplace.services_message" = "Elige servicios de las plantillas o añade los tuyos. Puedes completar el catálogo más tarde.";
+"screen.first_workplace.industry" = "Categoría del negocio";
+"screen.first_workplace.selected_services" = "Tus servicios";
+"screen.first_workplace.service_name" = "Nombre del servicio";
+"screen.first_workplace.add_service" = "Añadir un servicio personalizado";
+"screen.first_workplace.minutes" = "Duración en minutos";
+"screen.first_workplace.price" = "Precio (%@)";
+"screen.first_workplace.templates_unavailable" = "Las plantillas no están disponibles por ahora. Puedes añadir tus propios servicios.";
+"screen.first_workplace.hours_title" = "¿En qué horario abre tu salón?";
+"screen.first_workplace.hours_message" = "Toca un día para abrirlo y elige las horas de apertura y cierre. Deja cerrados los demás días.";
+"screen.first_workplace.opens" = "Apertura";
+"screen.first_workplace.closes" = "Cierre";
+"screen.first_workplace.branding_title" = "¿Cómo se llama tu salón?";
+"screen.first_workplace.branding_message" = "Los clientes verán este nombre en tu página de reservas.";
+"screen.first_workplace.business_name" = "Nombre del salón";
+"screen.first_workplace.place_verification" = "Para un negocio del mapa, enviamos la invitación al teléfono publicado. Añade servicios y horarios para recibirla.";
+"screen.first_workplace.ownership_title" = "Verifica la titularidad";
+"screen.first_workplace.ownership_message" = "Elige un contacto guardado para recibir la invitación de titularidad.";
+"screen.first_workplace.ownership_unavailable" = "No hay un contacto disponible para enviar la invitación de titularidad. Si ya tienes una invitación al equipo, elige «Unirme a un salón».";
+"screen.first_workplace.invitation_title" = "Revisa tus mensajes";
+"screen.first_workplace.invitation_message" = "Enviamos una invitación de titularidad a %@. Abre el enlace para terminar de configurar tu salón.";
+"screen.first_workplace.ready_title" = "Tu salón está listo";
+"screen.first_workplace.ready_message" = "Ya puedes gestionar tu salón en Maetry.";
+"screen.first_workplace.open_workspace" = "Abrir salón";
 
 "screen.profile.appearance.text_size" = "Tamaño del texto";
 "screen.profile.appearance.accent_color" = "Color de acento";
@@ -4258,3 +4399,9 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.profile.appearance.yellow" = "Amarillo";
 "screen.profile.appearance.green" = "Verde";
 "screen.profile.appearance.graphite" = "Grafito";
+
+"screen.first_workplace.public_link" = "Abrir página pública";
+"screen.first_workplace.share_public_link" = "Compartir enlace del salón";
+"screen.first_workplace.resend_invitation" = "Reenviar invitación";
+"screen.first_workplace.mae_help_title" = "Hola, soy Mae";
+"screen.first_workplace.mae_help_message" = "Soy tu asistente. Te ayudaré a configurar tu salón paso a paso.";
