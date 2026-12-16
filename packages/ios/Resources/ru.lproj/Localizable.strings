@@ -338,6 +338,10 @@
 "screen.schedule.salon_template_tip.action" = "Настроить шаблон салона";
 "screen.schedule.salon_template_tip.message" = "Время работы мастеров должно входить во время работы салона. Сначала настрой шаблон графика салона.";
 "screen.schedule.salon_template_tip.title" = "Шаблон графика салона не настроен";
+/* screen -> schedule -> apply_to_footer -> synchronized */
+"screen.schedule.apply_to_footer.synchronized" = "Пока в салоне один мастер, график салона и мастера меняются вместе.";
+/* screen -> schedule -> apply_to_footer -> several */
+"screen.schedule.apply_to_footer.several" = "Изменения затронут всех, кто указан выше.";
 /* screen -> schedule -> schedule_text -> day_off */
 "screen.schedule.schedule_text.day_off" = " - Выходной";
 /* screen -> schedule -> schedule_text -> everyday */

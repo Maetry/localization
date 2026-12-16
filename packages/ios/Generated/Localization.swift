@@ -2792,6 +2792,10 @@ public enum Loc {
       public static let weeklySchedule = Loc.tr("Localizable", "screen.schedule.weekly_schedule", fallback: "Weekly template")
       public static let workTime = Loc.tr("Localizable", "screen.schedule.work_time", fallback: "Working time")
       public static let workspaceSchedule = Loc.tr("Localizable", "screen.schedule.workspace_schedule", fallback: "Salon schedule")
+      public enum ApplyToFooter {
+        public static let several = Loc.tr("Localizable", "screen.schedule.apply_to_footer.several", fallback: "Changes apply to everyone listed above.")
+        public static let synchronized = Loc.tr("Localizable", "screen.schedule.apply_to_footer.synchronized", fallback: "While the salon has one specialist, the salon hours and the specialist's schedule change together.")
+      }
       public enum EditDays {
         public static let one = Loc.tr("Localizable", "screen.schedule.edit_days.one", fallback: "Edit %{days} day")
         public static let other = Loc.tr("Localizable", "screen.schedule.edit_days.other", fallback: "Edit %{days} days")

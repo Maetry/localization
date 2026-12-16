@@ -338,6 +338,10 @@
 "screen.schedule.salon_template_tip.action" = "Set up salon template";
 "screen.schedule.salon_template_tip.message" = "Specialists working hours should fall within the salon working hours. Set up the salon schedule template first.";
 "screen.schedule.salon_template_tip.title" = "Salon schedule template is not set";
+/* screen -> schedule -> apply_to_footer -> synchronized */
+"screen.schedule.apply_to_footer.synchronized" = "While the salon has one specialist, the salon hours and the specialist's schedule change together.";
+/* screen -> schedule -> apply_to_footer -> several */
+"screen.schedule.apply_to_footer.several" = "Changes apply to everyone listed above.";
 /* screen -> schedule -> schedule_text -> day_off */
 "screen.schedule.schedule_text.day_off" = " - Day off";
 /* screen -> schedule -> schedule_text -> everyday */
