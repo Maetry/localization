@@ -876,6 +876,18 @@
 "screen.workplace_editing.confirmation_mode_auto" = "Confirmación automática";
 /* screen -> workplace_editing -> confirmation_mode_request */
 "screen.workplace_editing.confirmation_mode_request" = "Por solicitud";
+/* screen -> workplace_editing -> master_assignment_title */
+"screen.workplace_editing.master_assignment_title" = "Cualquier profesional";
+/* screen -> workplace_editing -> master_assignment_hint */
+"screen.workplace_editing.master_assignment_hint" = "Quién recibe una reserva hecha con «Cualquier profesional». Solo se consideran profesionales libres; si no hay ninguno, la reserva queda como solicitud.";
+/* screen -> workplace_editing -> master_assignment_manual */
+"screen.workplace_editing.master_assignment_manual" = "Lo asigna un administrador";
+/* screen -> workplace_editing -> master_assignment_first_available */
+"screen.workplace_editing.master_assignment_first_available" = "El primero disponible";
+/* screen -> workplace_editing -> master_assignment_balance_bookings */
+"screen.workplace_editing.master_assignment_balance_bookings" = "Equitativo por reservas";
+/* screen -> workplace_editing -> master_assignment_balance_revenue */
+"screen.workplace_editing.master_assignment_balance_revenue" = "Equitativo por ingresos";
 /* screen -> workplace_editing -> new_client_welcome_title */
 "screen.workplace_editing.new_client_welcome_title" = "Mensaje para nuevos clientes";
 /* screen -> workplace_editing -> new_client_welcome_placeholder */
@@ -2089,6 +2101,16 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.executor_editing.duration_title" = "Duración";
 /* screen -> executor_editing -> price_title */
 "screen.executor_editing.price_title" = "Precio";
+"screen.executor_editing.price_on_request" = "Precio a consultar";
+"screen.executor_editing.quote_minimum" = "Precio mínimo estimado (opcional)";
+"screen.executor_editing.quote_maximum" = "Precio máximo estimado (opcional)";
+"screen.executor_editing.quote_invalid" = "Revisa el intervalo de precios.";
+"screen.executor_editing.quote_range" = "A consultar · %@–%@";
+"screen.executor_editing.quote_from" = "A consultar · desde %@";
+"screen.executor_editing.quote_up_to" = "A consultar · hasta %@";
+"screen.assignment.price_on_request.pending" = "Precio por determinar";
+"screen.assignment.price_on_request.set" = "Fijar el precio";
+"screen.assignment.price_on_request.outside_estimate" = "Confirmar un importe fuera de la estimación";
 /* screen -> executor_editing -> stop_providing_confirm_message */
 "screen.executor_editing.stop_providing_confirm_message" = "El especialista permanecerá en el equipo y solo se eliminará de este servicio";
 /* screen -> executor_editing -> stop_providing_confirm_title */
@@ -2970,7 +2992,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.notification_workflow.birthday_event" = "Cumpleaños";
 "screen.notification_workflow.visit_reminder_event" = "Recordatorio de visita";
 "screen.notification_workflow.event_enabled_title" = "Enviar notificación";
-"screen.notification_workflow.include_confirmation_link_title" = "Incluir enlace de confirmación";
+"screen.notification_workflow.include_confirmation_link_title" = "Incluir el enlace a la cita en el SMS";
 "screen.notification_workflow.booking_requested_description" = "Se envía cuando un cliente envía una solicitud de reserva.";
 "screen.notification_workflow.booking_confirmation_description" = "Se envía cuando se crea una reserva.";
 "screen.notification_workflow.booking_changed_description" = "Se envía cuando cambian los detalles de la reserva.";
@@ -3531,6 +3553,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.public.sign_in_action" = "Iniciar sesión";
 
+"screen.public.preparing_demo_account" = "Preparando tu cuenta de demostración…";
+
 "error.auth_unavailable" = "El inicio de sesión no está disponible. Inténtalo más tarde.";
 
 "error.auth_presentation_failed" = "No se pudo abrir el inicio de sesión. Inténtalo de nuevo.";
@@ -3724,6 +3748,18 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.event_history.salon_published" = "Establecimiento publicado";
 
+"screen.event_history.client_updated" = "Perfil del cliente actualizado";
+"screen.event_history.employee_updated" = "Perfil del empleado actualizado";
+"screen.event_history.workplace_updated" = "Perfil del negocio actualizado";
+"screen.event_history.note_changed" = "Nota modificada";
+"screen.event_history.staff_note_changed" = "Nota interna modificada";
+"screen.event_history.photo_changed" = "Foto modificada";
+"screen.event_history.address_changed" = "Dirección modificada";
+"screen.event_history.services_changed" = "Servicios modificados";
+"screen.event_history.employee_changed" = "Profesional asignado modificado";
+"screen.event_history.end_time" = "Hora de finalización";
+"screen.event_history.time_zone" = "Zona horaria";
+"screen.event_history.description" = "Descripción";
 "screen.event_history.salon_settings" = "Configuración del establecimiento actualizada";
 
 "screen.event_history.salon_ownership" = "Propiedad del establecimiento actualizada";
@@ -3742,6 +3778,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.unit_economic.events.bookings" = "Reservas";
 "screen.unit_economic.events.completed_visits" = "Visitas completadas";
 "screen.unit_economic.events.repeat_bookings" = "Reservas repetidas";
+"screen.unit_economic.events.repeat_clients" = "Clientes que volvieron a reservar";
 "screen.unit_economic.events.revenue" = "Valor de visitas completadas";
 "screen.unit_economic.events.revenue_note" = "Precios de eventos de finalización, no pagos. Monedas por separado.";
 "screen.unit_economic.events.revenue_missing" = "Algunas visitas completadas no tienen precio registrado. Ingresos incompletos.";
@@ -3814,6 +3851,9 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.settings.timeline.horizontal_lines" = "Líneas de tiempo horizontales";
 
 "screen.settings.timeline.vertical_lines" = "Separadores de columnas verticales";
+
+/* screen -> settings -> timeline -> dim_past */
+"screen.settings.timeline.dim_past" = "Atenuar citas pasadas";
 
 "screen.booking_requests.action_required" = "Requieren acción";
 
@@ -4075,7 +4115,6 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "creatable.appointment.steps_title" = "Pasos para crear una cita";
 
-"screen.settings.timeline.colors_title" = "Colores";
 "screen.settings.timeline.colors_hint" = "Elige un color de encabezado para cada estado de la cita. Los ajustes se guardan en este dispositivo.";
 
 "screen.salary.payout_sheet_title" = "Registrar pago de nómina";
@@ -4087,11 +4126,19 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.salary.payout_schedule_hint" = "Pago programado: %@. Puedes registrar un pago anticipado si es necesario.";
 "screen.salary.payout_unclosed_explanation" = "Este pago no cierra por completo ningún período nuevo. El saldo actual se muestra en el cálculo de nómina.";
 
-"screen.settings.timeline.colors_entry_hint" = "Personaliza los encabezados según el estado, la categoría del servicio o la fuente de captación. Tus preferencias se guardan en este dispositivo.";
+
+/* screen -> settings -> timeline -> appearance_title */
+"screen.settings.timeline.appearance_title" = "Apariencia";
+
+/* screen -> settings -> timeline -> appearance_entry_hint */
+"screen.settings.timeline.appearance_entry_hint" = "Colores de los encabezados según el estado, la categoría del servicio o la fuente de captación, y atenuación de las citas pasadas. Tus preferencias se guardan en este dispositivo.";
 
 "screen.settings.timeline.horizontal_lines_hint" = "Las líneas horizontales marcan intervalos de tiempo y ayudan a comparar el inicio y el final de las citas.";
 
 "screen.settings.timeline.vertical_lines_hint" = "Las líneas verticales separan las columnas para distinguir mejor a cada especialista o día.";
+
+/* screen -> settings -> timeline -> dim_past_hint */
+"screen.settings.timeline.dim_past_hint" = "Las citas que ya terminaron se vuelven ligeramente transparentes.";
 
 "screen.settings.timeline.color_mode_title" = "Colorear por";
 
@@ -4409,3 +4456,238 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.first_workplace.resend_invitation" = "Reenviar invitación";
 "screen.first_workplace.mae_help_title" = "Hola, soy Mae";
 "screen.first_workplace.mae_help_message" = "Soy tu asistente. Te ayudaré a configurar tu salón paso a paso.";
+
+"screen.communication.title" = "Comunicación";
+"screen.communication.inbox" = "Bandeja de entrada";
+"screen.communication.campaigns" = "Campañas";
+"screen.communication.automation" = "Automatización";
+
+"screen.salon_switch.review" = "Revisar importación";
+"screen.salon_switch.overview" = "Importa tus clientes, equipo, servicios y citas.";
+"screen.salon_switch.archive_only" = "Un archivo de datos también añade las próximas citas confirmadas al calendario. Los CSV de Square solo contienen clientes e historial.";
+"screen.salon_switch.directory_step" = "Abre el Directorio de clientes de Square. Selecciona Importar / Exportar y luego Exportar clientes.";
+"screen.salon_switch.download_step" = "Selecciona todos los clientes o el grupo de este salón. Pulsa Exportar y luego Descargar.";
+"screen.salon_switch.save_step" = "Vuelve a Maetry y elige el CSV en Descargas de la app Archivos. Si usaste un ordenador, guárdalo primero en iCloud Drive.";
+"screen.salon_switch.history_step" = "Abre los ajustes de Citas de Square. Si ves el panel principal, selecciona Citas → Ajustes.";
+"screen.salon_switch.export_step" = "Selecciona Historial y luego Exportar. Descarga el CSV de la misma ubicación.";
+"screen.salon_switch.open_directory" = "Abrir el directorio de clientes";
+"screen.salon_switch.open_settings" = "Abrir ajustes de Citas";
+"screen.salon_switch.square_help" = "Ver instrucciones de Square";
+"screen.salon_switch.choose_file" = "Elegir archivo CSV";
+"screen.salon_switch.update_from_square" = "Subir un archivo más reciente";
+"screen.salon_switch.upload_csv" = "Subir archivos CSV";
+"screen.salon_switch.update_hint" = "Sube un archivo más reciente para añadir nuevos clientes y citas.";
+"screen.salon_switch.replace_file" = "Cambiar archivo";
+"screen.salon_switch.skip_history" = "Importar solo clientes";
+"screen.salon_switch.source_location" = "Ubicación";
+"screen.salon_switch.directory" = "Personal y servicios importados";
+"screen.salon_switch.staff" = "Personal";
+"screen.salon_switch.services" = "Servicios";
+"screen.salon_switch.archived" = "Archivado";
+"screen.salon_switch.reference_only" = "Se añade al personal activo sin acceso a la cuenta. Las reservas en línea se desactivan para los servicios importados. Las entradas archivadas quedan en el historial.";
+"screen.salon_switch.empty_directory" = "Aún no se ha importado personal ni servicios.";
+"screen.salon_switch.directory_failed" = "No se pudieron cargar el personal y los servicios importados.";
+"screen.salon_switch.from_square" = "Importar desde Square";
+"screen.salon_switch.setup" = "Descarga el archivo ZIP de Unbind y selecciónalo aquí.";
+"screen.salon_switch.create_import" = "Crear e importar";
+"screen.salon_switch.created_retry" = "El salón ya está creado. Vuelve a importar o cierra para abrirlo.";
+"screen.salon_switch.invalid_export" = "Comprueba el tipo de exportación de Square. Elige un CSV de una ubicación con identificadores únicos y hasta 20 000 filas.";
+"screen.salon_switch.sync_history" = "Historial de sincronización";
+"screen.salon_switch.export_action" = "Exportar datos";
+"screen.salon_switch.sync_import" = "Importación";
+"screen.salon_switch.sync_export" = "Exportación";
+"screen.salon_switch.sync_empty" = "Todavía no hay sincronizaciones";
+"screen.salon_switch.export_failed" = "No se pudo exportar el archivo. Inténtalo de nuevo.";
+"screen.salon_switch.sync_title" = "Sincronización de datos";
+"screen.salon_switch.sync_action" = "Sincronizar datos";
+"screen.salon_switch.title" = "Migrar a Maetry";
+"screen.salon_switch.files" = "Archivos CSV de Square";
+"screen.salon_switch.customers" = "Directorio de clientes";
+"screen.salon_switch.history" = "Historial de citas (opcional)";
+"screen.salon_switch.hint" = "Exporta el directorio de clientes y, si quieres, el historial de citas desde Square Dashboard. Selecciona archivos de una sola ubicación. El límite es de %@ por archivo.";
+"screen.salon_switch.start" = "Importar a este salón";
+"screen.salon_switch.file_error" = "Selecciona un archivo CSV con datos de hasta %@.";
+"screen.salon_switch.result" = "Resultado de la importación";
+"screen.salon_switch.clients_created" = "Clientes nuevos";
+"screen.salon_switch.clients_matched" = "Clientes vinculados";
+"screen.salon_switch.clients_skipped" = "Clientes omitidos";
+"screen.salon_switch.visits_created" = "Citas nuevas";
+"screen.salon_switch.visits_updated" = "Citas actualizadas";
+"screen.salon_switch.visits_unchanged" = "Citas sin cambios";
+"screen.salon_switch.visits_skipped" = "Citas omitidas";
+"screen.salon_switch.future" = "Próximas citas omitidas";
+"screen.salon_switch.future_created" = "Añadidas al calendario";
+"screen.salon_switch.future_unchanged" = "Ya en el calendario";
+"screen.salon_switch.future_conflicts" = "De las omitidas, con conflictos";
+"screen.salon_switch.unmatched" = "Citas sin cliente";
+"screen.salon_switch.link" = "Seleccionar cliente";
+"screen.salon_switch.empty" = "Sin citas";
+"screen.salon_switch.square_archive" = "Historial importado";
+"screen.salon_switch.archive" = "Historial importado";
+"screen.salon_switch.unknown" = "Resultado desconocido";
+"screen.salon_switch.total" = "Citas importadas";
+"screen.salon_switch.no_clients" = "No se encontraron clientes";
+"screen.salon_switch.status" = "Estado en el origen";
+"screen.salon_switch.archive_file" = "Archivo de datos";
+"screen.salon_switch.archive_choose" = "Elegir archivo de datos";
+"screen.salon_switch.archive_replace" = "Elegir otro archivo";
+"screen.salon_switch.archive_hint" = "Un archivo ZIP de hasta %@ con tus clientes, equipo, servicios y citas. Los clientes no recibirán mensajes ni el equipo invitaciones.";
+"screen.salon_switch.archive_not_archive" = "Este archivo no contiene los datos de un salón.";
+"screen.salon_switch.archive_damaged" = "El archivo está dañado. Descárgalo de nuevo e inténtalo otra vez.";
+"screen.salon_switch.archive_unsupported" = "Maetry no puede leer esta versión del archivo.";
+"screen.salon_switch.archive_too_large" = "El archivo es demasiado grande para importarlo.";
+"screen.salon_switch.archive_failed" = "No se pudo comprobar el archivo. Inténtalo de nuevo.";
+"screen.salon_switch.archive_conflict" = "Este salón ya tiene datos de otra ubicación o de un archivo más reciente.";
+"screen.salon_switch.archive_created" = "Creado";
+"screen.salon_switch.archive_contents" = "Qué se importará";
+"screen.salon_switch.archive_clients" = "Clientes";
+"screen.salon_switch.archive_on_request" = "De ellos, con precio a consultar";
+"screen.salon_switch.archive_visits" = "Citas pasadas y canceladas";
+"screen.salon_switch.archive_unknown" = "De ellas, con resultado desconocido";
+"screen.salon_switch.archive_unknown_hint" = "Las citas con resultado desconocido no se cuentan como completadas.";
+"screen.salon_switch.archive_upcoming" = "Próximas citas confirmadas";
+"screen.salon_switch.archive_location_hint" = "Solo importaremos las citas de esta ubicación y sus clientes.";
+"screen.salon_switch.archive_missing" = "Lo que falta en el archivo";
+"screen.salon_switch.archive_not_imported" = "En el archivo, pero no se importa";
+"screen.salon_switch.dataset_locations" = "Ubicaciones";
+"screen.salon_switch.dataset_appointments" = "Citas";
+"screen.salon_switch.dataset_sales" = "Ventas";
+"screen.salon_switch.dataset_payments" = "Pagos";
+"screen.salon_switch.dataset_refunds" = "Reembolsos";
+"screen.salon_switch.dataset_payouts" = "Transferencias al banco";
+"screen.salon_switch.issue_not_offered" = "El servicio no comparte estos datos";
+"screen.salon_switch.issue_permission" = "Sin permiso para leer estos datos";
+"screen.salon_switch.issue_period" = "Algunos registros quedan fuera del período elegido";
+"screen.salon_switch.issue_unreadable" = "No se pudieron leer algunos registros";
+"screen.salon_switch.issue_reference" = "Algunos registros remiten a datos que faltan";
+"screen.salon_switch.issue_interrupted" = "La descarga se interrumpió antes de terminar";
+"screen.salon_switch.issue_other" = "Faltan algunos datos";
+"screen.communication.preview" = "Vista previa · Las respuestas se quedan en este dispositivo";
+"screen.communication.reschedule" = "¿Podemos mover mi cita a las 14:00?";
+"screen.communication.availability" = "¿Hay disponibilidad este fin de semana?";
+"screen.communication.book" = "Reservar";
+"screen.communication.reply" = "Responder";
+"screen.communication.reply_to" = "Responder a %@";
+"screen.communication.reply_to_self" = "Responder a tu mensaje";
+"screen.communication.you" = "Tú";
+"screen.communication.select_text" = "Seleccionar texto";
+"screen.communication.translate" = "Traducir";
+"screen.communication.attachment" = "Adjuntar";
+"screen.communication.choose_file" = "Elegir archivo";
+"screen.communication.file_load_failed" = "No se pudo adjuntar el archivo";
+"screen.communication.default_message" = "Deja el campo vacío para usar el mensaje predeterminado.";
+"screen.mailing_reach.clients" = "Destinatarios";
+"screen.mailing_reach.cost" = "Coste adicional";
+"screen.mailing_reach.included" = "Incluidos en el plan";
+"screen.mailing_reach.remaining" = "Disponibles antes del envío";
+"screen.mailing_reach.units" = "Segmentos SMS";
+"screen.mailing_reach.rate" = "Precio por unidad";
+"screen.mailing_reach.history" = "Historial de citas";
+"screen.mailing_reach.profile" = "Perfil del cliente";
+"screen.mailing_reach.maximum" = "Máximo de visitas";
+"screen.mailing_reach.recent" = "Visita en los últimos N días";
+"screen.mailing_reach.inactive" = "Días sin visitar, mínimo";
+"screen.mailing_reach.joined" = "Alta en los últimos N días";
+"screen.mailing_reach.age_min" = "Edad mínima";
+"screen.mailing_reach.age_max" = "Edad máxima";
+"screen.mailing_reach.spent" = "Importe mínimo de citas pagadas";
+"screen.mailing_reach.cancelled" = "Cancelaciones mínimas";
+"screen.mailing_reach.missed" = "Ausencias mínimas";
+"screen.mailing_reach.future" = "Próxima cita";
+"screen.mailing_reach.account" = "Cuenta de Maetry";
+"screen.mailing_reach.language" = "Idioma";
+"screen.mailing_reach.service" = "Servicio recibido";
+"screen.mailing_reach.employee" = "Profesional";
+"screen.mailing_reach.accepted" = "Aceptados por el proveedor";
+"screen.mailing_reach.failed" = "Sin confirmar u omitidos";
+"screen.mailing_reach.pending" = "En cola";
+"screen.mailing_reach.confirm" = "Confirmar campaña";
+"screen.mailing_reach.hint" = "Solo clientes con consentimiento de marketing para este canal. Cada destino se cuenta una vez.";
+"screen.mailing_reach.filters" = "Se aplican todos los filtros. Solo cuentan las citas completadas.";
+"screen.mailing_reach.signature" = "Prefijo del mensaje";
+"screen.mailing_reach.yes" = "Sí";
+"screen.mailing_reach.no" = "No";
+"screen.mailing_reach.queued" = "Enviada a la cola";
+
+"screen.cash_shift.row_title" = "Turno";
+"screen.cash_shift.opening_short" = "Inicio";
+"screen.cash_shift.expected_short" = "Esperado";
+"screen.cash_shift.actual_short" = "Real";
+"screen.cash_shift.difference_short" = "Diferencia";
+"screen.reconciliation.summary" = "Resumen";
+"screen.reconciliation.transfers_short" = "Transferencias";
+
+/* SMS number purchase */
+"screen.mailing_number.title" = "Número para SMS";
+"screen.mailing_number.select" = "Elige un número";
+"screen.mailing_number.monthly" = "Cargo mensual";
+"screen.mailing_number.checkout" = "Continuar al pago";
+"screen.mailing_number.unavailable" = "La compra de números aún no está disponible para este salón.";
+"screen.mailing_number.available" = "Elige un número disponible para continuar.";
+"screen.mailing_number.pending_payment" = "Esperando la confirmación del pago";
+"screen.mailing_number.ordering" = "Solicitando el número";
+"screen.mailing_number.activating" = "Esperando la activación de SMS en Telnyx";
+"screen.mailing_number.active" = "SMS activos";
+"screen.mailing_number.review" = "Este pedido requiere revisión. Contacta con el soporte de Maetry.";
+"screen.mailing_number.empty" = "No hay números disponibles en este momento.";
+"screen.mailing_number.campaign_hint" = "Compra y activa un número para tu salón antes de enviar tu primera campaña por SMS.";
+"screen.mailing_number.salon_setup" = "El soporte de Maetry debe vincular tu salón a una campaña de mensajería de Telnyx aprobada antes de que puedas comprar un número.";
+"screen.mailing_number.platform_setup" = "Maetry aún no ha habilitado la compra de números en este entorno. Contacta con el soporte de Maetry.";
+"screen.mailing_number.support_hint" = "Contacta con el soporte de Maetry para saber cómo habilitar la compra de números.";
+
+/* Communication channel settings */
+"screen.communication.mailing" = "Envíos";
+"screen.communication.inbox_unavailable" = "Los chats aún no están disponibles en este espacio.";
+"screen.communication.channels" = "Canales de comunicación";
+"screen.communication.telnyx_details" = "Compra y gestión de un número SMS";
+"screen.communication.email_managed" = "Gestionado por Maetry";
+"screen.communication.channel_unavailable" = "Conexión no disponible";
+"screen.communication.verification" = "Verificación 10DLC";
+"screen.communication.verification_guide" = "Guía de registro de Telnyx";
+"screen.communication.verification_hint" = "10DLC es el registro que los operadores de EE. UU. exigen para los SMS empresariales desde números locales. Telnyx debe confirmar que este número está vinculado a la campaña de mensajería aprobada de tu salón antes de que puedas usarlo para SMS.";
+"screen.communication.waiting_for_number" = "Esperando un número SMS";
+"screen.communication.automation_hint" = "Envía automáticamente mensajes al reservar, cambiar o cancelar una cita y recordatorios antes de la visita.";
+"screen.communication.verification_pending" = "Verificación 10DLC pendiente";
+
+/* SMS conversation history */
+"screen.communication.sms_send_manually" = "Enviar manualmente";
+"screen.communication.sms_send_via_provider" = "Enviar mediante el proveedor";
+"screen.communication.sms_manual_hint" = "Enviarás el mensaje manualmente en Mensajes.";
+"screen.communication.sms_manual_error" = "No se pudo completar la acción de SMS manual.";
+"screen.communication.sms_confirm_sent" = "Confirmar como enviado";
+"screen.communication.sms_sent" = "Enviado";
+"screen.communication.sms_confirmed_sent" = "Confirmado como enviado";
+"screen.communication.sms_delete_local" = "Eliminar del historial local";
+"screen.communication.sms_manual" = "Respuesta del equipo";
+"screen.communication.sms_delivered" = "Entregado";
+"screen.communication.sms_accepted" = "Aceptado por Telnyx";
+"screen.communication.sms_failed" = "No enviado";
+"screen.communication.sms_unconfirmed" = "Entrega sin confirmar";
+"screen.communication.sms_sending" = "Enviando";
+"screen.communication.sms_send_failed" = "No se pudo enviar el SMS. Comprueba que el número del salón esté activo y que el cliente haya dado su consentimiento.";
+"screen.communication.sms_empty" = "El historial aparecerá aquí cuando Maetry envíe un SMS o reciba una respuesta.";
+"screen.communication.connect_channel" = "Conectar";
+"screen.communication.channel_instagram" = "Instagram Direct";
+"screen.communication.channel_messenger" = "Messenger (Facebook)";
+"screen.communication.channel_whatsapp" = "WhatsApp";
+"screen.communication.channel_connected" = "Conectado";
+"screen.communication.channel_pending" = "Conectando";
+"screen.communication.channel_needs_attention" = "Requiere atención";
+"screen.communication.channel_disconnected" = "Sin conectar";
+"screen.communication.channel_status_failed" = "No se pudo cargar el estado de los canales.";
+"screen.communication.signup_pending" = "Completa la configuración en el navegador y vuelve aquí.";
+"screen.communication.signup_partial" = "Se conectaron algunos canales. Consulta su estado abajo.";
+"screen.communication.signup_failed" = "No se pudo conectar Meta. Inténtalo de nuevo.";
+"screen.communication.signup_expired" = "La sesión de conexión caducó. Vuelve a empezar.";
+"screen.communication.disconnect_channel" = "Desconectar";
+"screen.communication.disconnect_confirm_title" = "¿Desconectar este canal?";
+"screen.communication.disconnect_confirm_message" = "Dejarán de llegar mensajes nuevos de este canal. El historial de conversaciones se conserva en la bandeja de entrada.";
+"screen.communication.disconnect_failed" = "No se pudo desconectar el canal. Inténtalo de nuevo.";
+"screen.communication.load_more" = "Cargar más";
+"screen.communication.message_without_text" = "Mensaje sin texto";
+"screen.communication.reply_unavailable" = "Por ahora no se puede responder en esta conversación.";
+"screen.communication.reply_failed" = "No se pudo enviar la respuesta. Inténtalo de nuevo.";
+"screen.communication.message_read" = "Leído";
+
+"screen.communication.link_client" = "Vincular cliente";
+"screen.communication.link_client_failed" = "No se pudo vincular la conversación. Inténtalo de nuevo.";

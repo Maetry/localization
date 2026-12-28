@@ -446,6 +446,16 @@
 "screen.executor_editing.duration_title" = "Duration";
 /* screen -> executor_editing -> price_title */
 "screen.executor_editing.price_title" = "Price";
+"screen.executor_editing.price_on_request" = "Price on request";
+"screen.executor_editing.quote_minimum" = "Minimum estimate (optional)";
+"screen.executor_editing.quote_maximum" = "Maximum estimate (optional)";
+"screen.executor_editing.quote_invalid" = "Check the price range.";
+"screen.executor_editing.quote_range" = "By request · %@–%@";
+"screen.executor_editing.quote_from" = "By request · from %@";
+"screen.executor_editing.quote_up_to" = "By request · up to %@";
+"screen.assignment.price_on_request.pending" = "Price to be determined";
+"screen.assignment.price_on_request.set" = "Set price";
+"screen.assignment.price_on_request.outside_estimate" = "Confirm an amount outside the estimate";
 /* screen -> executor_editing -> stop_providing_confirm_message */
 "screen.executor_editing.stop_providing_confirm_message" = "The specialist will remain on the team and will only be removed from this service";
 /* screen -> executor_editing -> stop_providing_confirm_title */
@@ -842,6 +852,18 @@
 "screen.workplace_editing.confirmation_mode_auto" = "Auto-confirm";
 /* screen -> workplace_editing -> confirmation_mode_request */
 "screen.workplace_editing.confirmation_mode_request" = "By request";
+/* screen -> workplace_editing -> master_assignment_title */
+"screen.workplace_editing.master_assignment_title" = "Any staff member";
+/* screen -> workplace_editing -> master_assignment_hint */
+"screen.workplace_editing.master_assignment_hint" = "Who gets a booking made with “Any staff member”. Only free staff are considered; if nobody is free, the booking becomes a request.";
+/* screen -> workplace_editing -> master_assignment_manual */
+"screen.workplace_editing.master_assignment_manual" = "Assigned by an admin";
+/* screen -> workplace_editing -> master_assignment_first_available */
+"screen.workplace_editing.master_assignment_first_available" = "First available";
+/* screen -> workplace_editing -> master_assignment_balance_bookings */
+"screen.workplace_editing.master_assignment_balance_bookings" = "Even by bookings";
+/* screen -> workplace_editing -> master_assignment_balance_revenue */
+"screen.workplace_editing.master_assignment_balance_revenue" = "Even by revenue";
 /* screen -> workplace_editing -> new_client_welcome_title */
 "screen.workplace_editing.new_client_welcome_title" = "New client note";
 /* screen -> workplace_editing -> new_client_welcome_placeholder */
@@ -3263,7 +3285,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.notification_workflow.birthday_event" = "Birthday";
 "screen.notification_workflow.visit_reminder_event" = "Visit reminder";
 "screen.notification_workflow.event_enabled_title" = "Send notification";
-"screen.notification_workflow.include_confirmation_link_title" = "Include confirmation link";
+"screen.notification_workflow.include_confirmation_link_title" = "Include visit link in SMS";
 "screen.notification_workflow.booking_requested_description" = "Sent when a client submits a booking request.";
 "screen.notification_workflow.booking_confirmation_description" = "Sent when a booking is created.";
 "screen.notification_workflow.booking_changed_description" = "Sent when the booking details change.";
@@ -3824,6 +3846,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.public.sign_in_action" = "Sign in";
 
+"screen.public.preparing_demo_account" = "Preparing your demo account…";
+
 "error.auth_unavailable" = "Sign-in is currently unavailable. Please try again later.";
 
 "error.auth_presentation_failed" = "Unable to open sign-in. Please try again.";
@@ -4017,6 +4041,18 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.event_history.salon_published" = "Workplace published";
 
+"screen.event_history.client_updated" = "Client profile updated";
+"screen.event_history.employee_updated" = "Employee profile updated";
+"screen.event_history.workplace_updated" = "Workplace profile updated";
+"screen.event_history.note_changed" = "Note changed";
+"screen.event_history.staff_note_changed" = "Staff note changed";
+"screen.event_history.photo_changed" = "Photo changed";
+"screen.event_history.address_changed" = "Address changed";
+"screen.event_history.services_changed" = "Services changed";
+"screen.event_history.employee_changed" = "Assigned employee changed";
+"screen.event_history.end_time" = "End time";
+"screen.event_history.time_zone" = "Time zone";
+"screen.event_history.description" = "Description";
 "screen.event_history.salon_settings" = "Workplace settings updated";
 
 "screen.event_history.salon_ownership" = "Workplace ownership updated";
@@ -4035,6 +4071,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.unit_economic.events.bookings" = "Bookings";
 "screen.unit_economic.events.completed_visits" = "Completed visits";
 "screen.unit_economic.events.repeat_bookings" = "Repeat bookings";
+"screen.unit_economic.events.repeat_clients" = "Clients who booked again";
 "screen.unit_economic.events.revenue" = "Completed visit value";
 "screen.unit_economic.events.revenue_note" = "Completion prices from events, not payments. Currencies shown separately.";
 "screen.unit_economic.events.revenue_missing" = "Some completed visits have no price snapshot. Revenue is incomplete.";
@@ -4107,6 +4144,9 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.timeline.horizontal_lines" = "Horizontal time lines";
 
 "screen.settings.timeline.vertical_lines" = "Vertical column dividers";
+
+/* screen -> settings -> timeline -> dim_past */
+"screen.settings.timeline.dim_past" = "Dim past appointments";
 
 "screen.booking_requests.title" = "Requests";
 
@@ -4376,7 +4416,6 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "creatable.appointment.steps_title" = "Booking steps";
 
-"screen.settings.timeline.colors_title" = "Colors";
 "screen.settings.timeline.colors_hint" = "Choose a header color for each appointment status. Settings are saved on this device.";
 
 "screen.salary.payout_sheet_title" = "Record salary payout";
@@ -4388,11 +4427,19 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.salary.payout_schedule_hint" = "Scheduled payout: %@. You can record an earlier payout if needed.";
 "screen.salary.payout_unclosed_explanation" = "This payout does not close any new periods in full. The current balance is shown in payroll calculation.";
 
-"screen.settings.timeline.colors_entry_hint" = "Customize appointment header colors by status, service category, or acquisition source. Your choices are saved on this device.";
+
+/* screen -> settings -> timeline -> appearance_title */
+"screen.settings.timeline.appearance_title" = "Appearance";
+
+/* screen -> settings -> timeline -> appearance_entry_hint */
+"screen.settings.timeline.appearance_entry_hint" = "Header colors by status, service category, or acquisition source, and dimming of past appointments. Your choices are saved on this device.";
 
 "screen.settings.timeline.horizontal_lines_hint" = "Horizontal lines mark time intervals across the timeline and help you compare appointment start and end times.";
 
 "screen.settings.timeline.vertical_lines_hint" = "Vertical lines separate timeline columns to make each specialist or day easier to distinguish.";
+
+/* screen -> settings -> timeline -> dim_past_hint */
+"screen.settings.timeline.dim_past_hint" = "Appointments that have already ended become slightly transparent.";
 
 "screen.settings.timeline.color_mode_title" = "Color by";
 
@@ -4710,3 +4757,238 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.first_workplace.resend_invitation" = "Resend invitation";
 "screen.first_workplace.mae_help_title" = "Hi, I’m Mae";
 "screen.first_workplace.mae_help_message" = "I’m your assistant. I’ll help you set up your salon, one step at a time.";
+
+"screen.communication.title" = "Communication";
+"screen.communication.inbox" = "Inbox";
+"screen.communication.campaigns" = "Campaigns";
+"screen.communication.automation" = "Automation";
+
+"screen.salon_switch.review" = "Review import";
+"screen.salon_switch.overview" = "Bring your clients, staff, services and appointments.";
+"screen.salon_switch.archive_only" = "A data archive also adds confirmed upcoming appointments to your calendar. Square CSV files only contain clients and history.";
+"screen.salon_switch.directory_step" = "Open Customer Directory in Square. Select Import / Export, then Export customers.";
+"screen.salon_switch.download_step" = "Select All Customers or the group for this salon. Choose Export, then Download.";
+"screen.salon_switch.save_step" = "Return to Maetry and choose the CSV from Downloads in Files. If you used a computer, save it to iCloud Drive first.";
+"screen.salon_switch.history_step" = "Open Appointments settings in Square. If you land on the dashboard, go to Appointments → Settings.";
+"screen.salon_switch.export_step" = "Select History, then Export. Download the CSV for the same location.";
+"screen.salon_switch.open_directory" = "Open Customer Directory";
+"screen.salon_switch.open_settings" = "Open Appointments settings";
+"screen.salon_switch.square_help" = "View Square’s instructions";
+"screen.salon_switch.choose_file" = "Choose CSV file";
+"screen.salon_switch.update_from_square" = "Upload a newer archive";
+"screen.salon_switch.upload_csv" = "Upload CSV files";
+"screen.salon_switch.update_hint" = "Upload a newer archive to add new clients and appointments.";
+"screen.salon_switch.replace_file" = "Replace file";
+"screen.salon_switch.skip_history" = "Import clients only";
+"screen.salon_switch.source_location" = "Location";
+"screen.salon_switch.directory" = "Imported staff and services";
+"screen.salon_switch.staff" = "Staff";
+"screen.salon_switch.services" = "Services";
+"screen.salon_switch.archived" = "Archived";
+"screen.salon_switch.reference_only" = "Active staff are added without account access. Imported services start with online booking off. Archived entries remain in history.";
+"screen.salon_switch.empty_directory" = "No staff or services imported yet.";
+"screen.salon_switch.directory_failed" = "Couldn’t load imported staff and services.";
+"screen.salon_switch.from_square" = "Switch to Maetry from Square";
+"screen.salon_switch.setup" = "Download the ZIP archive from Unbind, then select it here.";
+"screen.salon_switch.create_import" = "Create and import";
+"screen.salon_switch.created_retry" = "Your salon was created. Retry the import or close to open the salon.";
+"screen.salon_switch.invalid_export" = "Check the Square export type. Choose a single-location CSV with unique IDs and up to 20,000 rows.";
+"screen.salon_switch.sync_history" = "Synchronization history";
+"screen.salon_switch.export_action" = "Export data";
+"screen.salon_switch.sync_import" = "Import";
+"screen.salon_switch.sync_export" = "Export";
+"screen.salon_switch.sync_empty" = "No synchronizations yet";
+"screen.salon_switch.export_failed" = "Could not export the archive. Try again.";
+"screen.salon_switch.sync_title" = "Data synchronization";
+"screen.salon_switch.sync_action" = "Synchronize data";
+"screen.salon_switch.title" = "Switch to Maetry";
+"screen.salon_switch.files" = "Square CSV files";
+"screen.salon_switch.customers" = "Customer Directory";
+"screen.salon_switch.history" = "Appointments History (optional)";
+"screen.salon_switch.hint" = "Export Customer Directory and, optionally, Appointments History from Square Dashboard. Select files from one location only. The limit is %@ per file.";
+"screen.salon_switch.start" = "Import into this salon";
+"screen.salon_switch.file_error" = "Choose a nonempty CSV file of up to %@.";
+"screen.salon_switch.result" = "Import results";
+"screen.salon_switch.clients_created" = "New clients";
+"screen.salon_switch.clients_matched" = "Matched clients";
+"screen.salon_switch.clients_skipped" = "Skipped clients";
+"screen.salon_switch.visits_created" = "New visits";
+"screen.salon_switch.visits_updated" = "Updated visits";
+"screen.salon_switch.visits_unchanged" = "Unchanged visits";
+"screen.salon_switch.visits_skipped" = "Skipped visits";
+"screen.salon_switch.future" = "Upcoming appointments skipped";
+"screen.salon_switch.future_created" = "Added to calendar";
+"screen.salon_switch.future_unchanged" = "Already in calendar";
+"screen.salon_switch.future_conflicts" = "Of those skipped, conflicts";
+"screen.salon_switch.unmatched" = "Visits without a client";
+"screen.salon_switch.link" = "Select a client";
+"screen.salon_switch.empty" = "No visits";
+"screen.salon_switch.square_archive" = "Imported history";
+"screen.salon_switch.archive" = "Imported history";
+"screen.salon_switch.unknown" = "Unknown outcome";
+"screen.salon_switch.total" = "Imported visits";
+"screen.salon_switch.no_clients" = "No clients found";
+"screen.salon_switch.status" = "Source status";
+"screen.salon_switch.archive_file" = "Data archive";
+"screen.salon_switch.archive_choose" = "Choose data archive";
+"screen.salon_switch.archive_replace" = "Choose another archive";
+"screen.salon_switch.archive_hint" = "A ZIP file of up to %@ with your clients, staff, services and appointments. Clients get no messages, and staff get no invitations.";
+"screen.salon_switch.archive_not_archive" = "This file isn’t a salon data archive.";
+"screen.salon_switch.archive_damaged" = "The archive is damaged. Download it again and try once more.";
+"screen.salon_switch.archive_unsupported" = "Maetry can’t read this version of the archive.";
+"screen.salon_switch.archive_too_large" = "The archive is too large to import.";
+"screen.salon_switch.archive_failed" = "Couldn’t check the archive. Try again.";
+"screen.salon_switch.archive_conflict" = "This salon already has data from another location or a newer archive.";
+"screen.salon_switch.archive_created" = "Created";
+"screen.salon_switch.archive_contents" = "What will be imported";
+"screen.salon_switch.archive_clients" = "Clients";
+"screen.salon_switch.archive_on_request" = "Of those, price on request";
+"screen.salon_switch.archive_visits" = "Past and cancelled appointments";
+"screen.salon_switch.archive_unknown" = "Of those, outcome unknown";
+"screen.salon_switch.archive_unknown_hint" = "Appointments with an unknown outcome aren’t counted as completed.";
+"screen.salon_switch.archive_upcoming" = "Confirmed upcoming appointments";
+"screen.salon_switch.archive_location_hint" = "We’ll import only this location’s appointments and the clients linked to them.";
+"screen.salon_switch.archive_missing" = "Missing from the archive";
+"screen.salon_switch.archive_not_imported" = "In the archive, but not imported";
+"screen.salon_switch.dataset_locations" = "Locations";
+"screen.salon_switch.dataset_appointments" = "Appointments";
+"screen.salon_switch.dataset_sales" = "Sales";
+"screen.salon_switch.dataset_payments" = "Payments";
+"screen.salon_switch.dataset_refunds" = "Refunds";
+"screen.salon_switch.dataset_payouts" = "Payouts";
+"screen.salon_switch.issue_not_offered" = "The service doesn’t share this data";
+"screen.salon_switch.issue_permission" = "No permission to read this data";
+"screen.salon_switch.issue_period" = "Some records are outside the chosen period";
+"screen.salon_switch.issue_unreadable" = "Some records couldn’t be read";
+"screen.salon_switch.issue_reference" = "Some records refer to missing data";
+"screen.salon_switch.issue_interrupted" = "The download stopped before it finished";
+"screen.salon_switch.issue_other" = "Some data is missing";
+"screen.communication.preview" = "Preview only · Replies stay on this device";
+"screen.communication.reschedule" = "Can we move my appointment to 2 PM?";
+"screen.communication.availability" = "Is there any availability this weekend?";
+"screen.communication.book" = "Book";
+"screen.communication.reply" = "Reply";
+"screen.communication.reply_to" = "Reply to %@";
+"screen.communication.reply_to_self" = "Reply to yourself";
+"screen.communication.you" = "You";
+"screen.communication.select_text" = "Select Text";
+"screen.communication.translate" = "Translate";
+"screen.communication.attachment" = "Attach";
+"screen.communication.choose_file" = "Choose file";
+"screen.communication.file_load_failed" = "Could not attach the file";
+"screen.communication.default_message" = "Use the default message by leaving this field empty.";
+"screen.mailing_reach.clients" = "Eligible clients";
+"screen.mailing_reach.cost" = "Additional cost";
+"screen.mailing_reach.included" = "Covered by plan";
+"screen.mailing_reach.remaining" = "Available before sending";
+"screen.mailing_reach.units" = "SMS segments";
+"screen.mailing_reach.rate" = "Price per unit";
+"screen.mailing_reach.history" = "Visit history";
+"screen.mailing_reach.profile" = "Client profile";
+"screen.mailing_reach.maximum" = "Maximum visits";
+"screen.mailing_reach.recent" = "Visited in the last N days";
+"screen.mailing_reach.inactive" = "Days since last visit, at least";
+"screen.mailing_reach.joined" = "New in the last N days";
+"screen.mailing_reach.age_min" = "Age from";
+"screen.mailing_reach.age_max" = "Age to";
+"screen.mailing_reach.spent" = "Paid visits, total from";
+"screen.mailing_reach.cancelled" = "Cancellations, at least";
+"screen.mailing_reach.missed" = "No-shows, at least";
+"screen.mailing_reach.future" = "Upcoming appointment";
+"screen.mailing_reach.account" = "Maetry account";
+"screen.mailing_reach.language" = "Language";
+"screen.mailing_reach.service" = "Service received";
+"screen.mailing_reach.employee" = "Served by";
+"screen.mailing_reach.accepted" = "Accepted by provider";
+"screen.mailing_reach.failed" = "Unconfirmed or skipped";
+"screen.mailing_reach.pending" = "Queued";
+"screen.mailing_reach.confirm" = "Confirm campaign";
+"screen.mailing_reach.hint" = "Only clients with marketing consent for this channel. Shared addresses count once.";
+"screen.mailing_reach.filters" = "Filters apply together. Visit counts include completed appointments only.";
+"screen.mailing_reach.signature" = "Message prefix";
+"screen.mailing_reach.yes" = "Yes";
+"screen.mailing_reach.no" = "No";
+"screen.mailing_reach.queued" = "Submitted";
+
+"screen.cash_shift.row_title" = "Shift";
+"screen.cash_shift.opening_short" = "Opening";
+"screen.cash_shift.expected_short" = "Expected";
+"screen.cash_shift.actual_short" = "Actual";
+"screen.cash_shift.difference_short" = "Difference";
+"screen.reconciliation.summary" = "Summary";
+"screen.reconciliation.transfers_short" = "Transfers";
+
+/* SMS number purchase */
+"screen.mailing_number.title" = "SMS number";
+"screen.mailing_number.select" = "Choose a number";
+"screen.mailing_number.monthly" = "Monthly charge";
+"screen.mailing_number.checkout" = "Continue to payment";
+"screen.mailing_number.unavailable" = "Number purchase is unavailable for this salon.";
+"screen.mailing_number.available" = "Choose an available number to continue.";
+"screen.mailing_number.pending_payment" = "Waiting for payment confirmation";
+"screen.mailing_number.ordering" = "Ordering the number";
+"screen.mailing_number.activating" = "Waiting for Telnyx to activate SMS";
+"screen.mailing_number.active" = "SMS active";
+"screen.mailing_number.review" = "This order needs support. Contact Maetry to check its status.";
+"screen.mailing_number.empty" = "No numbers are currently available.";
+"screen.mailing_number.campaign_hint" = "Buy and activate an SMS number for your salon before sending your first SMS campaign.";
+"screen.mailing_number.salon_setup" = "Maetry Support needs to link your salon to an approved Telnyx messaging campaign before you can buy a number.";
+"screen.mailing_number.platform_setup" = "Maetry has not enabled number checkout for this environment. Contact Maetry Support for help.";
+"screen.mailing_number.support_hint" = "Contact Maetry Support to check what is needed to enable number purchase.";
+
+/* Communication channel settings */
+"screen.communication.mailing" = "Mailing";
+"screen.communication.inbox_unavailable" = "Chats aren’t available in this workspace yet.";
+"screen.communication.channels" = "Communication channels";
+"screen.communication.telnyx_details" = "Buy and manage an SMS number";
+"screen.communication.email_managed" = "Managed by Maetry";
+"screen.communication.channel_unavailable" = "Connection unavailable";
+"screen.communication.verification" = "10DLC verification";
+"screen.communication.verification_guide" = "Telnyx registration guide";
+"screen.communication.verification_hint" = "10DLC is the U.S. carrier registration process for business SMS sent from local numbers. Telnyx must confirm that this number is assigned to your salon’s approved messaging campaign before you can use it for SMS.";
+"screen.communication.waiting_for_number" = "Waiting for an SMS number";
+"screen.communication.automation_hint" = "Automatically send messages when an appointment is booked, changed, or canceled, and send reminders before a visit.";
+"screen.communication.verification_pending" = "10DLC verification pending";
+
+/* SMS conversation history */
+"screen.communication.sms_send_manually" = "Send manually";
+"screen.communication.sms_send_via_provider" = "Send via provider";
+"screen.communication.sms_manual_hint" = "You’ll send this manually in Messages.";
+"screen.communication.sms_manual_error" = "Could not complete the manual SMS action.";
+"screen.communication.sms_confirm_sent" = "Confirm as sent";
+"screen.communication.sms_sent" = "Sent";
+"screen.communication.sms_confirmed_sent" = "Confirmed as sent";
+"screen.communication.sms_delete_local" = "Delete from local history";
+"screen.communication.sms_manual" = "Staff reply";
+"screen.communication.sms_delivered" = "Delivered";
+"screen.communication.sms_accepted" = "Accepted by Telnyx";
+"screen.communication.sms_failed" = "Not sent";
+"screen.communication.sms_unconfirmed" = "Delivery unconfirmed";
+"screen.communication.sms_sending" = "Sending";
+"screen.communication.sms_send_failed" = "Could not send the SMS reply. Check that the salon’s number is active and that the client has consented to SMS.";
+"screen.communication.sms_empty" = "SMS history will appear here after Maetry sends a message or receives a reply.";
+"screen.communication.connect_channel" = "Connect";
+"screen.communication.channel_instagram" = "Instagram Direct";
+"screen.communication.channel_messenger" = "Messenger (Facebook)";
+"screen.communication.channel_whatsapp" = "WhatsApp";
+"screen.communication.channel_connected" = "Connected";
+"screen.communication.channel_pending" = "Connecting";
+"screen.communication.channel_needs_attention" = "Needs attention";
+"screen.communication.channel_disconnected" = "Not connected";
+"screen.communication.channel_status_failed" = "Could not load channel status.";
+"screen.communication.signup_pending" = "Complete setup in your browser, then return here.";
+"screen.communication.signup_partial" = "Some channels connected. Check their status below.";
+"screen.communication.signup_failed" = "Could not complete Meta setup. Try connecting again.";
+"screen.communication.signup_expired" = "The connection session expired. Start again.";
+"screen.communication.disconnect_channel" = "Disconnect";
+"screen.communication.disconnect_confirm_title" = "Disconnect this channel?";
+"screen.communication.disconnect_confirm_message" = "New messages from this channel will stop arriving. Conversation history stays in the inbox.";
+"screen.communication.disconnect_failed" = "Could not disconnect the channel. Try again.";
+"screen.communication.load_more" = "Load more";
+"screen.communication.message_without_text" = "Message without text";
+"screen.communication.reply_unavailable" = "A reply is unavailable for this conversation right now.";
+"screen.communication.reply_failed" = "Could not send the reply. Try again.";
+"screen.communication.message_read" = "Read";
+
+"screen.communication.link_client" = "Link client";
+"screen.communication.link_client_failed" = "Could not link this conversation. Try again.";

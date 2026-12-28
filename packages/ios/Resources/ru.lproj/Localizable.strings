@@ -824,6 +824,18 @@
 "screen.workplace_editing.confirmation_mode_auto" = "Автоматически";
 /* screen -> workplace_editing -> confirmation_mode_request */
 "screen.workplace_editing.confirmation_mode_request" = "По запросу";
+/* screen -> workplace_editing -> master_assignment_title */
+"screen.workplace_editing.master_assignment_title" = "Любой мастер";
+/* screen -> workplace_editing -> master_assignment_hint */
+"screen.workplace_editing.master_assignment_hint" = "Кому отдавать запись, где выбран «Любой мастер». Выбираются только свободные мастера; если свободных нет, запись станет заявкой.";
+/* screen -> workplace_editing -> master_assignment_manual */
+"screen.workplace_editing.master_assignment_manual" = "Назначает администратор";
+/* screen -> workplace_editing -> master_assignment_first_available */
+"screen.workplace_editing.master_assignment_first_available" = "Первый свободный";
+/* screen -> workplace_editing -> master_assignment_balance_bookings */
+"screen.workplace_editing.master_assignment_balance_bookings" = "Поровну по записям";
+/* screen -> workplace_editing -> master_assignment_balance_revenue */
+"screen.workplace_editing.master_assignment_balance_revenue" = "Поровну по выручке";
 /* screen -> workplace_editing -> new_client_welcome_title */
 "screen.workplace_editing.new_client_welcome_title" = "Сообщение для новых клиентов";
 /* screen -> workplace_editing -> new_client_welcome_placeholder */
@@ -2180,6 +2192,16 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.executor_editing.danger_zone_title" = "Опасная зона";
 "screen.executor_editing.duration_title" = "Длительность";
 "screen.executor_editing.price_title" = "Цена";
+"screen.executor_editing.price_on_request" = "Цена по запросу";
+"screen.executor_editing.quote_minimum" = "Цена от (необязательно)";
+"screen.executor_editing.quote_maximum" = "Цена до (необязательно)";
+"screen.executor_editing.quote_invalid" = "Проверьте диапазон цен.";
+"screen.executor_editing.quote_range" = "По запросу · %@–%@";
+"screen.executor_editing.quote_from" = "По запросу · от %@";
+"screen.executor_editing.quote_up_to" = "По запросу · до %@";
+"screen.assignment.price_on_request.pending" = "Цена уточняется";
+"screen.assignment.price_on_request.set" = "Указать цену";
+"screen.assignment.price_on_request.outside_estimate" = "Подтвердить сумму за пределами оценки";
 "screen.executor_editing.stop_providing_confirm_message" = "Исполнитель останется в команде и будет убран только из этой услуги";
 "screen.executor_editing.stop_providing_confirm_title" = "Удалить из услуги?";
 "screen.executor_editing.stop_providing_hint" = "Исполнитель останется в команде";
@@ -2981,7 +3003,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.notification_workflow.birthday_event" = "День рождения";
 "screen.notification_workflow.visit_reminder_event" = "Напоминание о визите";
 "screen.notification_workflow.event_enabled_title" = "Отправлять уведомление";
-"screen.notification_workflow.include_confirmation_link_title" = "Добавить ссылку для подтверждения";
+"screen.notification_workflow.include_confirmation_link_title" = "Добавлять ссылку на визит в SMS";
 "screen.notification_workflow.booking_requested_description" = "Отправляется, когда клиент оставляет запрос на запись.";
 "screen.notification_workflow.booking_confirmation_description" = "Отправляется, когда создаётся запись.";
 "screen.notification_workflow.booking_changed_description" = "Отправляется, когда меняются детали записи.";
@@ -3542,6 +3564,8 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.public.sign_in_action" = "Войти";
 
+"screen.public.preparing_demo_account" = "Подготавливаем демо-аккаунт…";
+
 "error.auth_unavailable" = "Вход пока недоступен. Попробуйте позже.";
 
 "error.auth_presentation_failed" = "Не удалось открыть вход. Попробуйте ещё раз.";
@@ -3735,6 +3759,18 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "screen.event_history.salon_published" = "Салон опубликован";
 
+"screen.event_history.client_updated" = "Профиль клиента изменён";
+"screen.event_history.employee_updated" = "Профиль сотрудника изменён";
+"screen.event_history.workplace_updated" = "Профиль салона изменён";
+"screen.event_history.note_changed" = "Заметка изменена";
+"screen.event_history.staff_note_changed" = "Заметка сотрудника изменена";
+"screen.event_history.photo_changed" = "Фото изменено";
+"screen.event_history.address_changed" = "Адрес изменён";
+"screen.event_history.services_changed" = "Услуги изменены";
+"screen.event_history.employee_changed" = "Исполнитель изменён";
+"screen.event_history.end_time" = "Время окончания";
+"screen.event_history.time_zone" = "Часовой пояс";
+"screen.event_history.description" = "Описание";
 "screen.event_history.salon_settings" = "Настройки салона изменены";
 
 "screen.event_history.salon_ownership" = "Права владения салоном изменены";
@@ -3753,6 +3789,7 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.unit_economic.events.bookings" = "Записи";
 "screen.unit_economic.events.completed_visits" = "Завершённые визиты";
 "screen.unit_economic.events.repeat_bookings" = "Повторные записи";
+"screen.unit_economic.events.repeat_clients" = "Клиенты, записавшиеся повторно";
 "screen.unit_economic.events.revenue" = "Стоимость завершённых визитов";
 "screen.unit_economic.events.revenue_note" = "Стоимость из событий завершения, не платежи. Валюты показаны отдельно.";
 "screen.unit_economic.events.revenue_missing" = "Для части завершённых визитов нет снимка стоимости. Выручка неполная.";
@@ -3825,6 +3862,9 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.settings.timeline.horizontal_lines" = "Горизонтальные линии времени";
 
 "screen.settings.timeline.vertical_lines" = "Вертикальные разделители колонок";
+
+/* screen -> settings -> timeline -> dim_past */
+"screen.settings.timeline.dim_past" = "Приглушать прошедшие записи";
 
 "screen.booking_requests.title" = "Заявки";
 
@@ -4094,7 +4134,6 @@ I am writing to share my review of the Maetry application. Below is my review:";
 
 "creatable.appointment.steps_title" = "Шаги создания записи";
 
-"screen.settings.timeline.colors_title" = "Цвета";
 "screen.settings.timeline.colors_hint" = "Выберите цвет шапки для каждого состояния записи. Настройки сохраняются на этом устройстве.";
 
 "screen.salary.payout_sheet_title" = "Выплата зарплаты";
@@ -4106,11 +4145,19 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.salary.payout_schedule_hint" = "По расписанию выплата — %@. При необходимости можно зафиксировать выплату раньше.";
 "screen.salary.payout_unclosed_explanation" = "Эта выплата не закрывает новые периоды целиком. Актуальный остаток показан в расчёте зарплаты.";
 
-"screen.settings.timeline.colors_entry_hint" = "Настройте цвета шапок записей по состояниям, категориям услуг или источникам привлечения. Выбранные цвета сохраняются на этом устройстве.";
+
+/* screen -> settings -> timeline -> appearance_title */
+"screen.settings.timeline.appearance_title" = "Оформление";
+
+/* screen -> settings -> timeline -> appearance_entry_hint */
+"screen.settings.timeline.appearance_entry_hint" = "Цвета шапок записей по состояниям, категориям услуг или источникам привлечения и приглушение прошедших записей. Настройки сохраняются на этом устройстве.";
 
 "screen.settings.timeline.horizontal_lines_hint" = "Горизонтальные линии отмечают интервалы времени на шкале и помогают сопоставить начало и окончание записей.";
 
 "screen.settings.timeline.vertical_lines_hint" = "Вертикальные линии разделяют колонки таймлайна, чтобы было проще различать специалистов или дни.";
+
+/* screen -> settings -> timeline -> dim_past_hint */
+"screen.settings.timeline.dim_past_hint" = "Записи, которые уже закончились, становятся слегка прозрачными.";
 
 "screen.settings.timeline.color_mode_title" = "Окрашивать по";
 
@@ -4428,3 +4475,238 @@ I am writing to share my review of the Maetry application. Below is my review:";
 "screen.first_workplace.resend_invitation" = "Отправить приглашение ещё раз";
 "screen.first_workplace.mae_help_title" = "Привет, я Мэй";
 "screen.first_workplace.mae_help_message" = "Я ваш помощник. Помогу настроить салон шаг за шагом.";
+
+"screen.communication.title" = "Коммуникации";
+"screen.communication.inbox" = "Входящие";
+"screen.communication.campaigns" = "Кампании";
+"screen.communication.automation" = "Автоматизация";
+
+"screen.salon_switch.review" = "Проверка перед переносом";
+"screen.salon_switch.overview" = "Перенесите клиентов, сотрудников, услуги и записи.";
+"screen.salon_switch.archive_only" = "Из архива в календарь попадут и подтверждённые будущие записи. В CSV-файлах Square есть только клиенты и история.";
+"screen.salon_switch.directory_step" = "Откройте каталог клиентов Square. Выберите Import / Export → Export customers.";
+"screen.salon_switch.download_step" = "Выберите All Customers или группу этого салона. Нажмите Export, затем Download.";
+"screen.salon_switch.save_step" = "Вернитесь в Maetry и выберите CSV в папке «Загрузки» приложения «Файлы». Если скачивали на компьютере, сохраните файл в iCloud Drive.";
+"screen.salon_switch.history_step" = "Откройте настройки записей Square. Если появилась главная страница, выберите Appointments → Settings.";
+"screen.salon_switch.export_step" = "Выберите History → Export. Скачайте CSV той же площадки.";
+"screen.salon_switch.open_directory" = "Открыть каталог клиентов Square";
+"screen.salon_switch.open_settings" = "Открыть настройки записей Square";
+"screen.salon_switch.square_help" = "Инструкция Square";
+"screen.salon_switch.choose_file" = "Выбрать CSV-файл";
+"screen.salon_switch.update_from_square" = "Загрузить более новый архив";
+"screen.salon_switch.upload_csv" = "Загрузить CSV-файлы";
+"screen.salon_switch.update_hint" = "Загрузите более новый архив, чтобы добавить новых клиентов и записи.";
+"screen.salon_switch.replace_file" = "Заменить файл";
+"screen.salon_switch.skip_history" = "Перенести только клиентов";
+"screen.salon_switch.source_location" = "Филиал";
+"screen.salon_switch.directory" = "Перенесённые сотрудники и услуги";
+"screen.salon_switch.staff" = "Сотрудники";
+"screen.salon_switch.services" = "Услуги";
+"screen.salon_switch.archived" = "В архиве";
+"screen.salon_switch.reference_only" = "Активные сотрудники добавлены без доступа к аккаунту. Онлайн-запись на перенесённые услуги выключена. Архивные данные доступны в истории.";
+"screen.salon_switch.empty_directory" = "Сотрудники и услуги ещё не перенесены.";
+"screen.salon_switch.directory_failed" = "Не удалось загрузить перенесённых сотрудников и услуги.";
+"screen.salon_switch.from_square" = "Перенести из Square";
+"screen.salon_switch.setup" = "Скачайте ZIP-архив из Unbind и выберите его здесь.";
+"screen.salon_switch.create_import" = "Создать и перенести";
+"screen.salon_switch.created_retry" = "Салон создан. Повторите перенос или закройте окно, чтобы открыть салон.";
+"screen.salon_switch.invalid_export" = "Проверьте тип выгрузки Square. Выберите CSV одной площадки без повторяющихся ID, до 20 000 строк.";
+"screen.salon_switch.sync_history" = "История синхронизаций";
+"screen.salon_switch.export_action" = "Выгрузить данные";
+"screen.salon_switch.sync_import" = "Импорт";
+"screen.salon_switch.sync_export" = "Выгрузка";
+"screen.salon_switch.sync_empty" = "Синхронизаций пока нет";
+"screen.salon_switch.export_failed" = "Не удалось выгрузить архив. Попробуйте ещё раз.";
+"screen.salon_switch.sync_title" = "Синхронизация данных";
+"screen.salon_switch.sync_action" = "Синхронизировать данные";
+"screen.salon_switch.title" = "Переезд в Maetry";
+"screen.salon_switch.files" = "CSV-файлы Square";
+"screen.salon_switch.customers" = "Клиенты";
+"screen.salon_switch.history" = "История записей (необязательно)";
+"screen.salon_switch.hint" = "Выгрузите Customer Directory и при необходимости Appointments History из Square Dashboard. Выберите файлы одной площадки, до %@ каждый.";
+"screen.salon_switch.start" = "Перенести в этот салон";
+"screen.salon_switch.file_error" = "Выберите непустой CSV-файл размером до %@.";
+"screen.salon_switch.result" = "Итоги переноса";
+"screen.salon_switch.clients_created" = "Добавлено клиентов";
+"screen.salon_switch.clients_matched" = "Сопоставлено клиентов";
+"screen.salon_switch.clients_skipped" = "Пропущено клиентов";
+"screen.salon_switch.visits_created" = "Добавлено записей";
+"screen.salon_switch.visits_updated" = "Обновлено записей";
+"screen.salon_switch.visits_unchanged" = "Записей без изменений";
+"screen.salon_switch.visits_skipped" = "Пропущено записей";
+"screen.salon_switch.future" = "Будущих записей пропущено";
+"screen.salon_switch.future_created" = "Добавлено в календарь";
+"screen.salon_switch.future_unchanged" = "Уже в календаре";
+"screen.salon_switch.future_conflicts" = "Из них из-за конфликтов";
+"screen.salon_switch.unmatched" = "Записи без клиента";
+"screen.salon_switch.link" = "Выбрать клиента";
+"screen.salon_switch.empty" = "Нет записей";
+"screen.salon_switch.square_archive" = "Перенесённая история";
+"screen.salon_switch.archive" = "Импортированная история";
+"screen.salon_switch.unknown" = "Результат неизвестен";
+"screen.salon_switch.total" = "Импортировано записей";
+"screen.salon_switch.no_clients" = "Клиенты не найдены";
+"screen.salon_switch.status" = "Статус в источнике";
+"screen.salon_switch.archive_file" = "Архив с данными";
+"screen.salon_switch.archive_choose" = "Выбрать архив";
+"screen.salon_switch.archive_replace" = "Выбрать другой архив";
+"screen.salon_switch.archive_hint" = "ZIP-файл до %@ с клиентами, сотрудниками, услугами и записями. Клиенты не получат сообщений, а сотрудники — приглашений.";
+"screen.salon_switch.archive_not_archive" = "Этот файл не похож на архив с данными салона.";
+"screen.salon_switch.archive_damaged" = "Архив повреждён. Скачайте его заново и попробуйте ещё раз.";
+"screen.salon_switch.archive_unsupported" = "Maetry не умеет читать архив этой версии.";
+"screen.salon_switch.archive_too_large" = "Архив слишком большой для переноса.";
+"screen.salon_switch.archive_failed" = "Не удалось проверить архив. Попробуйте ещё раз.";
+"screen.salon_switch.archive_conflict" = "В этом салоне уже есть данные другого филиала или более нового архива.";
+"screen.salon_switch.archive_created" = "Создан";
+"screen.salon_switch.archive_contents" = "Что будет перенесено";
+"screen.salon_switch.archive_clients" = "Клиенты";
+"screen.salon_switch.archive_on_request" = "Из них с ценой по запросу";
+"screen.salon_switch.archive_visits" = "Прошедшие и отменённые записи";
+"screen.salon_switch.archive_unknown" = "Из них с неизвестным итогом";
+"screen.salon_switch.archive_unknown_hint" = "Записи с неизвестным итогом не считаются состоявшимися визитами.";
+"screen.salon_switch.archive_upcoming" = "Подтверждённые будущие записи";
+"screen.salon_switch.archive_location_hint" = "Перенесём только записи этого филиала и связанных с ними клиентов.";
+"screen.salon_switch.archive_missing" = "Чего нет в архиве";
+"screen.salon_switch.archive_not_imported" = "Есть в архиве, но не переносится";
+"screen.salon_switch.dataset_locations" = "Филиалы";
+"screen.salon_switch.dataset_appointments" = "Записи";
+"screen.salon_switch.dataset_sales" = "Продажи";
+"screen.salon_switch.dataset_payments" = "Платежи";
+"screen.salon_switch.dataset_refunds" = "Возвраты";
+"screen.salon_switch.dataset_payouts" = "Выплаты на счёт";
+"screen.salon_switch.issue_not_offered" = "Сервис не отдаёт эти данные";
+"screen.salon_switch.issue_permission" = "Нет доступа к этим данным";
+"screen.salon_switch.issue_period" = "Часть записей вне выбранного периода";
+"screen.salon_switch.issue_unreadable" = "Часть записей не удалось прочитать";
+"screen.salon_switch.issue_reference" = "Часть записей ссылается на данные, которых нет";
+"screen.salon_switch.issue_interrupted" = "Выгрузка прервалась до конца";
+"screen.salon_switch.issue_other" = "Части данных нет";
+"screen.communication.preview" = "Демо · Ответы остаются на устройстве";
+"screen.communication.reschedule" = "Можем перенести мою запись на 14:00?";
+"screen.communication.availability" = "Есть свободное время на выходных?";
+"screen.communication.book" = "Записать";
+"screen.communication.reply" = "Ответить";
+"screen.communication.reply_to" = "Ответ · %@";
+"screen.communication.reply_to_self" = "Ответ на своё сообщение";
+"screen.communication.you" = "Вы";
+"screen.communication.select_text" = "Выделить текст";
+"screen.communication.translate" = "Перевести";
+"screen.communication.attachment" = "Прикрепить";
+"screen.communication.choose_file" = "Выбрать файл";
+"screen.communication.file_load_failed" = "Не удалось прикрепить файл";
+"screen.communication.default_message" = "Оставьте поле пустым, чтобы использовать стандартное сообщение.";
+"screen.mailing_reach.clients" = "Получателей";
+"screen.mailing_reach.cost" = "Доплата";
+"screen.mailing_reach.included" = "Включено в пакет";
+"screen.mailing_reach.remaining" = "Остаток до отправки";
+"screen.mailing_reach.units" = "Сегменты SMS";
+"screen.mailing_reach.rate" = "Цена за единицу";
+"screen.mailing_reach.history" = "История визитов";
+"screen.mailing_reach.profile" = "Профиль клиента";
+"screen.mailing_reach.maximum" = "Максимум визитов";
+"screen.mailing_reach.recent" = "Визит за последние N дней";
+"screen.mailing_reach.inactive" = "Дней без визита, от";
+"screen.mailing_reach.joined" = "Новые за последние N дней";
+"screen.mailing_reach.age_min" = "Возраст от";
+"screen.mailing_reach.age_max" = "Возраст до";
+"screen.mailing_reach.spent" = "Сумма оплаченных визитов от";
+"screen.mailing_reach.cancelled" = "Отмен от";
+"screen.mailing_reach.missed" = "Неявок от";
+"screen.mailing_reach.future" = "Предстоящая запись";
+"screen.mailing_reach.account" = "Аккаунт Maetry";
+"screen.mailing_reach.language" = "Язык";
+"screen.mailing_reach.service" = "Посещённая услуга";
+"screen.mailing_reach.employee" = "У какого специалиста";
+"screen.mailing_reach.accepted" = "Принято провайдером";
+"screen.mailing_reach.failed" = "Без подтверждения или пропущено";
+"screen.mailing_reach.pending" = "В очереди";
+"screen.mailing_reach.confirm" = "Подтвердить рассылку";
+"screen.mailing_reach.hint" = "Только клиенты с согласием на рекламу в этом канале. Один адрес или номер учитывается один раз.";
+"screen.mailing_reach.filters" = "Все условия действуют одновременно. Учитываются завершённые визиты.";
+"screen.mailing_reach.signature" = "Подпись в начале сообщения";
+"screen.mailing_reach.yes" = "Да";
+"screen.mailing_reach.no" = "Нет";
+"screen.mailing_reach.queued" = "Передано на отправку";
+
+"screen.cash_shift.row_title" = "Смена";
+"screen.cash_shift.opening_short" = "Начало";
+"screen.cash_shift.expected_short" = "Ожидалось";
+"screen.cash_shift.actual_short" = "Факт";
+"screen.cash_shift.difference_short" = "Разница";
+"screen.reconciliation.summary" = "Сводка";
+"screen.reconciliation.transfers_short" = "Переводы";
+
+/* SMS number purchase */
+"screen.mailing_number.title" = "Номер для SMS";
+"screen.mailing_number.select" = "Выберите номер";
+"screen.mailing_number.monthly" = "Ежемесячная плата";
+"screen.mailing_number.checkout" = "Перейти к оплате";
+"screen.mailing_number.unavailable" = "Покупка номера для этого салона пока недоступна.";
+"screen.mailing_number.available" = "Выберите доступный номер, чтобы продолжить.";
+"screen.mailing_number.pending_payment" = "Ожидаем подтверждения оплаты";
+"screen.mailing_number.ordering" = "Заказываем номер";
+"screen.mailing_number.activating" = "Ожидаем активации SMS в Telnyx";
+"screen.mailing_number.active" = "SMS активны";
+"screen.mailing_number.review" = "Заказ требует проверки. Обратитесь в поддержку Maetry.";
+"screen.mailing_number.empty" = "Сейчас нет доступных номеров.";
+"screen.mailing_number.campaign_hint" = "Перед первой SMS-рассылкой купите и активируйте номер салона.";
+"screen.mailing_number.salon_setup" = "Чтобы открыть покупку номера, поддержка Maetry должна привязать салон к одобренной кампании Telnyx.";
+"screen.mailing_number.platform_setup" = "Покупка номера в этой среде ещё не настроена. Обратитесь в поддержку Maetry.";
+"screen.mailing_number.support_hint" = "Поддержка Maetry подскажет, что нужно для подключения покупки номера.";
+
+/* Communication channel settings */
+"screen.communication.mailing" = "Рассылки";
+"screen.communication.inbox_unavailable" = "Чаты пока недоступны в этом салоне.";
+"screen.communication.channels" = "Каналы связи";
+"screen.communication.telnyx_details" = "Покупка и управление SMS-номером";
+"screen.communication.email_managed" = "Через Maetry";
+"screen.communication.channel_unavailable" = "Подключение недоступно";
+"screen.communication.verification" = "Верификация 10DLC";
+"screen.communication.verification_guide" = "Инструкция по регистрации Telnyx";
+"screen.communication.verification_hint" = "10DLC — регистрация бизнес-SMS с местных номеров США у мобильных операторов. Прежде чем отправлять SMS с этого номера, Telnyx должен подтвердить его привязку к одобренной кампании вашего салона.";
+"screen.communication.waiting_for_number" = "Ожидаем подключения SMS-номера";
+"screen.communication.automation_hint" = "Автоматически отправляйте клиентам сообщения о записи, переносе или отмене визита и напоминайте о предстоящем визите.";
+"screen.communication.verification_pending" = "Ожидается подтверждение 10DLC";
+
+/* SMS conversation history */
+"screen.communication.sms_send_manually" = "Отправить вручную";
+"screen.communication.sms_send_via_provider" = "Отправить через провайдера";
+"screen.communication.sms_manual_hint" = "Сообщение нужно отправить вручную в приложении «Сообщения».";
+"screen.communication.sms_manual_error" = "Не удалось завершить действие с SMS.";
+"screen.communication.sms_confirm_sent" = "Подтвердить отправку";
+"screen.communication.sms_sent" = "Отправлено";
+"screen.communication.sms_confirmed_sent" = "Отправка подтверждена";
+"screen.communication.sms_delete_local" = "Удалить из локальной истории";
+"screen.communication.sms_manual" = "Ответ сотрудника";
+"screen.communication.sms_delivered" = "Доставлено";
+"screen.communication.sms_accepted" = "Принято Telnyx";
+"screen.communication.sms_failed" = "Не отправлено";
+"screen.communication.sms_unconfirmed" = "Доставка не подтверждена";
+"screen.communication.sms_sending" = "Отправляется";
+"screen.communication.sms_send_failed" = "Не удалось отправить SMS. Проверьте, что номер салона активен и клиент согласился получать SMS.";
+"screen.communication.sms_empty" = "Здесь появится история SMS, когда Maetry отправит сообщение или получит ответ.";
+"screen.communication.connect_channel" = "Подключить";
+"screen.communication.channel_instagram" = "Instagram Direct";
+"screen.communication.channel_messenger" = "Messenger (Facebook)";
+"screen.communication.channel_whatsapp" = "WhatsApp";
+"screen.communication.channel_connected" = "Подключено";
+"screen.communication.channel_pending" = "Подключается";
+"screen.communication.channel_needs_attention" = "Требует внимания";
+"screen.communication.channel_disconnected" = "Не подключено";
+"screen.communication.channel_status_failed" = "Не удалось загрузить статусы каналов.";
+"screen.communication.signup_pending" = "Завершите подключение в браузере и вернитесь сюда.";
+"screen.communication.signup_partial" = "Часть каналов подключена. Проверьте их статусы ниже.";
+"screen.communication.signup_failed" = "Не удалось подключить Meta. Попробуйте снова.";
+"screen.communication.signup_expired" = "Срок подключения истёк. Начните заново.";
+"screen.communication.disconnect_channel" = "Отключить";
+"screen.communication.disconnect_confirm_title" = "Отключить канал?";
+"screen.communication.disconnect_confirm_message" = "Новые сообщения из этого канала перестанут приходить. История переписки останется во входящих.";
+"screen.communication.disconnect_failed" = "Не удалось отключить канал. Попробуйте снова.";
+"screen.communication.load_more" = "Загрузить ещё";
+"screen.communication.message_without_text" = "Сообщение без текста";
+"screen.communication.reply_unavailable" = "Сейчас ответить в этом диалоге нельзя.";
+"screen.communication.reply_failed" = "Не удалось отправить ответ. Попробуйте снова.";
+"screen.communication.message_read" = "Прочитано";
+
+"screen.communication.link_client" = "Привязать клиента";
+"screen.communication.link_client_failed" = "Не удалось привязать диалог. Попробуйте снова.";
