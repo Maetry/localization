@@ -4668,6 +4668,11 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.communication.email_read_only" = "Aquí aparecen los correos enviados al cliente. Podrás responder cuando el cliente escriba a la dirección del salón.";
 "screen.communication.email_sender" = "Dirección del remitente";
 "screen.communication.email_sender_hint" = "Los clientes reciben los correos del salón desde esta dirección. Los recibos pueden llegar desde la dirección común de Maetry. Todos los correos aparecen en el chat de correo del cliente.";
+"screen.communication.email_campaigns_today" = "Correos de campañas hoy";
+"screen.communication.email_campaigns_count" = "%d de %d";
+"screen.communication.email_campaigns_active" = "Los correos que superen el límite se enviarán los días siguientes. El límite crece solo si los clientes no los marcan como spam. Los correos sobre visitas y las respuestas no tienen límite.";
+"screen.communication.email_campaigns_warning" = "Hay muchas quejas de spam o correos a direcciones inexistentes. Por ahora el límite no crece. Escribe menos y solo a quienes esperan tus correos, o las campañas se pausarán.";
+"screen.communication.email_campaigns_paused" = "Las campañas están en pausa: demasiadas quejas de spam o correos a direcciones inexistentes. Se reanudarán cuando la situación mejore. Los correos sobre visitas se envían como siempre.";
 "screen.communication.email_unavailable" = "El envío de correos no está disponible temporalmente.";
 "screen.communication.channel_unavailable" = "Conexión no disponible";
 "screen.communication.verification" = "Verificación 10DLC";

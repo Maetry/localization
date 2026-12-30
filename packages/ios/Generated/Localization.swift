@@ -1477,6 +1477,13 @@ public enum Loc {
       public static let disconnectConfirmTitle = Loc.tr("Localizable", "screen.communication.disconnect_confirm_title", fallback: "Disconnect this channel?")
       public static let disconnectFailed = Loc.tr("Localizable", "screen.communication.disconnect_failed", fallback: "Could not disconnect the channel. Try again.")
       public static let emailBounced = Loc.tr("Localizable", "screen.communication.email_bounced", fallback: "Returned")
+      public static let emailCampaignsActive = Loc.tr("Localizable", "screen.communication.email_campaigns_active", fallback: "Emails over the limit go out over the next days. The limit grows on its own while clients don’t report spam. Emails about visits and replies aren’t limited.")
+      public static func emailCampaignsCount(_ p1: Int, _ p2: Int) -> String {
+        return Loc.tr("Localizable", "screen.communication.email_campaigns_count", p1, p2, fallback: "%d of %d")
+      }
+      public static let emailCampaignsPaused = Loc.tr("Localizable", "screen.communication.email_campaigns_paused", fallback: "Campaigns are paused: too many spam reports or emails to addresses that don’t exist. They’ll resume once this improves. Emails about visits are sent as usual.")
+      public static let emailCampaignsToday = Loc.tr("Localizable", "screen.communication.email_campaigns_today", fallback: "Campaign emails today")
+      public static let emailCampaignsWarning = Loc.tr("Localizable", "screen.communication.email_campaigns_warning", fallback: "Too many spam reports or emails to addresses that don’t exist. The limit isn’t growing for now. Write less often and only to clients who expect your emails, or campaigns will be paused.")
       public static let emailReadOnly = Loc.tr("Localizable", "screen.communication.email_read_only", fallback: "Emails to the client appear here. You can reply once the client writes to the salon’s address.")
       public static let emailSender = Loc.tr("Localizable", "screen.communication.email_sender", fallback: "Sender address")
       public static let emailSenderHint = Loc.tr("Localizable", "screen.communication.email_sender_hint", fallback: "Clients get the salon’s emails from this address. Receipts may come from Maetry’s shared address. All emails appear in the client’s email chat.")
