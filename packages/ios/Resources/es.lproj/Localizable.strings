@@ -62,6 +62,8 @@
 "screen.profile.create_customer_message" = "Podrás encontrar salones y reservar servicios";
 /* screen -> profile -> support -> title */
 "screen.profile.support.title" = "¿Tienes preguntas? ¡Estamos aquí!";
+/* screen -> profile -> support -> choose_option */
+"screen.profile.support.choose_option" = "Elige una opción";
 /* screen -> profile -> support -> message */
 "screen.profile.support.message" = "Deja tu ID en el mensaje para que podamos encontrar tu cuenta y ayudarte más rápido.";
 /* screen -> profile -> support -> action */
@@ -1410,6 +1412,11 @@
 "creatable.salon.title" = "Creación de salón";
 /* creatable -> salon -> workplace -> salon_name */
 "creatable.salon.workplace.salon_name" = "Nombre del salón";
+"creatable.salon.workplace.website" = "Dirección web";
+"creatable.salon.workplace.website_hint" = "La página de tu salón para clientes. Usa letras latinas, números y guiones. Si cambias el nombre, la dirección anterior dejará de funcionar.";
+"creatable.salon.workplace.slug_placeholder" = "your-salon";
+"creatable.salon.workplace.slug_taken" = "Este nombre ya está en uso. Prueba con otro.";
+"creatable.salon.workplace.slug_invalid" = "Este nombre no está disponible. Prueba con otro: de 3 a 40 letras o números, con guiones simples entre ellos.";
 /* creatable -> salon -> workplace -> salon_name_placeholder */
 "creatable.salon.workplace.salon_name_placeholder" = "Introduce el nombre...";
 /* creatable -> salon -> workplace -> add_logo */
@@ -2992,7 +2999,14 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.notification_workflow.birthday_event" = "Cumpleaños";
 "screen.notification_workflow.visit_reminder_event" = "Recordatorio de visita";
 "screen.notification_workflow.event_enabled_title" = "Enviar notificación";
-"screen.notification_workflow.include_confirmation_link_title" = "Incluir el enlace a la cita en el SMS";
+"screen.notification_workflow.include_confirmation_link_title" = "Incluir el enlace a la cita en el mensaje";
+"screen.notification_workflow.delivery_title" = "Envío";
+"screen.notification_workflow.delivery_email_first" = "Primero email";
+"screen.notification_workflow.delivery_sms_first" = "Primero SMS";
+"screen.notification_workflow.delivery_sms_only" = "Solo SMS";
+"screen.notification_workflow.delivery_email_first_hint" = "El cliente recibe un SMS si no se le puede escribir por email o el email no llega. Solo se envía a clientes que lo han aceptado.";
+"screen.notification_workflow.delivery_sms_first_hint" = "El cliente recibe un email si no se le puede enviar un SMS. Solo se envía a clientes que lo han aceptado.";
+"screen.notification_workflow.delivery_sms_only_hint" = "Los clientes que no han aceptado recibir SMS no recibirán este mensaje.";
 "screen.notification_workflow.booking_requested_description" = "Se envía cuando un cliente envía una solicitud de reserva.";
 "screen.notification_workflow.booking_confirmation_description" = "Se envía cuando se crea una reserva.";
 "screen.notification_workflow.booking_changed_description" = "Se envía cuando cambian los detalles de la reserva.";
@@ -3138,8 +3152,8 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.communication_consent.marketing" = "Mensajes de marketing";
 /* screen -> communication_consent -> empty */
 "screen.communication_consent.empty" = "Añade un correo o número de teléfono para gestionar las preferencias de notificaciones.";
-"screen.communication_consent.transactional_sms_disclosure" = "Confirmo que el cliente aceptó recibir SMS de citas de Maetry. La frecuencia varía; pueden aplicarse tarifas de mensajes y datos. STOP para cancelar o HELP para obtener ayuda.";
-"screen.communication_consent.marketing_sms_disclosure" = "Confirmo que el cliente aceptó recibir SMS promocionales recurrentes de Maetry. La frecuencia varía; pueden aplicarse tarifas de mensajes y datos. STOP para cancelar o HELP para obtener ayuda.";
+"screen.communication_consent.transactional_sms_disclosure" = "Confirmo que el cliente aceptó recibir SMS de citas de este salón a través de Maetry. La frecuencia varía; pueden aplicarse tarifas de mensajes y datos. STOP para cancelar o HELP para obtener ayuda.";
+"screen.communication_consent.marketing_sms_disclosure" = "Confirmo que el cliente aceptó recibir SMS promocionales recurrentes de este salón a través de Maetry. La frecuencia varía; pueden aplicarse tarifas de mensajes y datos. STOP para cancelar o HELP para obtener ayuda.";
 "screen.communication_consent.marketing_email_disclosure" = "Confirmo que el cliente aceptó recibir correos electrónicos promocionales recurrentes de Maetry.";
 "screen.communication_consent.privacy_policy" = "Política de privacidad";
 
@@ -4388,9 +4402,9 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.procedure_extras.add_variant" = "Añadir variante";
 "screen.procedure_extras.option_preview" = "Vista del cliente";
 
-"screen.first_workplace.experience_title" = "¿Ya usas un servicio de reservas?";
-"screen.first_workplace.starting" = "Estoy empezando";
-"screen.first_workplace.switching" = "Ya uso un servicio";
+"screen.first_workplace.experience_title" = "¿Quieres transferir los datos de tu salón?";
+"screen.first_workplace.starting" = "Crear desde cero";
+"screen.first_workplace.switching" = "Transferir datos";
 "screen.first_workplace.platform" = "Servicio actual";
 "screen.first_workplace.other_platform" = "Otro servicio";
 "screen.first_workplace.migration_unavailable" = "La importación de datos aún no está disponible. Puedes configurar tu salón manualmente.";
@@ -4488,7 +4502,14 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.salon_switch.empty_directory" = "Aún no se ha importado personal ni servicios.";
 "screen.salon_switch.directory_failed" = "No se pudieron cargar el personal y los servicios importados.";
 "screen.salon_switch.from_square" = "Importar desde Square";
-"screen.salon_switch.setup" = "Descarga el archivo ZIP de Unbind y selecciónalo aquí.";
+"screen.salon_switch.setup" = "Unbind te permite acceder a tus datos de otros proveedores y descargarlos en un archivo ZIP.";
+"screen.salon_switch.get_data_step" = "1. Obtén tus datos";
+"screen.salon_switch.upload_archive_step" = "2. Sube el archivo";
+"screen.salon_switch.connect_action" = "Conectar Square";
+"screen.salon_switch.connect_hint" = "Inicia sesión en Square a través de Unbind y espera a que tus datos estén listos. Luego pulsa «Send to Maetry». No se guarda nada en este dispositivo.";
+"screen.salon_switch.connect_received" = "Datos recibidos de Unbind";
+"screen.salon_switch.connect_failed" = "No se pudieron obtener los datos de Unbind. Conéctate de nuevo.";
+"screen.salon_switch.or_upload_archive" = "O sube un archivo";
 "screen.salon_switch.create_import" = "Crear e importar";
 "screen.salon_switch.created_retry" = "El salón ya está creado. Vuelve a importar o cierra para abrirlo.";
 "screen.salon_switch.invalid_export" = "Comprueba el tipo de exportación de Square. Elige un CSV de una ubicación con identificadores únicos y hasta 20 000 filas.";
@@ -4500,6 +4521,9 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.salon_switch.export_failed" = "No se pudo exportar el archivo. Inténtalo de nuevo.";
 "screen.salon_switch.sync_title" = "Sincronización de datos";
 "screen.salon_switch.sync_action" = "Sincronizar datos";
+"screen.salon_switch.import_action" = "Importar datos";
+"screen.salon_switch.import_explanation" = "Sube un archivo para añadir registros nuevos y actualizar los registros compatibles cuando haya una coincidencia. Los registros existentes se conservan.";
+"screen.salon_switch.repeat_import_hint" = "Puedes omitir del nuevo archivo el historial de citas que ya importaste.";
 "screen.salon_switch.title" = "Migrar a Maetry";
 "screen.salon_switch.files" = "Archivos CSV de Square";
 "screen.salon_switch.customers" = "Directorio de clientes";
@@ -4626,12 +4650,12 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.mailing_number.available" = "Elige un número disponible para continuar.";
 "screen.mailing_number.pending_payment" = "Esperando la confirmación del pago";
 "screen.mailing_number.ordering" = "Solicitando el número";
-"screen.mailing_number.activating" = "Esperando la activación de SMS en Telnyx";
+"screen.mailing_number.activating" = "Activando SMS";
 "screen.mailing_number.active" = "SMS activos";
-"screen.mailing_number.review" = "Este pedido requiere revisión. Contacta con el soporte de Maetry.";
+"screen.mailing_number.review" = "Los SMS no están disponibles ahora";
 "screen.mailing_number.empty" = "No hay números disponibles en este momento.";
 "screen.mailing_number.campaign_hint" = "Compra y activa un número para tu salón antes de enviar tu primera campaña por SMS.";
-"screen.mailing_number.salon_setup" = "El soporte de Maetry debe vincular tu salón a una campaña de mensajería de Telnyx aprobada antes de que puedas comprar un número.";
+"screen.mailing_number.salon_setup" = "Para comprar un número se requiere un registro de mensajería aprobado. Contacta con el soporte de Maetry para obtener ayuda.";
 "screen.mailing_number.platform_setup" = "Maetry aún no ha habilitado la compra de números en este entorno. Contacta con el soporte de Maetry.";
 "screen.mailing_number.support_hint" = "Contacta con el soporte de Maetry para saber cómo habilitar la compra de números.";
 
@@ -4640,7 +4664,11 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 "screen.communication.inbox_unavailable" = "Los chats aún no están disponibles en este espacio.";
 "screen.communication.channels" = "Canales de comunicación";
 "screen.communication.telnyx_details" = "Compra y gestión de un número SMS";
-"screen.communication.email_managed" = "Gestionado por Maetry";
+"screen.communication.email_bounced" = "Devuelto";
+"screen.communication.email_read_only" = "Aquí aparecen los correos enviados al cliente. Podrás responder cuando el cliente escriba a la dirección del salón.";
+"screen.communication.email_sender" = "Dirección del remitente";
+"screen.communication.email_sender_hint" = "Los clientes reciben los correos del salón desde esta dirección. Los recibos pueden llegar desde la dirección común de Maetry. Todos los correos aparecen en el chat de correo del cliente.";
+"screen.communication.email_unavailable" = "El envío de correos no está disponible temporalmente.";
 "screen.communication.channel_unavailable" = "Conexión no disponible";
 "screen.communication.verification" = "Verificación 10DLC";
 "screen.communication.verification_guide" = "Guía de registro de Telnyx";
@@ -4652,7 +4680,7 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 /* SMS conversation history */
 "screen.communication.sms_send_manually" = "Enviar manualmente";
 "screen.communication.sms_send_via_provider" = "Enviar mediante el proveedor";
-"screen.communication.sms_manual_hint" = "Enviarás el mensaje manualmente en Mensajes.";
+"screen.communication.sms_manual_hint" = "Abre el compositor de SMS del sistema con el destinatario y el texto ya escritos. Confirma allí el envío. Tu operador puede cobrar por el SMS.";
 "screen.communication.sms_manual_error" = "No se pudo completar la acción de SMS manual.";
 "screen.communication.sms_confirm_sent" = "Confirmar como enviado";
 "screen.communication.sms_sent" = "Enviado";
@@ -4691,3 +4719,86 @@ Estoy escribiendo para compartir mi reseña de la aplicación Maetry. A continua
 
 "screen.communication.link_client" = "Vincular cliente";
 "screen.communication.link_client_failed" = "No se pudo vincular la conversación. Inténtalo de nuevo.";
+
+"screen.mailing_number.preview" = "Números disponibles";
+"screen.mailing_number.registration" = "Verificación de SMS";
+"screen.mailing_number.register" = "Completar solicitud";
+"screen.mailing_number.brand_review" = "Verificación de la empresa en curso";
+"screen.mailing_number.campaign_review" = "Campaña SMS en revisión";
+"screen.mailing_number.registration_rejected" = "Los SMS no están disponibles ahora";
+"screen.mailing_number.registration_review" = "Los SMS no están disponibles ahora";
+"screen.mailing_number.registration_approved" = "Solicitud aprobada";
+"screen.mailing_number.registration_intro" = "Regístrate para enviar mensajes sobre citas y SMS de marketing. Podrás elegir y pagar un número tras la aprobación.";
+"screen.mailing_number.rejection_help" = "Maetry ya lo está resolviendo. No tienes que hacer nada.";
+"screen.mailing_number.business" = "Datos legales";
+"screen.mailing_number.company" = "Razón social";
+"screen.mailing_number.display_name" = "Nombre con el que te conocen los clientes";
+"screen.mailing_number.ein" = "Número de identificación fiscal de EE. UU. (EIN)";
+"screen.mailing_number.street" = "Dirección";
+"screen.mailing_number.city" = "Ciudad";
+"screen.mailing_number.state" = "Código del estado (p. ej., CA)";
+"screen.mailing_number.zip" = "Código postal";
+"screen.mailing_number.phone" = "Teléfono de la empresa";
+"screen.mailing_number.phone_placeholder" = "Número de teléfono";
+"screen.mailing_number.campaign" = "Datos de la campaña SMS";
+"screen.mailing_number.campaign_description" = "Describe los mensajes de citas y de marketing que envías";
+"screen.mailing_number.marketing_sample" = "Ejemplo de SMS de marketing";
+"screen.mailing_number.second_marketing_sample" = "Segundo ejemplo de SMS de marketing";
+"screen.mailing_number.campaign_hint" = "Incluye el texto real del consentimiento y un enlace público o un ejemplo sin datos personales. Escribe al menos 40 caracteres por descripción y entre 20 y 160 por ejemplo de marca. Incluye STOP en los ejemplos.";
+"screen.mailing_number.submit_registration" = "Enviar solicitud";
+"screen.mailing_number.submit_hint" = "Al enviar la solicitud, confirmas que los datos son correctos, que aceptas estas políticas para tu salón y que la información se puede compartir para la verificación.";
+"screen.mailing_number.submit_error" = "No se pudo enviar la solicitud. Revisa los datos de la empresa y de la campaña e inténtalo de nuevo.";
+
+"screen.mailing_number.registered_business" = "Empresa";
+"screen.mailing_number.sole_proprietor" = "Autónomo";
+"screen.mailing_number.first_name" = "Nombre legal";
+"screen.mailing_number.last_name" = "Apellido legal";
+"screen.mailing_number.mobile_phone" = "Tu teléfono móvil";
+"screen.mailing_number.applicant_type" = "Tipo de solicitante";
+"screen.mailing_number.applicant_type_hint" = "Elige Empresa si tienes un número fiscal de EE. UU. (EIN). Elige Autónomo si trabajas por tu cuenta sin EIN.";
+"screen.mailing_number.display_name_placeholder" = "Por ejemplo, Bella Studio";
+"screen.mailing_number.display_name_hint" = "Usa el mismo nombre que tiene tu salón en Maetry: los clientes lo ven en la página de reservas y en las políticas, y los operadores los comparan.";
+"screen.mailing_number.address_business_hint" = "La dirección legal de tu empresa en EE. UU.";
+"screen.mailing_number.address_individual_hint" = "Tu dirección en EE. UU.";
+"screen.mailing_number.phone_hint" = "Los operadores lo usan para verificar tu negocio. Los clientes no recibirán SMS desde este teléfono: elegirás otro número tras la aprobación.";
+"screen.mailing_number.mobile_phone_hint" = "Confirmarás este móvil de EE. UU. o Canadá con un código por SMS. Los clientes no recibirán SMS desde él: elegirás otro número tras la aprobación.";
+"screen.mailing_number.mobile_verification" = "Confirma tu móvil";
+"screen.mailing_number.mobile_verification_hint" = "Enviaremos un código de seis dígitos al móvil indicado. Si caduca, solicita otro.";
+"screen.mailing_number.send_code" = "Enviar o reenviar el código SMS";
+"screen.mailing_number.sms_code" = "Código SMS de seis dígitos";
+"screen.mailing_number.confirm_code" = "Confirmar código";
+"screen.mailing_number.code_sent" = "SMS solicitado";
+"screen.mailing_number.code_error" = "No se pudo verificar el móvil. Comprueba el código o espera un minuto antes de pedir otro SMS.";
+
+"screen.communication.how_sms_works" = "Cómo funcionan los SMS";
+"screen.communication.sms_usage_hint" = "Cuando el número del salón esté activo, las respuestas de clientes aparecerán en Comunicación.";
+"screen.communication.sms_receive" = "Recibir SMS entrantes";
+"screen.communication.sms_receive_hint" = "Si lo desactivas, el salón podrá seguir enviando SMS. Los mensajes entrantes nuevos no se añadirán a Comunicación.";
+"screen.communication.sms_manual" = "Enviar desde Mensajes en este dispositivo";
+"screen.communication.sms_manual_hint" = "Desde un chat SMS puedes abrir Mensajes con el destinatario y el texto ya escritos. Confirma allí el envío. Tu operador puede cobrar por el SMS.";
+"screen.communication.sms_campaign_pricing" = "Precios de campañas SMS";
+"screen.communication.sms_per_segment" = "Precio por segmento adicional";
+"screen.communication.sms_plan_included" = "Segmentos incluidos al mes";
+"screen.communication.sms_plan_remaining" = "Segmentos restantes este mes";
+"screen.communication.sms_segment_hint" = "Un mensaje largo puede ocupar varios segmentos. La suscripción al número del salón se cobra por separado.";
+
+"screen.mailing_number.setup_intro" = "Usa un número del salón para avisos de citas, campañas SMS y respuestas de clientes. Verificaremos tus datos antes de que elijas el número.";
+"screen.mailing_number.sponsored_setup" = "Maetry cubre el número durante el programa piloto.";
+"screen.mailing_number.start_setup" = "Configurar SMS";
+"screen.mailing_number.continue_setup" = "Continuar";
+"screen.mailing_number.activate_number" = "Conectar este número";
+"screen.mailing_number.business_verification_hint" = "Los operadores de EE. UU. comprueban quién enviará los mensajes. Escribe los datos tal como aparecen en los documentos oficiales.";
+"screen.mailing_number.messaging_rules" = "Reglas de registro de SMS";
+
+"screen.mailing_number.pricing_information" = "Precios y límites de SMS";
+"screen.mailing_number.segment_information" = "Cómo se cuentan los segmentos SMS";
+"screen.mailing_number.segment_encoding" = "Un SMS en GSM-7 admite hasta 160 caracteres, o 153 por segmento si el mensaje es largo. Algunos caracteres, como € y ^, ocupan dos posiciones. El cirílico y los emojis cambian el mensaje a Unicode: 70 unidades en un SMS o 67 por segmento en mensajes largos. Algunos emojis ocupan varias unidades.";
+"screen.mailing_number.consent_details" = "Políticas del salón";
+"screen.mailing_number.consent_details_hint" = "Los operadores exigen estas páginas a cada remitente. Maetry las creó para tu salón y las enlaza donde los clientes aceptan los SMS. Léelas: están publicadas en nombre de tu salón.";
+"screen.mailing_number.privacy_page" = "Política de privacidad";
+"screen.mailing_number.sms_terms_page" = "Términos de SMS";
+"screen.mailing_number.sample_preview_hint" = "Arriba se muestra cómo lo verán los clientes. Maetry añade tu nombre y la línea para darse de baja. El mensaje completo admite hasta 160 caracteres.";
+"screen.mailing_number.sample_count" = "%1$d de %2$d caracteres · segmentos SMS: %3$d";
+"screen.mailing_number.sample_unicode_hint" = "El cirílico, los emojis y otros caracteres cambian todo el mensaje a Unicode, así que un SMS admite 70 caracteres en lugar de 160.";
+"screen.mailing_number.sample_extended_hint" = "Caracteres como € y ^ cuentan como dos. El resto sigue contando como uno.";
+"screen.mailing_number.appointment_sample_hint" = "Maetry añade a la solicitud un ejemplo estándar de mensajes sobre citas.";
